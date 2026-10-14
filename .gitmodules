@@ -1,0 +1,3 @@
+[submodule "navigation/value-guided-construal"]
+	path = navigation/value-guided-construal
+	url = git@github.com:chentoast/value-guided-construal.git

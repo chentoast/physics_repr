@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 from functools import lru_cache
 import concurrent.futures
 import os
@@ -13,7 +14,7 @@ import pyGameWorld as pgw
 from pyGameWorld.noisyWorld import noisifyWorld
 from pyGameWorld.simulate import simulate_noisypaths, simulate_noisypaths_parallel
 
-with open("/Users/tony/repos/physics_events/stimuli/default_sim_noise.json") as f:
+with (Path(__file__).resolve().parents[1] / "stimuli" / "default_sim_noise.json").open() as f:
     defaultSimNoise = json.load(f)
 
 

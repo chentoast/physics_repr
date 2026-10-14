@@ -1,0 +1,134 @@
+\documentclass[12pt,man,floatsintext]{apa7}
+
+\usepackage{url}
+% \usepackage{cmbright}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{comment}
+\usepackage{algorithmic}
+\usepackage{booktabs}
+\linespread{1.5}
+\usepackage{hyperref}
+
+% \usepackage{graphbox}
+% \usepackage{subcaption}
+% \usepackage{wrapfig}
+% \usepackage{todonotes}
+% \usepackage{subfig}
+\usepackage{bbm}
+% \usepackage{newtxtext,newtxmath}
+\usepackage[style=apa]{biblatex}
+% \usepackage{apacite}
+\usepackage{float} % Roger Levy added this and changed figure/table
+                   % placement to [H] for conformity to Word template,
+                   % though floating tables and figures to top is
+                   % still generally recommended!
+\usepackage{lineno}
+\captionsetup[figure]{font={small,stretch=1.2}}
+
+\usepackage{verbatim}
+\newcommand{\detailtexcount}[1]{%
+  \immediate\write18{texcount -merge -sum -q #1.tex output.bbl > #1.wcdetail }%
+  \verbatiminput{#1.wcdetail}%
+}
+\newcommand{\quickwordcount}[1]{%
+  \immediate\write18{texcount -1 -sum -merge -q #1.tex output.bbl > #1-words.sum }%
+  \input{#1-words.sum} words%
+}
+% \usepackage[margin=1in]{geometry}
+% \linenumbers
+
+% \title{People Interleave Simulation and Representation for Memory-Efficient Planning and Reasoning}
+% \shorttitle{Interleaved Simulation and Representation for Planning and Reasoning}
+% \title{People Incrementally Construct World Models for Planning and Reasoning}
+% \shorttitle{Incremental World Modeling for Planning and Reasoning}
+\title{``Just in Time'' World Modeling Supports Human Planning and Reasoning}
+\shorttitle{Just in Time World Modeling}
+
+\authorsnames[1,1,{2},1,1]{Tony Chen,Sam Cheyette, Kelsey R Allen, Joshua B Tenenbaum, Kevin A Smith}
+\authorsaffiliations{{MIT Department of Brain and Cognitive Sciences},{UBC Departments of Computer Science and Psychology}}
+
+\newcommand{\chisqtest}[3]{$\chi ^2 (#1) = #2,~p=#3$}
+\newcommand{\makeci}[3]{$#1$, 95\% CI = [$#2$, $#3$]}
+\newcommand{\makettest}[3]{$t(#1) = #2,~p=#3$}
+\newcommand{\ftest}[4]{$F(#1,#2) = #3,~p=#4$}
+\newcommand{\scratch}[1]{\textcolor{red}{[[scratch }#1\textcolor{red}{]]}}
+
+\addbibresource{references.bib}
+
+
+% \abstract{
+%     Mental simulation is thought to play a key role in human reasoning, planning, and prediction.
+%     However, human capacity limits render simulation intractable in complex scenes, leading some to propose that simulation occurs over a \textit{simplified representation} of the environment that abstracts away irrelevant details.
+%     Here, we show that such representations can arise from a tight interleaving of simulation and perception, with simulation guiding where to look, and perception flagging objects relevant for subsequent steps of simulation.
+%     We implement a computational model that instantiates this hypothesis, and show that it is able to dramatically improve the memory efficiency of simulation with only minimal computational overhead.
+%     We tested our model's predictions in a grid-world planning task and intuitive physical prediction task, and show that our model can explain human behavior and working memory, providing a concrete algorithmic proposal for how people efficiently construct reduced representations for mental simulation.
+% }
+
+\abstract{Probabilistic mental simulation is thought to play a key role in human reasoning, planning, and prediction, yet the demands of simulation in complex environments exceed realistic human capacity limits. A theory with growing evidence is that people simulate using \emph{simplified representations} of the environment that abstract away from irrelevant details, but it is unclear how people determine these simplifications efficiently.  Here, we present a ``Just-in-Time'' framework for simulation-based reasoning that demonstrates how such representations can be constructed online with minimal added computation. The model uses a tight interleaving of simulation, visual search, and representation modification, with the current simulation guiding where to look and visual search flagging objects that should be encoded for subsequent simulation. Despite only ever encoding a small subset of objects, the model makes high-utility predictions. We find strong empirical support for this account over alternative models in a grid-world planning task and a physical reasoning task across a range of behavioral measures. Together, these results offer a concrete algorithmic account of how people construct reduced representations to support efficient mental simulation.
+}
+
+% \abstract{
+%     How can people solve problems in complex environments? By only focusing on a subset of the environment at once. This is now empirically well studied and known to hold across pretty much all domains of cognition, including planning and reasoning. But, we don't have a good theory of *how people allocate their attention and working memory resources in complex, naturalistic tasks that require mental simulation. Here, we propose the first process model of how people do that; and it works well.
+% }
+
+% Add shortcuts for the model name
+% \newcommand{\model}{Represent, Simulate, Perceive}
+% \newcommand{\shortmodel}{ReSiPe}
+\newcommand{\model}{Just-in-Time}
+\newcommand{\shortmodel}{JIT}
+
+\begin{document}
+
+% TC:ignore
+% \detailtexcount{main}
+% TC:endignore
+
+\maketitle
+
+\begin{center}
+    \textbf{Significance Statement}
+\end{center}
+% Real world planning and prediction problems require mentally simulating future states of the world to determine what happens next, or to consider the result of taking an action. 
+Planning and prediction problems require mentally simulating future states of the world to determine what happens next. But there are often many more objects in the world than people can plausibly consider at once within their simulations. A popular theory proposes that people navigate this challenge by choosing a subset of task-relevant objects to represent, but it is unclear how they decide what objects are relevant in the first place. Here, we propose that people use the current simulation itself to guide what to represent next, interleaving partial simulations with visual scans that pick out objects which might be important for future simulation steps. We formalize this proposal in a computational model, and show that our model explains what objects people remember better than alternatives.
+% Our model provides a mechanistic explanation for how people are able to mentally simulate complex scenes given limited memory.
+\newpage
+
+\input{text/intro}
+\input{text/model}
+\input{text/results}
+\input{text/discussion}
+
+%TC:ignore
+\input{text/methods}
+%TC:endignore
+
+\section{Data Availability}
+Data from the experiments are available at \url{https://github.com/chentoast/physics_repr}.
+
+\section{Code Availability}
+Code for the model and experimental analyses can be found at \url{https://github.com/chentoast/physics_repr}.
+
+%TC:ignore
+\section{Author Contributions}
+TC, SC, KS, and JT formulated the model; TC implemented the model, ran the behavioral experiments, and analyzed the data; TC, KA, and KS conceived of the main project; TC, SC, KS wrote the manuscript with assistance from KA and JT.
+%TC:endignore
+
+%TC:ignore
+% \section{Acknowledgements}
+% The authors would like to acknowledge Lionel Wong, Fred Callaway, and Tracey Mills for helpful feedback and comments. This project was funded under XX grant XXX; TC was additionally supported by an NDSEG fellowship.
+%TC:endignore
+
+%TC:ignore
+\printbibliography
+% \include{text/extended}
+\include{text/appendix}
+%TC:endignore
+
+\end{document}
+
+

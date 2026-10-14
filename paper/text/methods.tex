@@ -1,0 +1,185 @@
+\section{Methods}
+
+\subsection{Model implementation}
+
+The \shortmodel~model incrementally builds up a construal consisting of relevant objects in the environment during simulation. The final state of the construal represents the contents of working memory at the end of simulation.
+For all analyses, we use the \textit{average} construal as computed using Monte Carlo simulation, which describes the probability an object is present in working memory at the end of simulation.
+
+In the rest of this section we provide full details on how the model is implemented for each of the two domains.
+To adapt the model for each individual domain, we must specify the state space $S$; the dynamics of the environment, encoded in a transition function $f$; and how the agent looks for potential collisions, expressed in a lookahead query $\ell(s)$ that takes in the current simulation state and returns any possible colliding objects.
+
+\subsubsection{Planning}
+
+At a high level, our model implementation consists of alternating steps of (1) following a planned path to the goal, and (2) re-planning whenever an obstacle is observed to impede the execution of the plan.
+The state of the model $s = (x, y, \pi)$ is given by the current position of the agent, marked by a horizontal and vertical position $x, y$, and the currently active planned path, denoted by $\pi$.
+We represent plans as sequences of desired states: $\pi = [(x_0, y_0), \ldots (x_n, y_n)].$
+Following Ho et al. \parencite*{ho2022people}, we initialize the construal to contain the center cross obstacle at the beginning of every simulation.
+
+\textbf{Dynamics}. A simulation proceeds by following the computed plan until either the goal is reached, or a possible collision is flagged.
+We assume no sources of motor or perceptual error, so that the intended transitions are always reached.
+At each step, the simulated agent transitions to the next state specified by the plan, so that $f(x, y, \pi) = (\texttt{next}(\pi)_x, \texttt{next}(\pi)_y, \texttt{rest}(\pi))$ with probability 1.
+
+Plans are found using a noisy variant of the $A^{\star}$ search algorithm \parencite{zhi2020online}.
+The standard $A^\star$ algorithm is deterministic, and expands nodes to consider according to the following rule:
+$$
+n' = \arg \min_{n} d(n) + h(n),
+$$
+where $d$ is the distance from the start, and $h$ is a heuristic estimate of the distance to the goal.
+We use the Manhattan distance as the heuristic function.
+To allow $A^\star$ to sample feasible paths probabilistically, we instead expand nodes using the softmax choice rule:
+$$
+n' \sim \text{softmax}(-(\alpha_d d(n) + \alpha_h h(n))),
+$$
+where $\alpha_d$ and $\alpha_h$ are free parameters that control the degree to which the algorithm greedily or systematically explores the maze.
+%Finally, we introduce a mechanism for $A^\star$ to prefer paths with fewer turns.
+After search terminates, the resulting path must be reconstructed from the states visited by the search algorithm.
+When equally good options are presented for extending the path, we preferentially pick the next state that continues along the direction of the previous transition.
+% This results in our modified $A^\star$ search preferring straighter paths, which, perhaps because people recognize that it is easier to continue to push a single button than switch buttons when moving the agent, helps our model match participants' behavior better.
+This straight line bias in $A^\star$ search is intended to capture the comparative ease of pressing the same key over switching keys when moving the agent in the experiment, and produces trajectories that more closely match participants' empirical behavior.
+
+\textbf{Lookahead.}
+% We assume that the agent running the simulation is performing a one-step lookahead and only checking the validity of the next move against the visual scene. Formally, the lookahead function $\ell$ flags objects only if they intersect the next proposed step of the plan:
+The model's lookahead module checks the proposed plan against the visual scene. 
+Formally, the lookahead function $\ell$ flags the first obstacle that intersects the planned path:
+$$
+\ell(x,y,\pi) = \texttt{first-obstacle-on-path}(\pi, O).
+$$
+If a collision is detected, then we add the object to the construal and sample a new plan from the position $(x, y)$ immediately preceeding the collision:
+$$
+\pi_{\text{new}} \sim A^{\star}(x, y, g, \mathcal{C}_s).
+$$
+
+\textbf{Parameter fitting.}
+In sum, our model consists of three free parameters fit to human data: $\alpha_d$, and $\alpha_h$, which represent tradeoffs in heuristic planning, and $\gamma$, representing the decay parameter inherent in forming the representations for \shortmodel.
+We choose these parameters through a grid-search procedure to maximize the Pearson correlation coefficient $r$ between our model's predictions and human responses. Following Ho et al., \parencite*{ho2022people}, separate parameters were fit for each dependent measure in each experiment.
+Because the process tracing experiments involve purely planning-based processes and no memory component, we fix $\gamma = 0$ for fitting these experiments and only fit the two $A^\star$ weights $\alpha_d, \alpha_h$.
+
+\subsubsection{Physics}
+
+The physical simulation case is closely analogous to the planning case. 
+Here the loop is alternating (1) simulating the motion of the ball using a stochastic physics simulator, and (2) adding an object to the representation and continuing the simulation if an obstacle is observed to be near the simulated path of the ball.
+We implement the simplest form of visual lookahead, by assuming that a participant always looks or attends where the simulated ball is in their mind's eye \parencite{gerstenberg2017eye,huber2004ball}, and an object is flagged when it enters their fovea. The state of the simulation $s=(q,v)$ is the current position of the tracked ball $q$ and its velocity $v$, and we initialize the construal to only contain the ball and the goal.
+
+\textbf{Dynamics.} The true state of a plinko board unfolds according to the physical laws of motion, as calculated by the Pymunk 2d physics engine \parencite{blomqvist07}.
+However, following work in intuitive physics, we assume that humans lack the ability to exactly simulate the positions and velocities of the objects, and instead instantiate our dynamics using a simulator implementing stochastic variants of Newtonian physics \parencite{smith2013sources}.
+Our simulator incorporates three sources of noise \parencite{allen_rapid_2020}. We first apply a random shift to the ball's initial $x$ position, based on a Gaussian distribution centered at the ball with variance $\sigma^2$. When a collision occurs, we randomly rotate the collision normal by drawing a rotation angle from a Von Mises distribution centered at 0 and with variance $\kappa$, and also randomly perturb the collision restitution, by sampling from a truncated normal distribution with variance $s^2$.
+
+\textbf{Lookahead.} We assume that the agent is always visually matching their gaze to the position of the simulated ball, and that visual attention forms a simple circular spotlight centered on the current position of the ball in simulation:
+$$\ell_r(q, v) = \{ o_i \in O : ||o_i - (q_x, q_y)|| ^2 \leq r  \}.$$
+For all simulations, we fix $r=25$ pixels ($4\%$ of the width of the scenario).
+
+\textbf{Parameter fitting.}
+% The parameters $\sigma^2, \kappa, s^2, \gamma$ were fit separately for each experiment in a two stage process. First, the noise parameters were fit to the physical predictions made, by attempting to minimize the total variation distance between the distribution of predictions made by the model and the empirical distribution of predictions from human participants.
+% The model distribution was estimated by drawing 250 sample from the noisy probabilistic simulator conditioned on the noise parameters. For experiment 1, we discretized the continuous prediction outcome into 10 bins, to improve numerical stability of fitting, while for experiment 2, predictions were already discrete and were therefore left unmodified.
+% After fitting the noise parameters $\sigma^2, \kappa, s^2$, we then performed a grid search over the decay parameter $\gamma$ to minimize the root mean squared error (RMSE) between the model predicted recall and human recall, conditioned on the best-fitting noise parameters found in stage one.
+In a supplemental experiment (Section~\ref{sec:supp-param-fit}), participants were asked to rate the likelihood that the ball would hit a randomly chosen object in the world.
+Again, we fit simulator noise parameters via grid search: running 500 noisy simulations for each parameter setting, and maximizing the correlation between the collision likelihoods predicted by humans to those predicted by the model. The decay parameter $\gamma$ was fit directly to the recall experiment 2A, again to maximize the correlation coefficient between recall and model predictions; the table of best-fitting parameters is shown in Supplemental table \ref{tab:supp-plinko-fits}. We re-use the exact same fitted parameters to generate model predictions in experiment 2B.
+
+% \subsection{Value Guided Construal Baseline}
+% \subsubsection{Planning}
+% The value-guided construal model of \textcite{ho2022people} proposes to construct representations for planning based on the following simple criteria: a good representation allows a decision maker to find high value plans while also representing as few objects as possible.
+% Formally, this criteria is expressed as the \textit{value of representation} function $VOR(C)$, which takes in a subset of objects $C \subset \mathcal{O}$ and computes the value of planning under those objects:
+% $$
+% VOR(C) = U(\pi_C) - |C|.
+% $$
+% Above, $\pi_C$ is the optimal policy computed with only objects in $C$ represented.
+% This objective formalizes the notion of parsimony; failing to represent an important object will lead to infeasible plans that cannot be executed, while representing irrelevant objects will increase the complexity of representation without any corresponding gain in value.
+
+% However, they find that the best-fitting model is instead one in which a decision maker modifies their construal throughout, rather than planning statically with a single construal held fixed.
+% In this dynamic value-guided construal model, the value of a representation depends also on the current state $s$ that the decision maker is planning from.
+% Computing the value of a construal in a given state is then done by considering the maximal attainable value of transitioning to another state and construal pair from $s, C$, with a complexity term that penalizes large changes in representation:
+% $$
+% \text{VOR}(C, s) = U(s) + \max_{C' \in \mathcal{P}(O)} \left[\sum_{s'} p(s'|s, C') \text{VOR}(s', C') - (|C'| - |C|).\right].
+% $$
+% Predictions for each individual object are obtained by considering how long each object appears in a construal on average.
+% Assuming that the decision maker starts with an initial construal $C_{\text{init}}$ and rationally chooses a construal to use at each step with $\pi(O' | s) \propto \alpha^{-1}\text{VOR}(s, O')$, the representational trace assigned to object $o_i$ is given by the probability that $o_i$ is used to plan with in state $s$, weighted by the probability that state $s$ is visited by the decision maker:
+% $$
+% \mathcal{C}(o) = \sum_{C' \in \mathcal{P}(O)} P(o \in C') \sum_s p(s, C'|s_o, C_{\text{init}}).
+% $$
+
+% \subsubsection{Physics}
+
+% Because our plinko task has continuous state spaces, the dynamic value-guided construal from the planning domain is intractable to implement.
+% As such, we implement a similar baseline that still leverages counterfactual simulation to compute the value of a object, by computing how much worse the predictions would be if the object were changed.
+
+% For a given board, let $p$ to denote the distribution of final ball locations, obtained by simulating multiple paths of the ball with every object in the scene included.
+% For each object, we consider either deleting that object or randomly shifting that object to compute its counterfactual value of representation, giving us the counterfactual deletion and counterfactual translation baselines, respectively.
+% If we let $q_o$ denote the distribution obtained by simulating under this counterfactual world with object $o$ changed, then the value of representation for $o$ is given by the distance between the true distribution $p$ and the counterfactual distribution $q$:
+% $$
+% V(o) = W_1(p, q).
+% $$
+% The construal representation traces for each object are then given by the normalized counterfactual value:
+% $$
+% \mathcal{C}(o) = \frac{V(o)}{\max_{o'} V(o')}.
+% $$
+
+\subsection{Physics experiments details}
+
+The experiments were approved by the MIT Committee on the Use of Humans as Experimental Subjects and comply with all relevant ethical regulations. Informed consent was obtained from all participants before beginning the study.
+
+\subsubsection{Experiment 2A}
+
+\textbf{Participants.}
+We recruited 220 participants through the online platform Prolific. The experiment took 28 minutes on average, and participants were compensated \$6.25 for their time.
+
+\textbf{Procedure.}
+Participants engaged in a two stage (prediction and memory probe) task. They first made predictions for where the ball might fall, and were then probed on their memory of the scene they had just made predictions for.
+We segmented 1/3rd of the trials into ``critical trials'', and the other 2/3rds into ``filler trials'', with only the critical trials containing the second memory phase.
+
+In the prediction stage, participants viewed the initial scene containing the ball suspended above a series of obstacles, and make predictions about where the ball would land, once let go.
+We asked participants to indicate their predictions by clicking 10 times on the ground where they believed the ball would land, and to indicate more or less confidence by concentrating the predictions closer or more diffusely, respectively.
+
+On the critical trials, we presented participants with an additional recall question that probed for their memory of a specific object in the scene.
+We generated the memory test by superimposing the previously viewed original scene on top of a distractor scene in which one object had been randomly translated.
+The shift ranged from 10 to 50 pixels ($1.7$ to $8.3$ percent of the scene) in magnitude, and was applied in a random direction.
+The original and translated object were colored red and blue (randomized between trials); participants were then asked to indicate which object was the original correct one, by indicating their response on a slider ranging from ``definitely sure the red object is in the correct position'', to ``definitely sure the blue object is in the correct position'', with the middle of the slider being labeled ``completely unsure''.
+For participants that set the slider to ``completely unsure'', we code their answer as not correct.
+
+Finally, the participants were shown their score for that given trial.
+For each prediction, we discretized the ground plane into 10 buckets, and calculated the point score for each prediction $\hat{x}$ and ground truth $x$ as $10 - |\hat{x} - x|$.
+We then summed up the point score for each of the 10 predictions to obtain the overall points gained on the trial. This score was not analyzed or used for anything beyond providing participants with motivation.
+The points display was followed by a video showing the actual path that the ball would take, when gravity is turned on.
+
+\textbf{Materials.}
+% Scenarios were constructed in order to ...
+Scenarios were constructed to contain a variety of objects that interacted with the ball in different ways.
+Critical stimuli contained objects satisfying at least three of four types of ball-object interactions according to noisy physical simulation. \textit{Early collision} objects were hit by the ball with $> 95\%$ probability, and were always hit in the top half of the environment, \textit{late collision} objects were also hit with $> 95\%$ probability but were contacted in the lower half of the world, \textit{maybe collision} objects were hit by the ball between $40$ and $60$ percent of the time, and \textit{no collision} objects were never hit by the ball. We used the noisy simulator from Allen et al., \parencite*{allen_rapid_2020} to estimate these probabilities for each world, as stimulus creation necessarily was done before experiments and parameter fitting.
+After running Experiment 2A, a mixed effects model regressing object type on memory with random intercepts by participants showed a statistically significant effect ($\chi^2(3)=268.37~p\approx 0$), verifying that our procedure did produce objects with substantially different memory profiles.
+The trials used in this experiment can be seen in the heatmaps of Extended Figures \ref{fig:extended-plinko-heatmaps1} and \ref{fig:extended-plinko-heatmaps2}, and code for running the experiments can be found at \url{https://github.com/chentoast/physics_repr}.
+
+Filler trials were generated by procedurally filling the world with 8-12 objects, and placing the ball at a random horizontal position. We then manually narrowed down the list of generated candidates to 12 worlds.
+
+
+% \subsubsection{Experiment 1a: Norming of predictions}
+
+% We ran a separate experiment on the same stimuli used in Experiment 1 to calibrate our physics simulator within the \shortmodel~model to human expectations.
+
+% \textbf{Participants.}
+% We recruited X participants...
+
+% \textbf{Procedure.}
+% Participants would be shown a trial with one of the obstacles highlighted...
+% They were asked to judge how likely the ball would be to make contact with the highlighted obstacle on a scale...
+
+% \textbf{Materials.}
+% The critical trials from Experiment 1 were used as stimuli. Three condition blocks were created, each containing all of the critical trials, but selecting a different obstacle used in the memory test from Experiment 1 for each block. These blocks were constructed to have an equal number of ``early collision'', ``no collision'', and ``late collision''/``maybe collision'' obstacles. Participants were randomly assigned to one of the three condition blocks, and the order of stimuli presented was randomized.
+
+\subsubsection{Experiment 2B: Distinguishing \shortmodel~and VGC}
+
+\textbf{Participants.}
+
+We recruited 50 participants from Prolific. The experiment took 15 minutes on average, and participants were compensated \$4.50 for their time.
+
+\textbf{Procedure.}
+The procedure was identical to Experiment 1 except that the predictions were discretized: the ground area was segmented into five ``buckets'' and participants were instructed to select the bucket that the ball was most likely to fall into. The feedback and memory test phases were otherwise the same.
+
+\textbf{Materials.}
+The filler trials were the same as in Experiment 1. However, the critical trials were constructed to have two different types of obstacles for the memory test. These obstacle types were chosen because the \shortmodel~and VGC models would produce a different ordering of representational strength between the two types.
+
+Half of the trials were constructed to have a ``counterfactually irrelevant'' object: an obstacle that was certain to be hit by the ball (similar to the ``early collision'' obstacles), but in such a way that, due to the geometry of other obstacles, the bucket that the ball was almost certain to end up in ($>95\%$ under the simulation model) was the same bucket that the ball would end up in if the lure obstacle were removed from the scene. These objects had high relevance under the \shortmodel~model as they were always contacted, but because the outcome would barely differ, had little relevance under the VGC model.
+
+The other half of the trials were constructed to have a ``counterfactually relevant'' object: an obstacle that was only likely to be contacted about half the time according to the noisy simulation model, but if it is contacted, would certainly change the ending bucket the ball would land in as compared to if that obstacle were not there. These objects would have high relevance under the VGC model because its inclusion always makes a difference in the outcome, but only moderate relevance under the \shortmodel~model as they are included only in the half of simulations that involves the ball contacting them.
+
+The trials used in this experiment can be seen in the heatmaps of Supplemental Figures \ref{fig:extended-plinko-vgc-heatmaps1},\ref{fig:extended-plinko-vgc-heatmaps2}.
+
+

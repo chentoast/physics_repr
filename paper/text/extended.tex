@@ -1,0 +1,114 @@
+\newpage
+
+\setcounter{secnumdepth}{0}
+\section{Extended Data Figures}
+\setcounter{secnumdepth}{3}
+
+\renewcommand{\thetable}{E\arabic{table}}
+\renewcommand{\thefigure}{E\arabic{figure}}
+\renewcommand{\theequation}{E\arabic{equation}}
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\setcounter{footnote}{0}
+\setcounter{equation}{0}
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.70\linewidth]{figures/navigation_recall_heatmap.pdf}
+    \caption{Model predictions and human results for the four mazes tested in Experiment 1C. The center cross obstacle was present in all mazes, and was not probed in the memory tests. Darker green objects were more likely to be recalled by participants, and more likely to be represented in the models.}
+    \label{fig:extended-navigation-recallheatmap}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.83\linewidth]{figures/navigation_inithover_heatmap1.pdf}
+    \caption{Model and human predictions for the mazes tested in Experiment 1D. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
+    \label{fig:extended-navigation-hoverheatmap1}
+\end{figure}
+
+% \begin{figure}
+%     \centering
+%     \includegraphics[width=0.50\linewidth]{figures/navigation_inithover_heatmap2.pdf}
+%     \caption{Model and human predictions for the mazes 7-12 tested in Experiment 1D. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
+%     \label{fig:extended-navigation-hoverheatmap2}
+% \end{figure}
+
+% \begin{figure}
+%     \centering
+%     \includegraphics[width=0.99\linewidth]{figures/navigation_inithover_heatmap3.pdf}
+%     \caption{Caption}
+%     \label{fig:extended-navigation-hoverheatmap3}
+% \end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.70\linewidth]{figures/navigation_crithover_heatmap.pdf}
+    \caption{Model and human predictions for the four mazes tested in Experiment 1E. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
+    \label{fig:extended-navigation-hoverheatmap4}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.99\linewidth]{figures/navigation_scatterplots_extended.png}
+    \caption{Scatterplots comparing JIT (upper rows) and VGC (lower rows) predictions against human results for each of the 9 dependent measures studied in \textcite{ho2022people}. Awareness denotes explicit judgments of how aware participants were of each object in the maze; Recall denotes the probability of correct recall in the memory probe; Confidence denotes participants' confidence in their answer on the memory probe; Hover denotes the probability an object is hovered by the mouse during the process-tracing experiments; and Hover Duration is the average log duration that each object was hovered over for.
+    Gray dashed lines denote the line of best fit; for measures that lie in a $[0, 1]$ range, the blue dashed line denotes the identity line.
+    }
+    \label{fig:extended-navigation-scatterplots}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.99\linewidth]{figures/theoretical_example.png}
+    \caption{\textbf{A.} A procedurally generated world where JIT represents less than half the objects as VGC. The scatterplot is the same as Fig.~\ref{fig:navigation-results}C, labeling the world in current focus.
+    \textbf{B.} JIT predictions for each object, with darker green representing objects more likely to be included in the construal. Gray lines denote trajectories that did not encounter the highlighted object, and orange lines denote trajectories that did encounter and represent the object.
+    \textbf{C.} VGC predictions for each object, with darker green representing higher utility objects (note that all objects have high utility).
+    Lines denote rollouts sampled from the construal policy that represents all objects except for the highlighted one.
+    Gray trajectories attain the optimal trajectory value, while orange lines do not.
+    For objects on the periphery of the maze, JIT samples paths that often avoid those objects entirely, whereas when those same objects are excluded from the construal, VGC finds many paths that will consistently try to move through the excluded objects and thus incur low value.
+    }
+    \label{fig:extended-theory-example}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=0.90\linewidth]{figures/plinko_heatmaps1.pdf}
+    \caption{Model predictions and human recall for the worlds 1-8 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \label{fig:extended-plinko-heatmaps1}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.90\linewidth]{figures/plinko_heatmaps2.pdf}
+    \caption{Model predictions and human recall for the worlds 9-16 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \label{fig:extended-plinko-heatmaps2}
+\end{figure}
+
+% \begin{figure}
+%     \centering
+%     \includegraphics[width=0.50\linewidth]{figures/plinko_heatmaps3.pdf}
+%     \caption{Model predictions and human recall for the worlds 11-16 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+%     \label{fig:extended-plinko-heatmaps3}
+% \end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.99\linewidth]{figures/plinko_model_comparison.pdf}
+    \caption{Model comparisons visualizing predictive power of the JIT model and a set of alternative predictors for human memory in Experiment 2A. In order from top to bottom, these alternative predictors are: VGC, a \textit{reconstructive baseline} (see Supplemental Fig.~\ref{fig:supp-metacognitive-results}) using counterfactual simulation to determine recall, the average distance of the distractor stimulus to the true object, number of objects in the world, proximity of the probed object to its nearest neighboring object, and the average standard deviation of positions. Bar lengths denote the change in AIC when removing that predictor from a mixed effects model with random intercepts by participant and all predictors as covariates. Except for the neighbor proximity, all other predictors do not explain substantial variance on top of JIT.}
+    \label{fig:extended-plinko-modelcomparison}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/exp_vgc_heatmaps1.pdf}
+    \caption{Model predictions and human recall for the worlds 1-8 in Experiment 2B. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \label{fig:extended-plinko-vgc-heatmaps1}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/exp_vgc_heatmaps2.pdf}
+    \caption{Model predictions and human recall for the worlds 9-15 in Experiment 2B. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \label{fig:extended-plinko-vgc-heatmaps2}
+\end{figure}
+
