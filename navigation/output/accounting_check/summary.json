@@ -1,0 +1,31 @@
+{
+  "worlds": 40,
+  "cost_settings": 225,
+  "original_winners": {
+    "vgc": 5,
+    "ours": 119,
+    "full": 101
+  },
+  "random_corrected_winners": {
+    "vgc": 5,
+    "ours": 118,
+    "full": 101,
+    "random": 1
+  },
+  "random_changed_aggregate_cells": 1,
+  "random_changed_world_cells": 510,
+  "vgc_bound_sensitive_cells": 1,
+  "vgc_bound_sensitive_settings": [
+    {
+      "alpha": 0.0,
+      "beta": 3.72759372031494,
+      "original": "vgc",
+      "random_corrected": "vgc",
+      "vgc_lower_bound": "ours",
+      "per_world_random_changes": 0
+    }
+  ],
+  "random_mean_size_before": 6.65,
+  "random_expected_size_after": 3.825,
+  "limitations": "No simulations rerun. Random uses expectation. VGC bounds are not corrected estimates; original per-construal utilities were not found. Selection remains U-size, not reoptimized for each beta."
+}

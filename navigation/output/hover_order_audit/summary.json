@@ -1,0 +1,40 @@
+{
+  "exp4a": {
+    "participants": 167,
+    "trials": 1948,
+    "grids": 12,
+    "distinct_obstacle_counts": {
+      "1": 98,
+      "2": 182,
+      "3": 262,
+      "4": 366,
+      "5": 366,
+      "6": 364,
+      "7": 310
+    },
+    "trials_with_2_or_more": 1850,
+    "trials_with_3_or_more": 1668,
+    "median_tile_events": 16.0,
+    "obstacle_tile_events": 38185,
+    "events_entering_after_first_move": 0,
+    "events_crossing_first_move": 0
+  },
+  "exp4b": {
+    "participants": 179,
+    "trials": 2106,
+    "grids": 4,
+    "distinct_obstacle_counts": {
+      "1": 166,
+      "2": 396,
+      "3": 574,
+      "4": 583,
+      "5": 387
+    },
+    "trials_with_2_or_more": 1940,
+    "trials_with_3_or_more": 1544,
+    "median_tile_events": 11.0,
+    "obstacle_tile_events": 27552,
+    "events_entering_after_first_move": 0,
+    "events_crossing_first_move": 0
+  }
+}

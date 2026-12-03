@@ -1,16 +1,24 @@
-\documentclass[12pt,man,floatsintext]{apa7}
+% Science Advances revision format, following the AAAS Science-family LaTeX template
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\frenchspacing
+\usepackage{xcolor}
 
 \usepackage{url}
 % \usepackage{cmbright}
 \usepackage{amssymb}
 \usepackage{amsmath}
 \usepackage{amsthm}
+% Times text and math; loaded after amssymb and amsthm to avoid symbol clashes
+\usepackage{newtxtext,newtxmath}
 \usepackage{graphicx}
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{comment}
 \usepackage{algorithmic}
 \usepackage{booktabs}
+% Holds back supplementary figures and tables until the end of the supplement (see text/appendix.tex)
+\usepackage{environ}
 \linespread{1.5}
 \usepackage{hyperref}
 
@@ -21,14 +29,39 @@
 % \usepackage{subfig}
 \usepackage{bbm}
 % \usepackage{newtxtext,newtxmath}
-\usepackage[style=apa]{biblatex}
+% Numbered citations in order of appearance, e.g. (1), (2, 3), (4-6), with full author lists
+\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=99,maxcitenames=2,giveninits=true,doi=false,isbn=false,url=false,eprint=false]{biblatex}
+\makeatletter
+\let\mkbibbrackets\mkbibparens
+\renewcommand*{\bibopenbracket}{(}
+\renewcommand*{\bibclosebracket}{)}
+\makeatother
+\renewcommand*{\multicitedelim}{\addcomma\space}
+\DeclareFieldFormat{labelnumberwidth}{#1.}
+\DeclareNameAlias{default}{given-family}
+\DeclareNameAlias{sortname}{given-family}
+\renewcommand*{\finalnamedelim}{\addcomma\space}
+\DeclareFieldFormat[article,inproceedings,incollection,unpublished,misc]{title}{#1}
+\DeclareFieldFormat{journaltitle}{\mkbibemph{#1}}
+\DeclareFieldFormat[article]{volume}{\mkbibbold{#1}}
+\renewbibmacro{in:}{}
 % \usepackage{apacite}
 \usepackage{float} % Roger Levy added this and changed figure/table
                    % placement to [H] for conformity to Word template,
                    % though floating tables and figures to top is
                    % still generally recommended!
 \usepackage{lineno}
-\captionsetup[figure]{font={small,stretch=1.2}}
+\captionsetup[figure]{font={small,stretch=1.2},labelfont=bf,labelsep=period,name=Fig.}
+\captionsetup[table]{labelfont=bf,labelsep=period}
+
+% Unnumbered headings: second level bold, third level bold italic, fourth level italic and run-in
+\setcounter{secnumdepth}{0}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus.2ex}{\normalfont\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-3.25ex\@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}{\normalfont\normalsize\bfseries}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-3.25ex\@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}{\normalfont\normalsize\bfseries\itshape}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{3.25ex \@plus1ex \@minus.2ex}{-1em}{\normalfont\normalsize\itshape}}
+\makeatother
 
 \usepackage{verbatim}
 \newcommand{\detailtexcount}[1]{%
@@ -40,17 +73,28 @@
   \input{#1-words.sum} words%
 }
 % \usepackage[margin=1in]{geometry}
-% \linenumbers
+\linenumbers
 
 % \title{People Interleave Simulation and Representation for Memory-Efficient Planning and Reasoning}
 % \shorttitle{Interleaved Simulation and Representation for Planning and Reasoning}
 % \title{People Incrementally Construct World Models for Planning and Reasoning}
 % \shorttitle{Incremental World Modeling for Planning and Reasoning}
 \title{``Just in Time'' World Modeling Supports Human Planning and Reasoning}
-\shorttitle{Just in Time World Modeling}
+% Short title (50 characters max): Just in Time World Modeling
 
-\authorsnames[1,1,{2},1,1]{Tony Chen,Sam Cheyette, Kelsey R Allen, Joshua B Tenenbaum, Kevin A Smith}
-\authorsaffiliations{{MIT Department of Brain and Cognitive Sciences},{UBC Departments of Computer Science and Psychology}}
+% Placeholders that still need author input before submission
+\newcommand{\tbd}[1]{\textcolor{red}{[#1]}}
+\author{
+  Tony~Chen$^{1\ast}$,
+  Sam~Cheyette$^{1}$,
+  Kelsey~R.~Allen$^{2}$,
+  Joshua~B.~Tenenbaum$^{1}$,
+  Kevin~A.~Smith$^{1}$\and
+  \small$^{1}$Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology\and
+  \small$^{2}$Departments of Computer Science and Psychology, University of British Columbia.\and
+  \small$^\ast$Corresponding author. Email: chent777@mit.edu
+}
+\date{}
 
 \newcommand{\chisqtest}[3]{$\chi ^2 (#1) = #2,~p=#3$}
 \newcommand{\makeci}[3]{$#1$, 95\% CI = [$#2$, $#3$]}
@@ -69,7 +113,7 @@
 %     We tested our model's predictions in a grid-world planning task and intuitive physical prediction task, and show that our model can explain human behavior and working memory, providing a concrete algorithmic proposal for how people efficiently construct reduced representations for mental simulation.
 % }
 
-\abstract{Probabilistic mental simulation is thought to play a key role in human reasoning, planning, and prediction, yet the demands of simulation in complex environments exceed realistic human capacity limits. A theory with growing evidence is that people simulate using \emph{simplified representations} of the environment that abstract away from irrelevant details, but it is unclear how people determine these simplifications efficiently.  Here, we present a ``Just-in-Time'' framework for simulation-based reasoning that demonstrates how such representations can be constructed online with minimal added computation. The model uses a tight interleaving of simulation, visual search, and representation modification, with the current simulation guiding where to look and visual search flagging objects that should be encoded for subsequent simulation. Despite only ever encoding a small subset of objects, the model makes high-utility predictions. We find strong empirical support for this account over alternative models in a grid-world planning task and a physical reasoning task across a range of behavioral measures. Together, these results offer a concrete algorithmic account of how people construct reduced representations to support efficient mental simulation.
+\newcommand{\abstracttext}{Probabilistic mental simulation is thought to play a key role in human reasoning, planning, and prediction, yet the demands of simulation in complex environments exceed realistic human capacity limits. A theory with growing evidence is that people simulate using \emph{simplified representations} of the environment that abstract away from irrelevant details, but it is unclear how people determine these simplifications efficiently.  Here, we present a ``Just-in-Time'' framework for simulation-based reasoning that demonstrates how such representations can be constructed online with minimal added computation. The model uses a tight interleaving of simulation, visual search, and representation modification, with the current simulation guiding where to look and visual search flagging objects that should be encoded for subsequent simulation. Despite only ever encoding a small subset of objects, the model makes high-utility predictions. We find strong empirical support for this account over alternative models in a grid-world planning task and a physical reasoning task across a range of behavioral measures. Together, these results offer a concrete algorithmic account of how people construct reduced representations to support efficient mental simulation.
 }
 
 % \abstract{
@@ -90,15 +134,21 @@
 
 \maketitle
 
-\begin{center}
-    \textbf{Significance Statement}
-\end{center}
+\begin{abstract}
+\noindent\abstracttext
+\end{abstract}
+
+% The significance statement is not part of the Science Advances format.
+% \begin{center}
+%     \textbf{Significance Statement}
+% \end{center}
 % Real world planning and prediction problems require mentally simulating future states of the world to determine what happens next, or to consider the result of taking an action. 
-Planning and prediction problems require mentally simulating future states of the world to determine what happens next. But there are often many more objects in the world than people can plausibly consider at once within their simulations. A popular theory proposes that people navigate this challenge by choosing a subset of task-relevant objects to represent, but it is unclear how they decide what objects are relevant in the first place. Here, we propose that people use the current simulation itself to guide what to represent next, interleaving partial simulations with visual scans that pick out objects which might be important for future simulation steps. We formalize this proposal in a computational model, and show that our model explains what objects people remember better than alternatives.
+% Planning and prediction problems require mentally simulating future states of the world to determine what happens next. But there are often many more objects in the world than people can plausibly consider at once within their simulations. A popular theory proposes that people navigate this challenge by choosing a subset of task-relevant objects to represent, but it is unclear how they decide what objects are relevant in the first place. Here, we propose that people use the current simulation itself to guide what to represent next, interleaving partial simulations with visual scans that pick out objects which might be important for future simulation steps. We formalize this proposal in a computational model, and show that our model explains what objects people remember better than alternatives.
 % Our model provides a mechanistic explanation for how people are able to mentally simulate complex scenes given limited memory.
-\newpage
+% \newpage
 
 \input{text/intro}
+\section{Results}
 \input{text/model}
 \input{text/results}
 \input{text/discussion}
@@ -107,28 +157,23 @@ Planning and prediction problems require mentally simulating future states of th
 \input{text/methods}
 %TC:endignore
 
-\section{Data Availability}
-Data from the experiments are available at \url{https://github.com/chentoast/physics_repr}.
-
-\section{Code Availability}
-Code for the model and experimental analyses can be found at \url{https://github.com/chentoast/physics_repr}.
-
 %TC:ignore
-\section{Author Contributions}
-TC, SC, KS, and JT formulated the model; TC implemented the model, ran the behavioral experiments, and analyzed the data; TC, KA, and KS conceived of the main project; TC, SC, KS wrote the manuscript with assistance from KA and JT.
-%TC:endignore
+\printbibliography[title={References}]
 
-%TC:ignore
-% \section{Acknowledgements}
-% The authors would like to acknowledge Lionel Wong, Fred Callaway, and Tracey Mills for helpful feedback and comments. This project was funded under XX grant XXX; TC was additionally supported by an NDSEG fellowship.
-%TC:endignore
+\section*{Acknowledgments}
+We thank Lionel Wong, Fred Callaway, and Tracey Mills for helpful feedback and comments.
+\paragraph*{Funding:} This work was supported by the Office of Naval Research [ONR-MURI - N00014-24-1-2603]; T.C. was additionally supported by an NDSEG fellowship.
+\paragraph*{Author contributions:} T.C., S.C., K.A.S., and J.B.T. formulated the model; T.C. implemented the model, ran the behavioral experiments, and analyzed the data; T.C., K.R.A., and K.A.S. conceived of the main project; T.C., S.C., and K.A.S. wrote the manuscript with assistance from K.R.A. and J.B.T.
+\paragraph*{Competing interests:} The authors declare that they have no competing interests.
+\paragraph*{Data, code, and materials availability:} Data from the experiments and code for the model and analyses are available at \url{https://github.com/chentoast/physics_repr}. This study did not generate any new materials.
 
-%TC:ignore
-\printbibliography
+\subsection*{Supplementary Materials}
+Supplementary Text\\
+Figs. S1 to S27\\
+Tables S1 and S2
 % \include{text/extended}
 \include{text/appendix}
 %TC:endignore
 
 \end{document}
-
 

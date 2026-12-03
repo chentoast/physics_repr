@@ -566,6 +566,7 @@ class AStarRolloutStraight(AStarRolloutNoFloor):
             {
                 "visitations": [],
                 "proposed plans": [],
+                "end_position": start,
                 "construal_traces": [0 if i not in construal else 1 for i in range(len(grid.obstacles))],
                 "steps_since_flagged": steps_since_flagged.copy(),
                 "construal": construal.copy(),
@@ -613,6 +614,7 @@ class AStarRolloutStraight(AStarRolloutNoFloor):
                     break
             else:
                 node = proposed
+            data_item["end_position"] = node
             data_item["construal_traces"] = [(1 / steps) ** decay if steps > 0 else 0 for steps in steps_since_flagged]
             data_item["steps_since_flagged"] = steps_since_flagged.copy()
             data_item["construal"] = construal.copy()

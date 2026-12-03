@@ -1,0 +1,9 @@
+\begin{figure}[t!]
+    \centering
+    \includegraphics[width=0.99\linewidth, trim=0cm 0cm 0cm 0cm, clip]{figures/plinko-model_split-v4.png}
+    \caption{\textbf{The \model~model.} The  \model~model for  constructing representations for planning and reasoning, and the two test domains. \textbf{Left:} a grid world task where the goal is to navigate an agent from start (blue circle) to goal (green square). \textbf{Right:} a physical prediction task, where the goal is to predict where a ball will land after falling through an array of obstacles. \shortmodel~incrementally updates a representation in between steps of simulation and perceptual lookahead.
+    At each step of a model run, the state of the simulation is first incremented (simulate). Then, this state is used to guide a visual search of the scene to find potential collisions (lookahead), and any objects flagged by this search are then included in the representation (encode), to drive the next steps of simulation.
+    In the planning domain, simulation is implemented as a stochastic variant of the $A^\star$ search algorithm \parencite{zhi2020online}, and in the physics domain, simulation is implemented as a probabilistic physics simulation engine \parencite{battaglia_simulation_2013}.
+    }
+    \label{fig:intro}
+\end{figure}

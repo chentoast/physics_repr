@@ -1,0 +1,48 @@
+exp4b : grid-specific conditional next-choice model; participant-cluster robust SE
+4634 choices; 13459 candidate rows
+Call:
+coxph(formula = Surv(rep(1, nrow(d)), chosen) ~ strata(choice) + 
+    grid:jit_z + grid:start_z + grid:cursor_z - 1, data = d, 
+    ties = "breslow", cluster = participant)
+
+  n= 13459, number of events= 4634 
+
+                    coef exp(coef) se(coef) robust se      z Pr(>|z|)    
+grid12:jit_z     0.37172   1.45023  0.06016   0.06342  5.861 4.59e-09 ***
+grid13:jit_z     0.19163   1.21122  0.06597   0.06430  2.980 0.002879 ** 
+grid14:jit_z     0.49430   1.63936  0.04475   0.05304  9.319  < 2e-16 ***
+grid15:jit_z     0.53669   1.71033  0.05253   0.07158  7.498 6.49e-14 ***
+grid12:start_z  -0.08096   0.92223  0.07982   0.08650 -0.936 0.349301    
+grid13:start_z   0.19894   1.22011  0.08439   0.08315  2.393 0.016733 *  
+grid14:start_z   0.16485   1.17922  0.03951   0.04290  3.842 0.000122 ***
+grid15:start_z   0.07470   1.07756  0.04359   0.05052  1.478 0.139303    
+grid12:cursor_z  1.07012   2.91572  0.13280   0.15191  7.045 1.86e-12 ***
+grid13:cursor_z  0.63230   1.88193  0.10883   0.10055  6.289 3.20e-10 ***
+grid14:cursor_z  0.63936   1.89527  0.04885   0.04937 12.952  < 2e-16 ***
+grid15:cursor_z  0.52788   1.69533  0.04319   0.03650 14.462  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+                exp(coef) exp(-coef) lower .95 upper .95
+grid12:jit_z       1.4502     0.6895    1.2807     1.642
+grid13:jit_z       1.2112     0.8256    1.0678     1.374
+grid14:jit_z       1.6394     0.6100    1.4775     1.819
+grid15:jit_z       1.7103     0.5847    1.4865     1.968
+grid12:start_z     0.9222     1.0843    0.7784     1.093
+grid13:start_z     1.2201     0.8196    1.0366     1.436
+grid14:start_z     1.1792     0.8480    1.0841     1.283
+grid15:start_z     1.0776     0.9280    0.9760     1.190
+grid12:cursor_z    2.9157     0.3430    2.1649     3.927
+grid13:cursor_z    1.8819     0.5314    1.5453     2.292
+grid14:cursor_z    1.8953     0.5276    1.7205     2.088
+grid15:cursor_z    1.6953     0.5899    1.5783     1.821
+
+Concordance= 0.707  (se = 0.016 )
+Likelihood ratio test= 1576  on 12 df,   p=<2e-16
+Wald test            = 810.9  on 12 df,   p=<2e-16
+Score (logrank) test = 1417  on 12 df,   p=<2e-16,   Robust = 150.9  p=<2e-16
+
+  (Note: the likelihood ratio and score tests assume independence of
+     observations within a cluster, the Wald and robust score tests do not).
+
+Equal-grid mean JIT effect: 0.3985869 SE: 0.03501859 95% CI: 0.3299504 0.4672233 p: 5.131834e-30 

@@ -1,73 +1,65 @@
-\section{\shortmodel~Explains Human Planning}
+\subsection{\shortmodel~explains human planning}
 
-\subsection{Representations for planning}
+\subsubsection{Representations for planning}
 
 \input{figtex/navigation-heatmaps}
 
 
-The primary experimental evidence for value-guided construals comes from measures of memory and attention in the grid-world planning task of \textcite{ho2022people}. We re-analyze the behavioral data from all 9 experiments in that paper (see Supplementary Section~\ref{sec:supp-reanalysis-planning} for full details). In each experiment, the task consisted of two phases, a ``planning phase'' and an ``execution phase.''
-In the ``planning phase,'' participants were first shown an image of a grid-world --- like the one shown in Figure~\ref{fig:intro} (left) --- and asked to plan a path from start to goal.
+The primary experimental evidence for value-guided construals comes from measures of memory and attention in the grid-world planning task of \textcite{ho2022people}. We re-analyze the behavioral data from all five experiments in that paper, comprising nine dependent measures (see Supplementary Text section~\ref{sec:supp-reanalysis-planning} for full details). In each experiment, the task consisted of two phases, a ``planning phase'' and an ``execution phase.''
+In the ``planning phase,'' participants were first shown an image of a grid-world --- like the one shown in Fig.~\ref{fig:intro} (left) --- and asked to plan a path from start to goal.
 In the ``execution phase,'' obstacles were masked out and the participant was asked to execute their plan by moving the agent to the goal using a keyboard. 
 
 
-We highlight results from three experiments in their paper (see the Supplemental Figure~\ref{fig:extended-navigation-scatterplots} for comparisons across all experiments): one that probed human memory in a way that is directly comparable to our physical prediction experiments, and two that probe attention, as these experiments most directly test the dynamics of representation formation that we expect \shortmodel~to capture. We label the memory experiment and two attention experiments as 1A, 1B, and 1C; they correspond respectively to experiments 3, 4, and 5 in \textcite{ho2022people}.
+We highlight results from three experiments in their paper (see fig.~\ref{fig:extended-navigation-scatterplots} for comparisons across all experiments): one that probed human memory in a way that is directly comparable to our physical prediction experiments, and two that probe attention, as these experiments most directly test the dynamics of representation formation that we expect \shortmodel~to capture. We label the memory experiment and two attention experiments as 1A, 1B, and 1C; they correspond respectively to experiments 3, 4, and 5 in \textcite{ho2022people}.
 In Experiment 1A, participants' memory for the location of objects was probed immediately after generating a plan in the execution phase.
-Participants were shown the original world except for one object replaced with two colored objects placed in different positions: one in the original position of the object and another shifted into a nearly position. They were then asked to identify which object was in the original, correct position and how confident they were on an eight-point scale.  In Experiments 1B and 1C, which aimed to capture the dynamics of human attention, the objects were masked out during the planning stage and could only be revealed by hovering over them with a mouse. The dependent measure in these experiments was the proportion of participants who hovered their mouse over that object for any amount of time in the planning phase.
+Participants were shown the original world except for one object replaced with two colored objects placed in different positions: one in the original position of the object and another shifted into a nearby position. They were then asked to identify which object was in the original, correct position and how confident they were on an eight-point scale.  In Experiments 1B and 1C, which aimed to capture the dynamics of human attention, the objects were masked out during the planning stage and could only be revealed by hovering over them with a mouse. The dependent measure in these experiments was the proportion of participants who hovered their mouse over that object for any amount of time in the planning phase.
 
 % We find that 
 %We fit the free parameters of our model to maximize the correlation between our model's predicted object encoding and human memory, and use the best fitting parameters for the dynamic VGC model as found in \parencite{ho2022people}---which were also fit to maximize correlation.
-Results showing predictions of both the \shortmodel~model and the VGC model against human data from experiments 1A-C are shown in Figures \ref{fig:navigation-heatmaps} and \ref{fig:navigation-results}.
-Free parameters for each model were fit to maximize $R^2$ with human predictions.
+Results showing predictions of both the \shortmodel~model and the VGC model against human data from Experiments 1A--1C are shown in Figs.~\ref{fig:navigation-heatmaps} and \ref{fig:navigation-results}A.
+Free parameters for each model were fit to maximize $R^2$ with human responses.
 In experiment 1A, we predict recall accuracy by computing the average model probability that an object is retained in the final construal.
-We obtain these predictions by simulating many different runs of the \shortmodel~model and computing the proportion of runs in which an object is present in the final construal; a prediction of 0.5 for an object therefore indicates that the object was present in the final construal in 50\% of runs.
-The \shortmodel~model has a higher correlation, lower RMSE, and higher log-likelihood than VGC (\shortmodel: $r=0.95$, $\text{RMSE}=0.08$, $LL\text{: }-1,763$; VGC: $r=0.93,\text{ RMSE}=0.10$, $LL\text{: }-1,809$) while having one fewer free parameter. However, the predictions from the \shortmodel~model and the VGC model were highly correlated ($r=0.95$).
+Within each model run, an object is either included in or excluded from the construal. We obtain these predictions by simulating many different runs of the \shortmodel~model and computing the proportion of runs in which an object is present in the final construal; a prediction of 0.5 for an object therefore indicates that the object was present in the final construal in 50\% of runs.
+The \shortmodel~model has a higher correlation, lower RMSE, and higher log-likelihood than VGC (\shortmodel: $r=0.95$, $\text{RMSE}=0.08$, $LL=-1{,}763$; VGC: $r=0.93$, $\text{RMSE}=0.10$, $LL=-1{,}809$) while having one fewer free parameter. However, the predictions from the \shortmodel~model and the VGC model were highly correlated ($r=0.95$).
 We also compare the probability of an object being included in the final construal to the probability an object was hovered during the planning stage in Experiments 1B and 1C.
 Because there is no influence of memory on the probability of an object being hovered, we fix the \shortmodel~memory decay parameter $\gamma$ to 0 for these experiments. 
-Again, we find that our model explains human information seeking better than the value-guided construal solution in both Experiment 1B (\shortmodel: $r=0.88$,  RMSE $=0.18$, $LL = -8,093$; VGC: $r=0.65,\text{ RMSE}=0.40$, $LL=-11,864$) and Experiment 1C (\shortmodel: $r=0.95,\text{ RMSE}=0.14,~LL=-5,892$; VGC: $r=0.74$,\text{ RMSE}=0.29, $LL=-7,607$).
+Again, we find that our model explains human information seeking better than the value-guided construal solution in both Experiment 1B (\shortmodel: $r=0.88$, $\text{RMSE}=0.18$, $LL=-8{,}093$; VGC: $r=0.65$, $\text{RMSE}=0.40$, $LL=-11{,}864$) and Experiment 1C (\shortmodel: $r=0.95$, $\text{RMSE}=0.14$, $LL=-5{,}892$; VGC: $r=0.74$, $\text{RMSE}=0.29$, $LL=-7{,}607$).
 
-% We also calculated semi-partial correlation coefficients to estimate the additional variance explained by dynamic VGC over ours. We find a modest 
-% A mixed effects model with random intercepts by subject also shows a significant positive effect of our model on predicting recall accuracy: $\chi^2=XX, p<XX.$
+To test JIT's predictions about the online dynamics of information acquisition, we analyzed the order in which participants revealed obstacles during planning. Using the existing fitted parameters, we compared the average order in which participants first revealed each obstacle with the model's average encoding order, with ranks normalized within each trial or model run before averaging. These measures were strongly correlated across obstacles in both hover experiments ($r=0.84$ and $0.93$ for Experiments 1B and 1C, respectively; Fig.~\ref{fig:navigation-results}B). This correspondence remained after controlling for distance from the starting position (partial $r=0.66$ and $0.90$, respectively). These results support the pattern of information acquisition predicted by JIT's simulation and lookahead processes.
 
-% Next, we show results from the process tracing experiments of \parencite{ho2022people} provide an external measure of people's planning traces, by masking the grid and revealing obstacles only when hovered by a mouse.
-
-%next find that \shortmodel is a better predictor of within-trial planning dynamics, by analyzing
-
-%To test whether \shortmodel~can explain online dynamics of human planning, we next analyzed the process-tracing experiments from \parencite{ho2022people}. In this variant, the objects were masked out during the planning stage and could only be revealed by hovering over them with a mouse.
-
-% Again, we find that our model performs favorably compared to the value-guided construal solution, in both experiments with $R^2=(0.76, 0.90), LL=(-8104.62,-5893.57)$ for our model in experiments 3 and 4, and $R^2=(0.42, 0.55), LL=(-11863.99
 % , -7607.26)$ for value-guided construal. 
-
-\subsection{
-The Efficiency of \shortmodel~Representations
-}
-\label{sec:efficiency}
 
 \input{figtex/navigation-results}
 
-Next, we conduct a series of simulation analyses to analyze the efficiency of representations that \shortmodel~finds in the planning task. We procedurally generate a set of 40 random grid worlds with a random number of objects, and analyze both the complexity of representations found by a set of models, and the computational overhead of constructing these representations.
-To do so, we compute an \textit{algorithmic value} $V$ that, given an algorithm $A$, trades off the utility of planning, the complexity of representation, and the computational cost of planning, and then score \shortmodel~along with a series of baselines on this measure:
+\subsubsection{The efficiency of \shortmodel~representations}
+\label{sec:efficiency}
+
+\input{figtex/navigation-theory}
+
+The empirical results show that \shortmodel~closely captures human behavioral patterns in the grid-world task, but do not establish its efficiency relative to VGC. To examine how these models trade off computational cost, representation size, and plan utility, we conduct a theoretical analysis of \shortmodel, VGC, and other algorithms in 40 procedurally generated grid worlds. This analysis contains only model simulations, without human data. We score each algorithm by its average \textit{algorithmic value}, a resource-rational measure that balances planning utility against the costs of computation and representation:
+
 
 
 
 %We show that although our model is motivated by algorithmic plausibility and does not explicitly instantiate a resource rational tradeoff, it still finds representations that are often more efficient but equally performant as compared to the optimal representations derived by \textcite{ho2022people}.
 
-$$
-V(\text{A}) = \mathbb{E}[U(\text{A})] - \alpha \cdot C_{\text{computation}}(\text{A}) - \beta \cdot C_{\text{representation}}(\text{A}).
-$$
+\begin{equation}
+V(\text{A}) = \mathbb{E}[U(\text{A})] - \alpha \cdot C_{\text{computation}}(\text{A}) - \beta \cdot C_{\text{representation}}(\text{A})
+\end{equation}
 
 
-Above, the utility of planning with an algorithm A is the negative length of the found plan, the cost of computation is the number of grid states visited by search, and the cost of representation is the number of objects included in the construal.
-We compare \shortmodel~against three alternative models: a \textit{maximal} baseline that always plans with all objects included, a \textit{random} baseline that plans with a randomly selected construal, and a modified \textit{VGC} model adapted to use heuristic search instead of policy iteration, so that the measure of computational cost can be consistent across all models.
-For each $\alpha$ and $\beta$ within a wide range, we find the model with the highest utility, and visualize the results in Fig.~\ref{fig:navigation-results}B. 
-We find \shortmodel~achieves the highest value across many cost settings except in two regimes: VGC wins when there are no computational costs at all and only a low cost of representation ($\alpha$ is $0$ with low $\beta$), and the maximal model performs best when computation is expensive and representation is cheap (high $\alpha$ and low $\beta$).
+Above, the utility of planning with an algorithm A is the negative length of the found plan, the cost of computation is the number of grid states visited by search, and the cost of representation is the number of objects included in the construal. For this theoretical analysis, we set \shortmodel's forgetting parameter to zero ($\gamma = 0$), so that every object encoded during planning remains in the construal. \shortmodel~can produce suboptimal plans as a result of replanning and stochastic search. The algorithms can therefore differ in plan utility as well as in computational and representational cost. We use search visits as a proxy for computational cost, supported by evidence linking them to human response times \parencite{van2023expertise}.
+We compare \shortmodel~against three alternative models: a \textit{maximal} baseline that always plans with all objects included, a \textit{random} baseline that plans with a randomly selected construal, and a modified \textit{VGC} model adapted to use heuristic search instead of policy iteration, so that the measure of computational cost can be consistent across all models. For \shortmodel, computational cost includes search during replanning as objects are added to the construal; for VGC, it includes the searches used to evaluate candidate construals.
+Because the human costs of computation and representation are unknown, we vary $\alpha$ and $\beta$ over a wide range to assess how sensitive the relative efficiency of these algorithms is to different cost assumptions. For each setting, we identify the model with the highest algorithmic value under the assumed costs (Fig.~\ref{fig:navigation-theory}A). 
+We find \shortmodel~achieves the highest value across many cost settings except in two regimes: VGC wins when there are no computational costs at all and only a low cost of representation ($\alpha$ is $0$ with low $\beta$), and the maximal model performs best when computation is expensive and representation is cheap (high $\alpha$ and low $\beta$). When computation is unpenalized, VGC benefits by being able to freely evaluate construals to maximize plan utility. When computation is expensive but representation is cheap, Maximal avoids costly construal search and repeated replanning by representing every object from the outset. \shortmodel~is favored across many other cost settings because it balances representation size and search effort through incremental encoding. Across the 40 worlds, \shortmodel's plans were a median of about 3 steps longer than VGC's (21.0 vs.\ 18.0 steps), but its search visited far fewer grid states (73 vs.\ 3,121) and it represented fewer objects (2.6 vs.\ 4.0).
 %Aside from the degenerate case where computational costs do not matter at all, the \shortmodel~model dominates in most regimes except for when computation is expensive and representation is cheap (high $\alpha$ and low $\beta$)---in which case the maximal model performs the best. The only case in which VGC produces plans with higher utility than JIT is when the cost of computation is zero and the cost of representation is very small (top-left of Fig.~\ref{fig:navigation-results}B).
 
 A key feature of \shortmodel~is that it computes a representation that supports the currently simulated trajectory, and not the representation necessary for planning the optimal trajectory.
 In many cases, an object might be deemed relevant by VGC because, if the object were not represented, an optimal plan would travel through that object; 
 %its existence changes an otherwise optimal path into a suboptimal one, 
 however, according to \shortmodel, that same object might be bypassed entirely during planning if the initial plan happened to take a different path.
-This leads our model to represent \textit{fewer} objects than VGC on average, as shown in Fig.~\ref{fig:navigation-results}C (see also Supplemental Figure~\ref{fig:extended-theory-example}).
-So while VGC produces optimal construals \emph{under the assumption that all planning must be performed with that representation}, \shortmodel~only considers objects relevant to the singular \emph{current} plan and will therefore often not include objects picked out by the definition of optimiality used for VGC.
+This leads our model to represent \textit{fewer} objects than VGC on average, as shown in Fig.~\ref{fig:navigation-theory}B (see also fig.~\ref{fig:extended-theory-example}). The smaller representations produced by \shortmodel~therefore reflect differences in which objects were encoded.
+So while VGC produces optimal construals \emph{under the assumption that all planning must be performed with that representation}, \shortmodel~only considers objects relevant to the singular \emph{current} plan and will therefore often not include objects picked out by the definition of optimality used for VGC.
 
 \input{figtex/physics-experiment}
 
@@ -77,7 +69,7 @@ So while VGC produces optimal construals \emph{under the assumption that all pla
 % Altogether, these results show that under certain assumptions on the cost of representing objects and the cost of search, \shortmodel~presents an end-to-end resource rational solution for planning in these tasks.
 
 % \subsection{Explaining human representations for physical prediction}
-\section{\shortmodel~Explains Representations for Physical Prediction}
+\subsection{\shortmodel~explains representations for physical prediction}
 
 While we have demonstrated that \shortmodel~can explain the representations that people form during planning, we have proposed this as a general cognitive framework people use for constructing representations for simulation-based reasoning.
 We therefore next show how \shortmodel~predicts human representations in the domain of physical prediction as a demonstration of the generality of this framework.
@@ -96,39 +88,39 @@ We therefore next show how \shortmodel~predicts human representations in the dom
 
 % why plinko? need an environment with both irrelevant and relevant objects (so that different models make different predictions). its a task that is easy for people but in principle difficult for a realistic model of physical simulation, an interesting tension. its been used in previous work. it's the simplest starting point to test our model in: mostly static objects, interactions are purely local, perceptual access is maintained throughout simulation.
 
-\subsection{Representations for physical prediction}
+\subsubsection{Representations for physical prediction}
 
 % The grid-world results show that our model can predict human representation traces in a planning task.
 % We now turn to the different setting of physical simulation, showing how the same principles can explain human behavior across different domains.
 % In our physical simulation task, the motion of objects is not goal directed, and the state space is continuous, making the computation of the optimal construal functionally impossible. Nevertheless, we show here that because our environments also share the same kind of local structure, our model can be applied here with only minor changes.
 
-We adapt the Plinko environments originally proposed in \textcite{gerstenberg2018happened} as our primary experimental domain.
+We adapt the Plinko environments originally proposed in \textcite{gerstenberg2021happened} as our primary experimental domain.
 An example of the task is shown in Fig.~\ref{fig:physics-experiment}A: given a static image of a scene with a ball suspended in mid-air, the goal is to predict where the red ball will land once gravity is turned on.
 We use memory probes to externalize the representations of objects that people are forming in these tasks; assuming that objects that are more deeply or frequently encoded during simulation are remembered better \parencite{craik1975depth}.
 % Importantly, we do not suggest that memory for objects is purely driven by representation for simulation; there are many other factors (including visual saliency, memory decay) influencing working memory that we either control for in experiments or deem out of scope and address in the discussion.
 
 % We ran an experiment testing $(N=220)$ participants in the plinko task \ref{fig:intro}. 
-In Experiment 2A, participants were presented with a Plinko world, and made predictions by clicking on the spots where they think the ball is likely to land. On critical trials (comprising of a third of all trials), participants were probed for their memory of a single selected object in the world: we showed participants the original world and a distractor world with the probed object shifted by a random translation, and asked them to identify which world was the correct one that they had just made predictions for.  Judgments used a sliding scale sliding scale with extreme ends indicating surety in one of the two objects being in the original world, and the middle labeled as uncertain about the original location. We transformed these responses into `recall' measures indicating the proportion of participants having any evidence for the correct object, and `confidence' measures indicating the average position of the slider as a proportion between the middle and the end.
+In Experiment 2A, participants were presented with a Plinko world, and made predictions by clicking 10 times on the spots where they thought the ball was likely to land. On critical trials (comprising about a third of all trials), participants were probed for their memory of a single selected object in the world: we showed participants the world with the probed object presented in both its original location, as well as a location shifted by a random translation, and asked them to identify which object was in the correct location for the world that they had just made predictions for.  Judgments used a sliding scale with extreme ends indicating surety in one of the two objects being in the original world, and the middle labeled as uncertain about the original location. We transformed these responses into `recall' measures indicating the proportion of participants having any evidence for the correct object, and `confidence' measures indicating the average position of the slider as a proportion between the middle and the end.
 
 % As in the planning domain, our model predicts that the memory for a given object should be proportional to the probability that object is encountered during simulation.
 % We first verify this prediction by binning objects into four categories according to how many times the object was hit by the ball under noisy mental simulation, and where the ball hit the object: no collision ($<$ 5\% hit chance), maybe collision (40-60\% hit chance), late collision ($>$ 95\% hit rate, located in the bottom half of the world), and early collision ($>$ 95\% hit chance, located in the top half of the world).
 % We find a significant main effect of object type on memory, controlling for individual level effects ($\chi^2=321.08,~p \approx 0).$
 
-\subsubsection{Comparing the \shortmodel~model against people}
+\paragraph{Comparing the \shortmodel~model against people.}
 
 We next consider how well our model can predict the exhibited memory patterns, by correlating the model probability of an object being included in the final construal against the average human recall for the same object.
-Our model in the physics domain has four total free parameters: three noise parameters that govern the behavior of the probabilistic simulator, and the decay parameter that governs how quickly object traces fade over time. We fit the simulation noise parameters to a separate norming experiment (see Supplementary Section \ref{sec:supp-param-fit}) and fit the decay parameter to maximize the correlation between model predictions and human recall.
+Our model in the physics domain has four total free parameters: three noise parameters that govern the behavior of the probabilistic simulator, and the decay parameter that governs how quickly object traces fade over time. We fit the simulation noise parameters to a separate norming experiment (see Supplementary Text section~\ref{sec:supp-param-fit}) and fit the decay parameter to maximize the correlation between model predictions and human recall.
 % The best fitting decay parameter was $\gamma=0.05$, indicating little to no recency bias in memory.
 
-We find a strong correlation between the representation trace of our model and both recall ($r=0.87,\text{RMSE}=0.18$; Fig.~\ref{fig:physics-experiment}B) and confidence ($r=0.96$; Fig.~\ref{fig:physics-experiment}C).
+We find a strong correlation between the representation trace of our model and both recall ($r=0.87$, $\text{RMSE}=0.18$; Fig.~\ref{fig:physics-experiment}B) and confidence ($r=0.96$; Fig.~\ref{fig:physics-experiment}C).
 This effect is not driven by individual variation among participants; 
 we find that JIT is a good explanatory factor beyond accounting for individual differences in recall
 %when controlling for individual effects using a mixed effects model, we again find a strong significant association: 
-$(\chi^2(1)=310.33,~~p\approx0)$.
+($\chi^2(1)=263.34$, $p<0.001$).
 % In contrast, we find that the VGC model does a worse job of explaining human memory
-After fitting free parameters of the VGC model to human recall, we find that VGC has a slightly lower correlation to human data, and higher error: (recall: $r=0.82,\text{RMSE}=0.28$, confidence: $r=0.90$).
-Similar to the planning memory experiment (1A), JIT and VGC predictions are highly correlated with each other ($r=0.93$), but partial correlations show that JIT explains substantial variation on top of VGC ($r_{\text{JIT|VGC}}=0.49$), while VGC barely improves on \shortmodel: ($r_{\text{VGC|JIT}}=0.08$; see Fig.~\ref{fig:physics-heatmaps}, Supplemental Fig.~\ref{fig:extended-plinko-modelcomparison} and Section~\ref{sec:supp-vgc-phys} for further detail).
-Furthermore, additional control experiments suggest that participants' memory is not driven by low level visual processes such as passive fixation (Supplementary Section \ref{sec:supp-attention}) or scene layout statistics (Supplementary Section \ref{sec:supp-visual}).
+After fitting free parameters of the VGC model to human recall, we find that VGC has a slightly lower correlation to human data, and higher error (recall: $r=0.82$, $\text{RMSE}=0.28$; confidence: $r=0.90$).
+Similar to the planning memory experiment (1A), JIT and VGC predictions are highly correlated with each other ($r=0.93$), but partial correlations show that JIT explains substantial variation on top of VGC ($r_{\text{JIT|VGC}}=0.49$), while VGC barely improves on \shortmodel~($r_{\text{VGC|JIT}}=0.08$; see Fig.~\ref{fig:physics-heatmaps}, fig.~\ref{fig:extended-plinko-modelcomparison} and Supplementary Text section~\ref{sec:supp-vgc-phys} for further detail).
+Furthermore, additional control experiments suggest that participants' memory is not driven by low level visual processes such as passive fixation (Supplementary Text section~\ref{sec:supp-attention}) or scene layout statistics (Supplementary Text section~\ref{sec:supp-visual}).
 
 \input{figtex/physics-results}
 
@@ -163,7 +155,7 @@ Furthermore, additional control experiments suggest that participants' memory is
 
 
 
-\subsubsection{Experimentally distinguishing VGC and \shortmodel}
+\paragraph{Experimentally distinguishing VGC and \shortmodel.}
 
 Experiment 2A showed that the \shortmodel~model was able to explain patterns of human recall for a physical prediction task, but \shortmodel's behavior was highly correlated with that of VGC.
 % and VGC were highly correlated and so the explanatory power of JIT over and above that of VGC remains inconclusive.
@@ -174,7 +166,7 @@ We therefore designed Experiment 2B to include stimuli that would explicitly dis
 In this experiment, the procedure was the same as Experiment 2A except that in the prediction phase, the ground was segmented into five equally sized buckets, and participants selected which bucket they believed the ball would fall into. These buckets were used to make the outcomes of prediction more coarse. We constructed critical worlds containing two types of objects where VGC and \shortmodel~made opposite predictions. 
 ``Counterfactually Relevant'' objects make a large difference to the final prediction, but are contacted only half of the time under noisy simulation (Fig.~\ref{fig:physics-results}A), and ``Counterfactually Irrelevant'' objects are contacted by the ball but made no difference to the bucket the ball would land in (Fig.~\ref{fig:physics-results}B). VGC predicts that counterfactually irrelevant objects have low value and should not be represented at all, while predicting that counterfactually relevant objects should be represented more strongly. Conversely, \shortmodel~predicts that counterfactually irrelevant objects should be represented to a higher degree than counterfactually relevant objects, as they show up more frequently in simulation. 
 
-We reuse the exact same model parameters fit to Experiment 2A in order to compare the generality of each of the models. \shortmodel's predictions align well with human memory $(r=0.84,\text{RMSE}=0.11$, see Fig.~\ref{fig:physics-results}C), while VGC predicts the opposite pattern as people $(r=-0.65,\text{RMSE}=0.31)$. These results suggest \shortmodel~as a better model of how people form construals.
+We reuse the exact same model parameters fit to Experiment 2A in order to compare the generality of each of the models. \shortmodel's predictions align well with human memory ($r=0.84$, $\text{RMSE}=0.11$; see Fig.~\ref{fig:physics-results}C), while VGC predicts the opposite pattern to people ($r=-0.65$, $\text{RMSE}=0.31$). These results suggest that \shortmodel~is a better model of how people form construals.
 %Thus in critical tests, \shortmodel~explains peoples' representations, whereas VGC does not.
 
 

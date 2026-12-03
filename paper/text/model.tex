@@ -1,14 +1,14 @@
-\section{The \model~model}
+\subsection{The \model~model}
 
 We propose the \model~(\shortmodel) model as a model of memory-efficient and time-efficient mental simulation that selectively represents a subset of the scene.
 Inspired by ``just-in-time'' principles---implemented across a variety of fields including computer science \parencite{aycock2003brief} and logistics \parencite{pisch2020managing}---that defer tasks until the results are needed, the \shortmodel~model defers representing objects until just before that representation is relevant for the current simulation.
 % Inspired by systems such as just-in-time compilers and just-in-time supply chains that, the \shortmodel~model defers representing objects until just before that representation is relevant for the current simulation.
 %At a high level, it does this by deferring the representation of objects: encoding them on an as-needed basis, so that the only objects represented are the ones that are in practice relevant for the current simulated trajectory.
 The framework we describe is general, requiring only three interacting components.
-First is a \textit{construal} that contains object-centric information to support simulation.
+First is a \textit{construal} that maintains object-centric information to support simulation. The construal is an intentionally simplified implementation of a working memory buffer, abstracting over the detailed mechanisms by which object information is stored, maintained, and forgotten.
 Next is a \textit{simulator} that, given a current state $s$, the current construal, and optionally an action $a$, probabilistically forecasts possible future states: $P(s'|s,a)$.
 Last is a \textit{perceptual lookahead} module that uses the current state of the simulation to guide a local visual search to scan the scene for potential upcoming interactions and objects to include in the representation.
-The construal is built up by a loop of simulating, looking ahead, and encoding, each step of which we detail next. Because our experiments only probe working memory after the behavioral task is complete, model predictions are generated using the final contents of the construal, at the end of simulation.
+The construal is built up by a loop of simulating, looking ahead, and encoding, each step of which we detail next. Because our experiments only probe working memory after the behavioral task is complete, model predictions are generated using the final contents of the construal, at the end of simulation. Because each run is stochastic, \shortmodel~produces predictions by repeating this entire process many times and aggregating the results across runs.
 % We assume fallible memory, so that the longer a previously relevant object has not been used, the higher the probability it is forgotten from the construal.
 % The outcome of this iterative process is a \textit{construal} of the scene: the final contents of the representational sketchpad including the set of objects whose effects are modeled in simulation: $C \subseteq O$.
 % The construal is built up by an iterative process of simulating, looking ahead, and encoding, each step of which we detail next.
@@ -20,29 +20,30 @@ The tasks that we consider require tracking or moving a single object through a 
 
 \noindent \textbf{Simulate.}
 At each step, the state is incremented by sampling from the simulator's probability distribution: $s' \sim p(s'|s,a)$. The collection of states sampled so far produces a \textit{trajectory}, which we label as $\tau = (s_1, s_2, \ldots s_n).$
-\shortmodel~produces predictions by sampling many such trajectories and aggregating their results.
 
 \noindent \textbf{Lookahead.}
 After taking a simulation step, the model scans the visual scene for potential interactions that may be imminent, to identify objects that are not yet represented, but need to be.
-Based on evidence that people's attention is guided by their current simulation or plan \parencite{gerstenberg2017eye,callaway2024revealing,huber2004ball,pelz2001oculomotor,hayhoe2005eye,da2025attention}, we assume that people will attend to objects that could interfere with the simulated trajectory. This selection may involve overt shifts of gaze or covert shifts of attention without eye movements.
-% People's eyes naturally extrapolate from their current simulation or plan \parencite{gerstenberg2017eye,callaway2024revealing,huber2004ball,pelz2001oculomotor,hayhoe2005eye,da2025attention}, and by this tracing process we assume they will look at objects that will interfere with this simulated path.
+The lookahead component provides an idealized implementation of top-down visual attention as guided by the current simulation. This implementation abstracts over the details of how objects are inspected and assessed before they enter the construal. In our tasks, lookahead takes the form of visual attention directed towards the external scene, but in other tasks it may correspond instead to attention directed towards internally retrieved information.
+Based on evidence that people's attention is guided by their current simulation or plan \parencite{gerstenberg2017eye,callaway2024revealing,huber2004ball,pelz2001oculomotor,hayhoe2005eye,da2025attention,ahuja_behavioral_2019}, we assume that people will attend to objects that could interfere with the simulated trajectory. This selection may involve overt shifts of gaze or covert shifts of attention without eye movements.
 This procedure draws inspiration from accounts of visual attention that describe the environment as a kind of external memory \parencite{o1992solving}:
 even if the simulated trajectory unknowingly violates physical constraints like interpenetration, the model can still check the trajectory against the visual scene to find an error and identify the offending object.
 
 \noindent \textbf{Encode.}
-After lookahead, the construal is first updated with the new objects flagged by the lookahead module: $C \leftarrow C \bigcup \{o: o \in \ell(s)\}$. Then, the construal is culled, probabilistically forgetting objects that have not been relevant for some time.
+After lookahead, the construal is first updated with the new objects flagged by the lookahead module: $C \leftarrow C \cup \{o: o \in \ell(s)\}$. Then, the construal is culled, probabilistically forgetting objects that have not been relevant for some time.
 Intuitively, objects that are encountered early in simulation often do not need to be revisited; and so continuing to encode an object that was previously represented but is not currently needed is wasteful.
 % We therefore assume that objects are stochastically dropped from the representation with probability according to a power law \parencite{anderson1989human}, controlled by a decay parameter $\gamma$ ($p(\text{forget object } o) \propto t^{-\gamma}$,
 % where $t$ is the number of steps since object $o$ has been encoded).
-We assume that objects are dropped from the construal with probability proportional to $t^{-\gamma}$, where $\gamma$ is a free parameter that controls the rate of memory decay and $t$ is the number of steps since object $o$ has been encoded. This assumption is consistent with evidence showing that human memory decay follows a power-law function \parencite{anderson1989human,wixted1991form}. 
+We assume that the probability that an object $o$ remains in the construal decays as a power law, $t^{-\gamma}$, where $\gamma$ is a free parameter that controls the rate of memory decay and $t$ is the number of steps since $o$ was encoded; when $\gamma=0$, encoded objects are never forgotten. This assumption is consistent with evidence showing that human memory decay follows a power-law function \parencite{anderson1989human,wixted1991form}. 
 $\gamma$ is the only parameter required by the \shortmodel~framework, but domain-specific simulators introduce additional parameters.
 
-
-\subsection{Domains for testing the \shortmodel~model}
+\subsubsection{Domains for testing the \shortmodel~model}
 
 We test the \shortmodel~model in two domains to demonstrate its generality: planning and physical reasoning. The tasks we use share two key features. First, relevant interactions in both cases are always \emph{spatially local}---i.e., objects require proximity to affect each other. This allows for efficient lookahead, which only needs to consider a limited set of prospective objects that are close to the simulation trajectory. Second, scenes are always \textit{perceptually available} throughout the task, allowing objects to be accessed on demand by querying the external visual scene.
 
-\subsubsection{Planning}
+The \shortmodel~model adopts a myopic approach by treating objects as relevant only when they affect the current simulated trajectory.
+While this approach is well suited to the tasks we consider, it may be less efficient in tasks where identifying the relevance of an early interaction requires reasoning about its consequences much later in the plan or simulation. We revisit this point in the discussion.
+
+\paragraph{Planning.}
 
 We use the same task as \textcite{ho2022people} for the planning domain (see Fig.~\ref{fig:intro}, \emph{Left}). An agent is placed in a grid world and must move their avatar to a green goal. However, there are walls blocking the movement of the avatar -- there is always a cross in the middle of the world, and a number of other L-shaped walls that move between scenarios.
 
@@ -51,13 +52,13 @@ Because the avatar and goal are task-relevant, and because the cross is always i
 Simulation is implemented using a stochastic variant of an $A^\star$ planner \parencite{zhi2020online} that expands search nodes probabilistically. 
 Our choice of planner mirrors the use of heuristic search in other models of human planning \parencite{van2023expertise}, and computational evidence supporting noisy action evaluation and selection \parencite{solway2015evidence}.
 % Heuristic search algorithms such as $A^\star$ are widely used in models of human planning \parencite{olieslagers2024backward,van2023expertise}, and stochastic search is supported by computational models treating action evaluation and selection as noisy processes \parencite{solway2015evidence}.
-The $A^\star$ planner uses a Manhattan distance heuristic and a straight line tiebreak bias, such that when reconstructing a plan from the sequence of visited states, the planner will favor plans that travel in a straight line. This simulator is parameterized by two free parameters that allows search to trade off between exhaustively exploring every possible state versus myopically expanding towards the goal.
+The $A^\star$ planner uses a Manhattan distance heuristic and a straight line tiebreak bias, such that when reconstructing a plan from the sequence of visited states, the planner will favor plans that travel in a straight line. This simulator is parameterized by two free parameters that allow search to trade off between exhaustively exploring every possible state versus myopically expanding towards the goal.
 
-\subsubsection{Physical reasoning}
+\paragraph{Physical reasoning.}
 
-For the physical reasoning task, we consider a variant of the task introduced in \textcite{gerstenberg2018happened}: a blue ball is dropped through a number of bumper objects and the goal is to predict where the ball will land on the green floor (see Fig.~\ref{fig:intro}, \emph{Right}). The model's representation of the scene initially contains only the ball and the floor; the bumpers must be added via \shortmodel. We assume that simulation is probabilistic, including uncertainty about the initial position of the ball -- with a single free parameter defining the standard deviation of the x-position -- as well as noise in how collisions resolve -- including two parameters defining the uncertainty over the direction and magnitude of collisions \parencite{allen_rapid_2020,smith2013sources,wang2024probabilistic}.
+For the physical reasoning task, we consider a variant of the task introduced in \textcite{gerstenberg2021happened}: a blue ball is dropped through a number of bumper objects and the goal is to predict where the ball will land on the green floor (see Fig.~\ref{fig:intro}, \emph{Right}). The model's representation of the scene initially contains only the ball and the floor; the bumpers must be added via \shortmodel. We assume that simulation is probabilistic, including uncertainty about the initial position of the ball -- with a single free parameter defining the standard deviation of the x-position -- as well as noise in how collisions resolve -- including two parameters defining the uncertainty over the direction and magnitude of collisions \parencite{allen_rapid_2020,smith2013sources,wang2024probabilistic}.
 
-\subsection{An alternate model: Value Guided Construal}
+\subsubsection{An alternate model: Value-guided construal}
 
 We compare our \shortmodel~model to the \emph{Value Guided Construal} (VGC) model proposed by \textcite{ho2022people}. VGC proposes that people should choose the construal that jointly optimizes the utility that can be obtained by planning using this construal, while minimizing the number of objects contained in that construal.
 %In our model, a construal is built up incrementally as simulation occurs.
@@ -73,25 +74,14 @@ We compare our \shortmodel~model to the \emph{Value Guided Construal} (VGC) mode
 %where $U(\pi_C)$ is the utility obtained by planning with the optimal policy with only objects in $C$ represented, and $|C|$ refers to the number of objects in $C$.
 This objective formalizes the parsimony of a representation: excluding an important object leads to infeasible plans or impossible physics, while representing irrelevant objects increases the complexity of representation without any gain in value.
 
-While both models approach the construction of a construal from resource-rational principles, the way that construals are produced -- and hence the implicit definition of the utility of a construal -- diverge.
+While both models approach the construction of a construal from resource-rational principles, the way that construals are produced -- and hence the implicit definition of the utility of a construal -- diverges.
 VGC chooses a construal that explicitly optimizes the utility of a planner or simulator using that representation for the specific task, prior to simulation. For \shortmodel, the goal is simply to produce realizable plans and simulations with minimal representations, rather than explicitly optimizing the construal for a particular task. Thus there are two key scenarios in which \shortmodel~and VGC will differ:
-%is computed through an explicit optimization prior to simulation, 
 
-
-% This single constraint is nonetheless sufficient to produce compact representations of a scene.
-% \shortmodel, in contrast, does not involve an explicit optimization prior to simulation, but instead adds objects to a construal as they are needed. 
-%This formulation implicitly defines the utility of a construal as the 
-
-% \shortmodel~predicts that objects are represented with a probability proportional 
-
-% ``need probability'' \parencite{anderson1989human} -- how likely that each object is to be used in simulation -- while VGC directly optimizes the representational strength of each object to maximize the utility of a planner or simulator using that representation.
-% Thus there are two key scenarios in which \shortmodel~and VGC will differ:
-
-\begin{itemize}
-    \item There are two plans which initially seem viable, but one becomes nonviable due to objects encountered late in the path. In this case VGC will always represent the blocking object as it affects planning overall, but \shortmodel~will only represent the blocking object if it commits to the blocked direction (see Supplemental Figure \ref{fig:extended-theory-example}).
-    \item A set of objects changes the trajectory of simulation, but in such a way that it does not change the ultimate outcome. In this case, \shortmodel~will represent those objects as they become relevant to the simulation, whereas VGC will ignore the objects since including them will not change the utility of the construal, but will increase the representational costs (see Fig.~\ref{fig:physics-results}B)
-\end{itemize}
+\begin{enumerate}
+    \item There are two plans which initially seem viable, but one becomes nonviable due to objects encountered late in the path. In this case VGC will always represent the blocking object as it affects planning overall, but \shortmodel~will only represent the blocking object if it commits to the blocked direction (see fig.~\ref{fig:extended-theory-example}).
+    \item A set of objects changes the trajectory of simulation, but in such a way that it does not change the ultimate outcome. In this case, \shortmodel~will represent those objects as they become relevant to the simulation, whereas VGC will ignore the objects since including them will not change the utility of the construal, but will increase the representational costs (see Fig.~\ref{fig:physics-results}B).
+\end{enumerate}
 
 \textcite{ho2022people} propose four variants of the VGC model, so to compare against \shortmodel, we use their best fitting variant. This variant assumes that decision-makers modify their construal throughout the process of making their plans. Thus the best construal is the weighted average of the optimal construals at each point in the plan. In effect, this predicts that objects that are close to the start of a plan will have lower memory strengths as they are only relevant to the plan for short periods of time, whereas objects nearer to the goal will be better represented, as those objects are relevant throughout the plan. This best fitting VGC model has four total free parameters: a noise floor and noise ceiling, and two scaling parameters that control the randomness in the construal selection process.
 
-For further details on the implementation of VGC, see \textcite{ho2022people} and the Supplementary Materials Section~\ref{sec:supp-vgc-phys}.
+For further details on the implementation of VGC, see \textcite{ho2022people} and Supplementary Text section~\ref{sec:supp-vgc-phys}.

@@ -1,0 +1,114 @@
+[
+  {
+    "experiment": "2A",
+    "world_number": 1,
+    "world": "lh_ll_unlink_plinko_0091",
+    "source": "experiments/assets/exp1/targets/lh_ll_unlink_plinko_0091/lh_ll_unlink_plinko_0091.json",
+    "path_samples": 191
+  },
+  {
+    "experiment": "2A",
+    "world_number": 2,
+    "world": "lh_hl_unlink_plinko_0036",
+    "source": "experiments/assets/exp1/targets/lh_hl_unlink_plinko_0036/lh_hl_unlink_plinko_0036.json",
+    "path_samples": 167
+  },
+  {
+    "experiment": "2A",
+    "world_number": 3,
+    "world": "hh_hl_unlink_plinko_0393",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0393/hh_hl_unlink_plinko_0393.json",
+    "path_samples": 176
+  },
+  {
+    "experiment": "2A",
+    "world_number": 4,
+    "world": "lh_ll_unlink_plinko_0217",
+    "source": "experiments/assets/exp1/targets/lh_ll_unlink_plinko_0217/lh_ll_unlink_plinko_0217.json",
+    "path_samples": 198
+  },
+  {
+    "experiment": "2A",
+    "world_number": 5,
+    "world": "lh_hl_unlink_plinko_0110",
+    "source": "experiments/assets/exp1/targets/lh_hl_unlink_plinko_0110/lh_hl_unlink_plinko_0110.json",
+    "path_samples": 193
+  },
+  {
+    "experiment": "2A",
+    "world_number": 6,
+    "world": "lh_ll_unlink_plinko_0060",
+    "source": "experiments/assets/exp1/targets/lh_ll_unlink_plinko_0060/lh_ll_unlink_plinko_0060.json",
+    "path_samples": 121
+  },
+  {
+    "experiment": "2A",
+    "world_number": 7,
+    "world": "hh_hl_unlink_plinko_0315",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0315/hh_hl_unlink_plinko_0315.json",
+    "path_samples": 184
+  },
+  {
+    "experiment": "2A",
+    "world_number": 8,
+    "world": "hh_hl_unlink_plinko_0269",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0269/hh_hl_unlink_plinko_0269.json",
+    "path_samples": 147
+  },
+  {
+    "experiment": "2A",
+    "world_number": 9,
+    "world": "hh_hl_unlink_plinko_0240",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0240/hh_hl_unlink_plinko_0240.json",
+    "path_samples": 179
+  },
+  {
+    "experiment": "2A",
+    "world_number": 10,
+    "world": "lh_hl_unlink_plinko_0049",
+    "source": "experiments/assets/exp1/targets/lh_hl_unlink_plinko_0049/lh_hl_unlink_plinko_0049.json",
+    "path_samples": 189
+  },
+  {
+    "experiment": "2A",
+    "world_number": 11,
+    "world": "hh_hl_unlink_plinko_0202",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0202/hh_hl_unlink_plinko_0202.json",
+    "path_samples": 118
+  },
+  {
+    "experiment": "2A",
+    "world_number": 12,
+    "world": "lh_ll_unlink_plinko_0155",
+    "source": "experiments/assets/exp1/targets/lh_ll_unlink_plinko_0155/lh_ll_unlink_plinko_0155.json",
+    "path_samples": 145
+  },
+  {
+    "experiment": "2A",
+    "world_number": 13,
+    "world": "hh_hl_unlink_plinko_0246",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0246/hh_hl_unlink_plinko_0246.json",
+    "path_samples": 174
+  },
+  {
+    "experiment": "2A",
+    "world_number": 14,
+    "world": "hh_hl_unlink_plinko_0105",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0105/hh_hl_unlink_plinko_0105.json",
+    "path_samples": 134
+  },
+  {
+    "experiment": "2A",
+    "world_number": 15,
+    "world": "hh_hl_unlink_plinko_0252",
+    "source": "experiments/assets/exp1/targets/hh_hl_unlink_plinko_0252/hh_hl_unlink_plinko_0252.json",
+    "path_samples": 158
+  },
+  {
+    "experiment": "2A",
+    "world_number": 16,
+    "world": "lh_hl_unlink_plinko_0111",
+    "source": "experiments/assets/exp1/targets/lh_hl_unlink_plinko_0111/lh_hl_unlink_plinko_0111.json",
+    "path_samples": 155
+  }
+]

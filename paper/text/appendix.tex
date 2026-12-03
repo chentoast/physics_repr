@@ -4,9 +4,22 @@
 
 \newpage
 
-\setcounter{secnumdepth}{0}
-\section{Supplementary Materials}
 \setcounter{secnumdepth}{3}
+
+% Supplementary materials cover page, following the Science Advances template
+\begin{center}
+{\large\bfseries Supplementary Materials for}\\[0.5em]
+{\Large\bfseries ``Just in Time'' World Modeling Supports Human Planning and Reasoning}\\[1em]
+Tony~Chen$^{\ast}$, Sam~Cheyette, Kelsey~R.~Allen, Joshua~B.~Tenenbaum, Kevin~A.~Smith\\[0.5em]
+{\small$^\ast$Corresponding author. Email: chent777@mit.edu}
+\end{center}
+
+\subsubsection*{This PDF file includes:}
+Supplementary Text\\
+Figs. S1 to S27\\
+Tables S1 and S2
+
+\newpage
 
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -18,19 +31,29 @@
 \setcounter{footnote}{0}
 \setcounter{equation}{0}
 
-\section{Additional Figures}
+% Science Advances orders the supplement as text, then figures, then tables.
+% Each supplementary figure and table below is held back and printed at the end of this file, in source order.
+\let\origSMfigure\figure \let\endorigSMfigure\endfigure
+\let\origSMtable\table \let\endorigSMtable\endtable
+\newenvironment{SMfigureout}{\origSMfigure[!htbp]}{\endorigSMfigure}
+\newenvironment{SMtableout}{\origSMtable[!htbp]}{\endorigSMtable}
+\gdef\SMfigures{} \gdef\SMtables{}
+\RenewEnviron{figure}[1][]{\xappto\SMfigures{\noexpand\begin{SMfigureout}\expandonce\BODY\noexpand\end{SMfigureout}}}
+\RenewEnviron{table}[1][]{\xappto\SMtables{\noexpand\begin{SMtableout}\expandonce\BODY\noexpand\end{SMtableout}}}
+
+\section*{Supplementary Text}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.70\linewidth]{figures/navigation_recall_heatmap.pdf}
-    \caption{Model predictions and human results for the four mazes tested in Experiment 1C. The center cross obstacle was present in all mazes, and was not probed in the memory tests. Darker green objects were more likely to be recalled by participants, and more likely to be represented in the models.}
+    \caption{Model predictions and human results for the four mazes tested in Experiment 1A. The center cross obstacle was present in all mazes, and was not probed in the memory tests. Darker green objects were more likely to be recalled by participants, and more likely to be represented in the models.}
     \label{fig:extended-navigation-recallheatmap}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.83\linewidth]{figures/navigation_inithover_heatmap1.pdf}
-    \caption{Model and human predictions for the mazes tested in Experiment 1D. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
+    \caption{Model and human predictions for the mazes tested in Experiment 1B. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
     \label{fig:extended-navigation-hoverheatmap1}
 \end{figure}
 
@@ -51,7 +74,7 @@
 \begin{figure}
     \centering
     \includegraphics[width=0.70\linewidth]{figures/navigation_crithover_heatmap.pdf}
-    \caption{Model and human predictions for the four mazes tested in Experiment 1E. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
+    \caption{Model and human predictions for the four mazes tested in Experiment 1C. Darker green objects were more likely to be hovered by the participant's mouse while planning, and more likely to be represented in the models.}
     \label{fig:extended-navigation-hoverheatmap4}
 \end{figure}
 
@@ -64,10 +87,12 @@
     \label{fig:extended-navigation-scatterplots}
 \end{figure}
 
+
+
 \begin{figure}
     \centering
     \includegraphics[width=0.99\linewidth]{figures/theoretical_example.png}
-    \caption{\textbf{A.} A procedurally generated world where JIT represents less than half the objects as VGC. The scatterplot is the same as Fig.~\ref{fig:navigation-results}C, labeling the world in current focus.
+    \caption{\textbf{A.} A procedurally generated world where JIT represents fewer than half as many objects as VGC. The scatterplot is the same as Fig.~\ref{fig:navigation-theory}B, labeling the world in current focus.
     \textbf{B.} JIT predictions for each object, with darker green representing objects more likely to be included in the construal. Gray lines denote trajectories that did not encounter the highlighted object, and orange lines denote trajectories that did encounter and represent the object.
     \textbf{C.} VGC predictions for each object, with darker green representing higher utility objects (note that all objects have high utility).
     Lines denote rollouts sampled from the construal policy that represents all objects except for the highlighted one.
@@ -79,15 +104,22 @@
 
 \begin{figure}[p]
     \centering
+    \includegraphics[width=0.95\linewidth]{figures/review/exp2a_feedback_stimuli.png}
+    \caption{Stimuli used for Experiment 2A. Ball paths shown in blue.}
+    \label{fig:supp-exp2a-feedback-stimuli}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
     \includegraphics[width=0.90\linewidth]{figures/plinko_heatmaps1.pdf}
-    \caption{Model predictions and human recall for the worlds 1-8 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \caption{Model predictions and human recall for worlds 1--8 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
     \label{fig:extended-plinko-heatmaps1}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.90\linewidth]{figures/plinko_heatmaps2.pdf}
-    \caption{Model predictions and human recall for the worlds 9-16 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \caption{Model predictions and human recall for worlds 9--16 in Experiment 2A. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
     \label{fig:extended-plinko-heatmaps2}
 \end{figure}
 
@@ -101,22 +133,46 @@
 \begin{figure}
     \centering
     \includegraphics[width=0.99\linewidth]{figures/plinko_model_comparison.pdf}
-    \caption{Model comparisons visualizing predictive power of the JIT model and a set of alternative predictors for human memory in Experiment 2A. In order from top to bottom, these alternative predictors are: VGC, a \textit{reconstructive baseline} (see Supplemental Fig.~\ref{fig:supp-metacognitive-results}) using counterfactual simulation to determine recall, the average distance of the distractor stimulus to the true object, number of objects in the world, proximity of the probed object to its nearest neighboring object, and the average standard deviation of positions. Bar lengths denote the change in AIC when removing that predictor from a mixed effects model with random intercepts by participant and all predictors as covariates. Except for the neighbor proximity, all other predictors do not explain substantial variance on top of JIT.}
+    \caption{Model comparisons visualizing predictive power of the JIT model and a set of alternative predictors for human memory in Experiment 2A. In order from top to bottom, these alternative predictors are: VGC, a \textit{reconstructive baseline} (see fig.~\ref{fig:supp-metacognitive-results}) using counterfactual simulation to determine recall, the average distance of the distractor stimulus to the true object, number of objects in the world, proximity of the probed object to its nearest neighboring object, and the average standard deviation of positions. Bar lengths denote the change in AIC when removing that predictor from a mixed effects model with random intercepts by participant and all predictors as covariates. Apart from neighbor proximity, none of the other predictors explains substantial variance on top of JIT.}
     \label{fig:extended-plinko-modelcomparison}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/review/exp2b_feedback_stimuli.png}
+    \caption{Stimuli used for Experiment 2B. Ball paths shown in blue.}
+    \label{fig:supp-exp2b-feedback-stimuli}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.95\linewidth]{figures/exp_vgc_heatmaps1.pdf}
-    \caption{Model predictions and human recall for the worlds 1-8 in Experiment 2B. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+\caption{Model predictions and human recall for worlds 1--8 in Experiment 2B. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
     \label{fig:extended-plinko-vgc-heatmaps1}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.95\linewidth]{figures/exp_vgc_heatmaps2.pdf}
-    \caption{Model predictions and human recall for the worlds 9-15 in Experiment 2B. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
+    \caption{Model predictions and human recall for worlds 9--15 in Experiment 2B. Darker green denotes higher recall accuracy, and lighter green denotes lower recall accuracy. We did not probe memory for the light gray hatched objects.}
     \label{fig:extended-plinko-vgc-heatmaps2}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\linewidth]{figures/plinko_recall_by_category.pdf}
+    \caption{Human recall accuracy and \shortmodel~predictions by obstacle
+    category in Experiment 2A. Human data shows means across participants and SEM error bars. Both human recall and model predictions are highest for early-collision objects, followed by late-collision, potential-collision, and no-collision objects.
+}
+    \label{fig:supp-plinko-recall-category}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\linewidth]{figures/review/exp_vgc2_recall_by_trial.pdf}
+    \caption{Recall accuracy across trial order in Experiment 2B. Points show mean recall accuracy within each five-trial bin;
+    error bars show $\pm 1$ SEM. A logistic mixed-effects model accounting for participant and stimulus differences estimated decreasing recall across trials for counterfactually relevant obstacles and increasing recall for counterfactually irrelevant obstacles; neither within-category slope was statistically significant ($p=0.155$ and $p=0.105$, respectively).}
+    \label{fig:supp-plinko-recall-trial-position}
 \end{figure}
 
 
@@ -128,7 +184,7 @@ We ran two additional experiments to test whether recall on the physics memory p
 
 Additionally, we ran Experiment S3, asking participants to directly rate the probability critical blocks would be contacted, in order to calibrate parameters for the simulation model used in Experiments 2A and 2B.
 
-\subsection{Experiment S1: Testing for visual attention}
+\subsection{Experiment S1: Attention versus simulation relevance}
 \label{sec:supp-attention}
 
 \subsubsection{Participants}
@@ -150,11 +206,11 @@ We also re-use the same memory probes as Experiment 2A. Because colors denote th
 
 \subsubsection{Results}
 
-Results are shown in Supplemental Figure \ref{fig:supp-fgbg}.
+Results are shown in fig.~\ref{fig:supp-fgbg}.
 We again discretized objects into the four object categories defined in the Methods section.
-A mixed effects logistic regression with random interce2pts by participant found a strong main effect of object category, with memory for foreground objects being significantly higher than background objects ($\chi^2(1) = 7.19,~p=0.007$).
-Paired t-tests show that this effect was most significant in the early collision objects: $t(15) = 4.23,~p=0.007$, and non-existent in the no-collision objects: $t(15)=-0.37,~p=0.71$.
-Effects for the middle two object categories are weaker but directionally correct; we find a marginally significant effect for maybe collisions: $t(7) = 2.52,~p=0.04$, and no effect for late collisions: $t(7) = .78,~p=0.46.$
+A mixed effects logistic regression with random intercepts by participant found a strong main effect of object category, with memory for foreground objects being significantly higher than background objects ($\chi^2(1) = 7.19,~p=0.007$).
+Paired t-tests show that this effect was strongest in the early collision objects: $t(15) = 4.23,~p<0.001$, and non-existent in the no-collision objects: $t(15)=-0.37,~p=0.71$.
+Effects for the middle two object categories are weaker but directionally correct; we find a marginally significant effect for maybe collisions: $t(7) = 2.52,~p=0.04$, and no effect for late collisions: $t(7) = 0.78,~p=0.46.$
 % We found an additional interaction between object category and model predictions on recall: the model predicted human recall well on probed foreground objects, but had worse predictive accuracy for background objects as expected ($\chi^2(1)=5.46,~p=0.02$).
 
 \input{figtex/supp-fgbg}
@@ -162,12 +218,12 @@ Effects for the middle two object categories are weaker but directionally correc
 \subsection{Experiment S2: Testing for purely visual processes}
 \label{sec:supp-visual}
 
-While experiment S1 shows that memory for objects cannot be entirely explained by visual attention during simulation, representations could still be driven by a primarily visual process as opposed to simulation.
-In Experiment S2, we present participants with matched scenes that are almost visually identical, yet have very different simulation profiles, and show that human memory patterns differ substantially between these pairs.
+While Experiment S1 shows that memory for objects depends on their relevance to the simulation, and not only on where attention is directed, representations could still be driven by a primarily visual process as opposed to simulation.
+In Experiment S2, we present participants with matched scenes that are visually identical, yet have very different simulation profiles, and show that human memory patterns differ substantially between these pairs.
 
 \subsubsection{Participants}
 
-We recruited 100 participants on Prolific. The median time spent on the task was 18 minutes and participants were compensated \$5.25 for their time.
+We recruited 99 participants on Prolific. Fourteen participants who made inaccurate predictions on a catch trial (more than half of their clicks fell more than 50 pixels from the true landing position) were excluded, leaving 85 participants for analysis. The median time spent on the task was 18 minutes and participants were compensated \$5.25 for their time.
 
 \subsubsection{Procedure}
 
@@ -180,16 +236,16 @@ Matched scenes were generated by swapping the positions of the teleporter entry 
 
 \subsubsection{Materials}
 
-We generated an initial set of candidate worlds using procedural generation procedure.
-After initializing a world with the ball and a set of 5-10 objects, we place the teleporters at random free positions, with the constraint that either the entrance or the exit must be the first object touched by the ball.
-We then proceeded to filter down the candidate set into a set of 10 worlds, and manually edited them to more cleanly distinguish outcomes in the ``entry'' versus ``exit'' variants.
+We generated an initial set of candidate worlds using a procedural generation procedure.
+After initializing a world with the ball and a set of 5--10 objects, we place the teleporters at random free positions, with the constraint that either the entrance or the exit must be the first object touched by the ball.
+We then proceeded to filter down the candidate set into a set of 9 worlds, and manually edited them to more cleanly distinguish outcomes in the ``entry'' versus ``exit'' variants.
 
 \subsubsection{Results}
 
-Results are shown in supplemental figure \ref{fig:supp-teleport}.
+Results are shown in fig.~\ref{fig:supp-teleport}.
 % Probability of correct recall for objects that were hit by the ball were higher than objects not hit by the ball: mean=$0.72$ versus mean=$0.51$.
-A paired t-test shows that memory for the same object differs significantly depending on whether the object was hit by the ball or not: ($t(17)=4.07,~p=0.008$).
-More specifically, we find that while memory for objects that are hit are recalled better than chance: mean: $0.69$, $t(17)=7.79,~p\approx0$, memory for objects that were not hit by the ball was not higher than chance. This is true both for objects that were not hit because of the configuration of the teleporters: $t(17)=1.45,~p=0.17$, and for objects located in the periphery, far from the ball's trajectory in either condition: $t(8)=-0.64,~p=0.54$.
+A paired t-test shows that memory for the same object differs significantly depending on whether the object was hit by the ball or not ($t(17)=4.07$, $p<0.001$).
+More specifically, objects that were hit by the ball were recalled better than chance (mean recall $=0.72$; $t(17)=7.79$, $p<0.001$), whereas recall for objects that were not hit by the ball was not higher than chance. This held both for objects that were not hit because of the configuration of the teleporters ($t(17)=1.64$, $p=0.12$) and for objects located in the periphery, far from the ball's trajectory in either condition ($t(8)=-0.99$, $p=0.35$).
 % However, recall for no collision objects in both entry and exit worlds was not higher than chance: mean: $0.47$, $t(9) = -0.98,~p=0.35.$
 
 \input{figtex/supp-teleport}
@@ -210,12 +266,12 @@ After making predictions for where the ball would land, participants were taken 
 Participants gave their responses on a slider from ``Definitely not going to hit'', to ``Definitely going to hit''.
 
 \subsubsection{Results}
-The fitted parameter values are displayed in Table \ref{tab:supp-plinko-fits}. Noisy simulations with the fitted parameter values are able to closely match the human-normed collision likelihoods for each object $(r=0.97, \text{rmse}=0.09)$, as shown in Supplemental Figure~\ref{fig:supp-plinko-collision}.
+The fitted parameter values are displayed in table~\ref{tab:supp-plinko-fits}. Noisy simulations with the fitted parameter values are able to closely match the human-normed collision likelihoods for each object ($r=0.97$, $\text{RMSE}=0.09$), as shown in fig.~\ref{fig:supp-plinko-collision}.
 
 \begin{figure}
     \centering
     \includegraphics[width=0.5\linewidth]{figures/plinko_collision.pdf}
-    \caption{Model predicted probabilities that the ball will collide with a target object compared to human predicted probabilities. Model predictions were generated using the simulation parameters fit in Supplemental Experiment 3.}
+    \caption{Model predicted probabilities that the ball will collide with a target object compared to human predicted probabilities. Model predictions were generated using the simulation parameters fit in Experiment S3.}
     \label{fig:supp-plinko-collision}
 \end{figure}
 
@@ -234,10 +290,10 @@ The fitted parameter values are displayed in Table \ref{tab:supp-plinko-fits}. N
      & parameter \\
     \midrule
     JIT & $\gamma=0.0$ \\
-    VGC & $\alpha=20.0$ \\
+    VGC & $\alpha=20.1$ \\
     \bottomrule
     \end{tabular}
-    \caption{Left: best-fitting simulation noise parameters for the physics experiments, fit to match human predictions in supplemental experiment S3. Right: other model parameters (the decay parameter $\gamma$ for JIT, and softmax temperature $\alpha$ for VGC) were fit to maximize correlation with human recall in Experiment 2A. These same parameters were re-used to generate model predictions for experiment 2B.}
+    \caption{Left: best-fitting simulation noise parameters for the physics experiments, fit to match human predictions in Experiment S3. Right: other model parameters (the decay parameter $\gamma$ for JIT, and softmax temperature $\alpha$ for VGC) were fit to maximize correlation with human recall in Experiment 2A. These same parameters were re-used to generate model predictions for experiment 2B.}
     \label{tab:supp-plinko-fits}
 \end{table}
 
@@ -246,15 +302,30 @@ The fitted parameter values are displayed in Table \ref{tab:supp-plinko-fits}. N
 
 \subsection{Details on the planning efficiency simulation analysis}
 
-Here, we provide additional details on the simulation analyses visualized in Main text Fig. \ref{fig:navigation-results}.
+Here, we provide additional details on the simulation analyses visualized in Main text Fig. \ref{fig:navigation-theory}.
 
-We procedurally generate a set of 40 10x10 grid worlds to serve as our evaluation set. Grid worlds were constrained to contain between 5-10 objects and contain at least one object-free path from start to goal. Each object was made up of 3-8 continguous tiles.
+Fig.~\ref{fig:supp-resource-obstacle-count} separates search effort, representation size, and plan utility by the total number of obstacles in these environments. JIT requires less search and represents fewer objects than VGC across all obstacle counts examined, with its search-cost advantage increasing with obstacle count. While JIT requires more search and achieves lower plan utility than Maximal, its representation size remains roughly stable as the total number of obstacles increases, whereas Maximal represents every object. This pattern suggests that JIT’s representational savings may become increasingly valuable in more cluttered environments, depending on the relative costs of computation and representation.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/review/resource_use_by_obstacle_count.pdf}
+    \caption{Resource use and planning performance in the 40 procedurally generated grid worlds used for Fig.~\ref{fig:navigation-theory}.
+    Left: mean search visits per world, on a logarithmic scale.
+    Middle: mean number of objects represented.
+    Right: mean plan utility, with higher values indicating better performance.
+    Points show individual worlds with horizontal jitter, while lines connect averages.
+    }
+    \label{fig:supp-resource-obstacle-count}
+\end{figure}
+
+
+We procedurally generate a set of 40 $10\times10$ grid worlds to serve as our evaluation set. Grid worlds were constrained to contain between 5 and 10 objects and contain at least one object-free path from start to goal. Each object was generated from 3--6 contiguous tiles.
 When comparing JIT and VGC, we used fixed-parameter versions of both models. For JIT, we used $\alpha_d=0, \alpha_h=1,$ turning $A^\star$ search into a stochastic greedy best-first search, and fixed $\gamma=0$. For VGC, we use the static model variant, and set $\alpha = 0.1$, mirroring the parameter setting in \textcite{ho2022people}.
 
-Extended data Figure \ref{fig:extended-theory-example} shows a case study of a world with extreme disparity in the amount of objects that JIT and VGC represent. In this world, the maximally valuable construal chooses to represent every object, while JIT only represents only half of the objects on average.
+Fig.~\ref{fig:extended-theory-example} shows a case study of a world with extreme disparity in the number of objects that JIT and VGC represent. In this world, the maximally valuable construal chooses to represent every object, while JIT represents only about half of the objects on average.
 This discrepancy can be explained by visual inspection of the optimized policies and plans found by both models.
 The \shortmodel~model samples trajectories that mostly miss peripheral objects on the edges of the maze, resulting in low encoding strength for those objects.
-Conversely, for VGC, those same objects cause catastrophic failure modes for the optimal construal policy when removed; thus necessitating their inclusion. For example, when removing object 2 from the construal (second column of Extended Fig. \ref{fig:extended-theory-example}), plans that begin by moving upwards may become permanently stuck as they repeatedly attempt to move right, directly into the object. These plans have a value of $-\infty$ as they never reach the goal, and thus dramatically deflate the utility of any construal that does not include object 2.
+Conversely, for VGC, those same objects cause catastrophic failure modes for the optimal construal policy when removed; thus necessitating their inclusion. For example, when removing object 2 from the construal (second column of fig.~\ref{fig:extended-theory-example}), plans that begin by moving upwards may become permanently stuck as they repeatedly attempt to move right, directly into the object. These plans have a value of $-\infty$ as they never reach the goal, and thus dramatically deflate the utility of any construal that does not include object 2.
 
 % 
 % To discuss here:
@@ -279,12 +350,12 @@ $$
 %p(c) \propto \exp (\alpha^{-1}\text{VOR}(c))
 p(c) \propto e^{\text{VOR}(c) / \alpha}
 $$
-We obtain predictions for each object by marginalizing over $p(c)$. For simulation, we use the same set of noise parameters fit to supplementary experiment 3 (see Supplementary Table~\ref{tab:supp-plinko-fits}, and we fit the softmax temperature $\alpha$ via grid-search to maximize the Pearson correlation coefficient $r$ to human recall. The best-fitting softmax temperature was $\alpha=20.03$; results are shown in Fig.~\ref{fig:supp-vgc-plinko}
+We obtain predictions for each object by marginalizing over $p(c)$. For simulation, we use the same set of noise parameters fit to Experiment S3 (see table~\ref{tab:supp-plinko-fits}), and we fit the softmax temperature $\alpha$ via grid-search to maximize the Pearson correlation coefficient $r$ to human recall. The best-fitting softmax temperature was $\alpha=20.10$; results are shown in fig.~\ref{fig:supp-vgc-plinko}.
 
-We also alternatively explored fitting VGC to minimize RMSE instead of maximizing correlation. The best fitting softmax temperature was $\alpha=370.09$, and the results are shown in Fig.~\ref{fig:supp-vgc-plinko-rmse}.
+We also alternatively explored fitting VGC to minimize RMSE instead of maximizing correlation. The best-fitting softmax temperature was $\alpha=370.03$, and the results are shown in fig.~\ref{fig:supp-vgc-plinko-rmse}.
 
 
-In experiment 2B, the outcome of the ball is discretized into five uniformly spaced bins $b_1, \ldots b_5$. This necessitates a change to the utility function of VGC, as the wasserstein distance is only defined on metric spaces and hence does not apply to categorical distributions. Instead, we use the total variation (TV) distance between the distribution of bin counts as our utility, defined as half the summed absolute difference between the probability mass functions of the two distributions:
+In experiment 2B, the outcome of the ball is discretized into five uniformly spaced bins $b_1, \ldots b_5$. This necessitates a change to the utility function of VGC, as the Wasserstein distance is only defined on metric spaces and hence does not apply to categorical distributions. Instead, we use the total variation (TV) distance between the distribution of bin counts as our utility, defined as half the summed absolute difference between the probability mass functions of the two distributions:
 $$
 U(c) = TV(q_x, q_{true}) = \frac{1}{2}\sum_{1 \leq i \leq 5} |q_x(b_i) - q_{true}(b_i)|.
 $$
@@ -309,25 +380,25 @@ Because the temperature parameter $\alpha$ and construal cost $C(c)$ are scaled 
 For all physics experiments, we used a simple decision rule in which the probability of responding correctly to the memory probe was linearly proportional to the average probability that the object was represented in working memory.
 Here, we test an alternative based on principles of signal detection theory, but find that the simple decision rule describes participants' behavior better.
 
-We represent uncertainty due to memory imprecision about an object's position as a 2D gaussian distribution.
+We represent uncertainty due to memory imprecision about an object's position as a 2D Gaussian distribution.
 To formalize how encoding an object affects uncertainty, we place a maximally diffuse prior over object position: $p(o) \propto 1$, and model encoding an object as observing a sample $x_i$ from a distribution $N(o_{true}, \kappa)$. We assume that participants always observe an unbiased sample of the true object's position: $x_i = o_{true}$.
 The updated uncertainty about the true position of the object after encoding an object $n$ times is then given by Bayes' rule:
 $$
-p(o| x_1, \ldots x_n) \propto p(x_1, \ldots x_n) p(o) = \text{Normal}(o_{true}, \bar\kappa),
+p(o| x_1, \ldots x_n) \propto p(x_1, \ldots x_n | o) p(o) = \text{Normal}(o_{true}, \bar\kappa),
 $$
-where $\bar\kappa = \sqrt{\dfrac{\kappa^2}{n}}.$
-At test time, we evaluate the likelihood of each probe object's position $a, b$ under current beliefs: $p(a | x_1, \ldots x_n), p(b| x_1, \ldots x_n).$ The probability of choosing a probe is proportional to the difference in log likelihood:
+where $\kappa$ is the standard deviation along each axis and $\bar\kappa = \kappa/\sqrt{n}$ for $n>0$. When $n=0$, we use a variance of $10{,}000$ pixels squared along each axis.
+At test time, we evaluate the likelihood of each probe object's position $a, b$ under current beliefs: $p(a | x_1, \ldots x_n), p(b| x_1, \ldots x_n).$ We apply a logistic choice rule to the difference in log likelihood between the two probes:
 $$
-p(\text{choose } a | x_1, \ldots x_n) \propto \exp (\alpha \cdot(\log p(a | x_1, \ldots x_n) - \log p(b | x_1, \ldots x_n)).
+p(\text{choose } a | x_1, \ldots x_n) = \frac{1}{1 + \exp[-\alpha (\log p(a | x_1, \ldots x_n) - \log p(b | x_1, \ldots x_n))]}.
 $$
 
-Supplemental Figure~\ref{fig:supp-jit-signaldetect} shows predictions from the signal detection variant of the JIT model on recall from Physics Experiment 2A, after fitting the likelihood variance $\kappa$ and the choice temperature $\alpha$. Despite having one extra free parameter on top of the original JIT model, this signal detection variant results in a worse fit overall (recall: $r=0.83$, rmse: $0.22$, confidence: $r=0.88$).
+Fig.~\ref{fig:supp-jit-signaldetect} shows predictions from the signal detection variant of the JIT model on recall from Physics Experiment 2A, using the Exp. 2A JIT encoding predictions and fitting the positional standard deviation ($\kappa=45$ pixels) and inverse temperature ($\alpha=0.0982$) to maximize the correlation with recall. The signal detection variant approached the original JIT model in recall correlation ($r=0.861$ vs.\ $0.865$), with higher recall error (RMSE $=0.205$ vs.\ $0.180$) and a lower correlation with confidence ($r=0.932$ vs.\ $0.956$).
 
 \begin{figure}[t]
     \centering
     \includegraphics[width=0.48\linewidth]{figures/jit_signal_detection.pdf}
     \includegraphics[width=0.48\linewidth]{figures/jit_signal_detection_confidence.pdf}
-    \caption{Scatterplots showing predictions from the physics VGC model against Recall (left) and Confidence (right) in physics Experiment 2A.}
+    \caption{Scatterplots showing predictions from the signal detection variant of the JIT model against Recall (left) and Confidence (right) in physics Experiment 2A.}
     \label{fig:supp-jit-signaldetect}
 \end{figure}
 
@@ -335,13 +406,13 @@ Supplemental Figure~\ref{fig:supp-jit-signaldetect} shows predictions from the s
 
 We tested an additional baseline that predicted performance on memory probes not as reflecting effects of object representations in working memory, but rather as a counterfactual judgment. More specifically, our \textit{reconstructive baseline} hypothesizes that people remember the predictions they made during the task, formalized as a set of \textit{reference predictions} $q_\text{ref}$, and resimulate during the memory probe to identify the object that produced simulations more closely resembling the predictions they remember.
 For each probe object $a, b,$ the model generates candidate solutions $q_a^i, q_b^i$ assuming object $a$ was the real object, and vice versa.
-The probability of a choice is directly proportional to the difference between the counterfactual simulations and the reference simulation, measured using the one dimensional wasserstein distance. We normalize wasserstein distances as compared to a completely random prediction $q_\text{uniform}$:
+The probability of a choice is directly proportional to the difference between the counterfactual simulations and the reference simulation, measured using the one-dimensional Wasserstein distance. We normalize Wasserstein distances as compared to a completely random prediction $q_\text{uniform}$:
 $$
 p(a) \propto \exp\left(-\alpha^{-1
 } \cdot \frac{W_1(q_a, q_\text{ref})}{W_1(q_\text{uniform}, q_\text{ref})}\right)
 $$
 We fit the softmax temperature $\alpha$ using grid-search.
-This baseline performs worse than the \shortmodel~model, with $(r=0.58, \text{RMSE}=0.27)$ for recall, and $(r=0.63)$ for confidence; see Supplemental Figure \ref{fig:supp-metacognitive-results} for more details.
+This baseline performs worse than the \shortmodel~model, with $(r=0.58, \text{RMSE}=0.27)$ for recall, and $(r=0.63)$ for confidence; see fig.~\ref{fig:supp-metacognitive-results} for more details.
 
 \begin{figure}
     \centering
@@ -355,13 +426,13 @@ This baseline performs worse than the \shortmodel~model, with $(r=0.58, \text{RM
 
 Finally, we performed several additional analyses to see how much our results were driven by low-level features of the stimuli we used.
 
-We analyzed recall performance as a function of: (1) the total number of objects in the world (Supplemental Fig.~\ref{fig:supp-worldsize-control}), (2) proximity of the target object to nearby objects (Supplemental Fig.~\ref{fig:supp-distance-control}), (3) how much the lure stimuli were shifted (Supplemental Fig.~\ref{fig:supp-shift-control}), and (4) the amount of variance in simulated trajectories, measured as the standard deviation of x positions at the midpoint of trajectories (Supplemental Fig.~\ref{fig:supp-midpath-control}.
-The size of the world, the magnitude of the shift, and midpath variance were completely uncorrelated to recall ($r=-0.06,0.09,-0.01$) respectively. The proximity to the nearest neighbor showed more explanatory power $(r=-0.33)$, but semi-partial correlations showed it only explained marginally more variance after accounting for the JIT predictions ($r_{x,y}=-0.12$).
+We analyzed recall performance as a function of: (1) the total number of objects in the world (fig.~\ref{fig:supp-worldsize-control}), (2) proximity of the target object to nearby objects (fig.~\ref{fig:supp-distance-control}), (3) how much the lure stimuli were shifted (fig.~\ref{fig:supp-shift-control}), and (4) the amount of variance in simulated trajectories, measured as the standard deviation of x positions at the midpoint of trajectories (fig.~\ref{fig:supp-midpath-control}).
+The size of the world, the magnitude of the shift, and midpath variance were completely uncorrelated with recall ($r=-0.06$, $0.09$, and $-0.01$, respectively). The proximity to the nearest neighbor showed more explanatory power $(r=-0.33)$, but semi-partial correlations showed it only explained marginally more variance after accounting for the JIT predictions ($r_{x,y}=-0.12$).
 
 \begin{figure}
     \centering
     \includegraphics[width=0.7\linewidth]{figures/plinko_worldsize_control.pdf}
-    \caption{Scatterplots showing correlation between the total world size (measured as the number of objects in the world) on object recall, in physics Experiment 2A.}
+    \caption{Scatterplots showing correlation between the total world size (measured as the number of objects in the world) and object recall, in physics Experiment 2A.}
     \label{fig:supp-worldsize-control}
 \end{figure}
 
@@ -369,32 +440,32 @@ The size of the world, the magnitude of the shift, and midpath variance were com
 \begin{figure}
     \centering
     \includegraphics[width=0.7\linewidth]{figures/plinko_distance_control.pdf}
-    \caption{Scatterplots showing correlation between the distance to nearest neighbor on object recall, in physics Experiment 2A.}
+    \caption{Scatterplots showing correlation between the distance to nearest neighbor and object recall, in physics Experiment 2A.}
     \label{fig:supp-distance-control}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.7\linewidth]{figures/plinko_shift_control.pdf}
-    \caption{Scatterplots showing correlation between the average distance between target and lure stimuli on object recall, in physics Experiment 2A.}
+    \caption{Scatterplots showing correlation between the average target--lure distance and object recall, in physics Experiment 2A.}
     \label{fig:supp-shift-control}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width=0.7\linewidth]{figures/plinko_midpath_control.pdf}
-    \caption{Scatterplots showing correlation between the variance of ball trajectories on object recall, in physics Experiment 2A.}
+    \caption{Scatterplots showing correlation between the variance of ball trajectories and object recall, in physics Experiment 2A.}
     \label{fig:supp-midpath-control}
 \end{figure}
 
 \subsection{Reanalysis of planning experiments}
 \label{sec:supp-reanalysis-planning}
-We fit the parameters of the \shortmodel~model to each of the 9 experiments from \parencite{ho2022people}, including the three experiments shown in the main text.
-The full set of results for all 9 experiments are shown in Extended Data Figure \ref{fig:extended-navigation-scatterplots}.
-In all experiments, the \shortmodel~model was better correlated with human performance than VGC.
+We fit the parameters of the \shortmodel~model to each of the 9 dependent measures from the five experiments in \parencite{ho2022people}, including the three shown in the main text.
+The full set of results for all 9 measures is shown in fig.~\ref{fig:extended-navigation-scatterplots}.
+For all 9 measures, the \shortmodel~model was better correlated with human performance than VGC.
 
-Fitted parameter values are shown in table \ref{tab:supp-parameter-fits}. Note that for the hover experiments, $\gamma$ was fixed to be 0.
-Likelihood plots for the three main text experiments are shown in \ref{fig:supp-parameter-fits}, demonstrating that \shortmodel~outperformed VGC across all grids in all three experiments.
+Fitted parameter values are shown in table~\ref{tab:supp-parameter-fits}. Note that for the hover experiments, $\gamma$ was fixed to be 0.
+Likelihood plots for the three main text experiments are shown in fig.~\ref{fig:supp-parameter-fits}, demonstrating that \shortmodel~outperformed VGC across all grids in all three experiments.
 
 \begin{table}[ht]
     \centering
@@ -402,18 +473,18 @@ Likelihood plots for the three main text experiments are shown in \ref{fig:supp-
         \toprule
         experiment & $\alpha_d$ & $\alpha_h$ & $\gamma$ \\
         \midrule
-        initial awareness & 0.00 & 0.05 & 1.34 \\
-        upfront awareness & 0.21 & -0.47 & 1.42 \\
-        critical memory & 0.00 & -0.21 & 1.11 \\
-        critical confidence & 0.21 & -0.21 & 1.42 \\
-        critical awareness & 4.00 & 3.74 & 0.79 \\
-        initial hover & 0.21 & -0.47 & 0.00 \\
-        initial loghover duration & 0.21 & -1.00 & 0.55 \\
-        critical hover & 3.37 & 1.37 & 0.00 \\
-        critical loghover duration & 0.00 & -0.47 & 0.24 \\
+        initial awareness & 0.00 & -0.21 & 0.55 \\
+        upfront awareness & 0.21 & -0.47 & 0.77 \\
+        critical memory (Exp 1A) & 0.21 & 0.05 & 0.39 \\
+        critical confidence & 0.00 & -0.47 & 0.91 \\
+        critical awareness & 3.16 & 2.95 & 0.46 \\
+        initial hover (Exp 1B) & 0.21 & -0.47 & 0.00 \\
+        initial loghover duration & 0.21 & -1.00 & 0.28 \\
+        critical hover (Exp 1C) & 1.26 & -0.74 & 0.00 \\
+        critical loghover duration & 0.00 & -0.74 & 0.33 \\
         \bottomrule
     \end{tabular}
-    \caption{Best fitting model parameters for each experiment in \parencite{ho2022people}}
+    \caption{Best-fitting model parameters for each dependent measure in \parencite{ho2022people}.}
     \label{tab:supp-parameter-fits}
 \end{table}
 
@@ -430,3 +501,8 @@ Likelihood plots for the three main text experiments are shown in \ref{fig:supp-
 
 % \input{figtex/supp-plinko-baselines}
 
+% Supplementary figures, then supplementary tables
+\clearpage
+\SMfigures
+\clearpage
+\SMtables

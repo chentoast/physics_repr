@@ -1,0 +1,30 @@
+{
+  "before": {
+    "-vgc_utility": 19.44,
+    "vgc_bestconstrued": 4.625,
+    "vgc_search": 4386.3675
+  },
+  "after": {
+    "-vgc_utility": 19.555,
+    "vgc_bestconstrued": 4.55,
+    "vgc_search": 4386.267500000001
+  },
+  "fresh_legacy_mean_cost": 19.41,
+  "accounting_only_mean_cost_change": 0.14500000000000002,
+  "worlds_with_accounting_change": 13,
+  "heatmap_before": {
+    "vgc": 5,
+    "ours": 118,
+    "full": 101,
+    "random": 1
+  },
+  "heatmap_after": {
+    "vgc": 5,
+    "ours": 118,
+    "full": 101,
+    "random": 1
+  },
+  "changed_cells_vs_old": 0,
+  "accounting_only_changed_cells": 0,
+  "note": "Heatmap comparison uses exact expected Random size in both versions. Utility-minus-size VGC selection retained. Fresh simulations also introduce Monte Carlo variation."
+}

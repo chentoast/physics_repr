@@ -207,9 +207,8 @@ def forced_choice(obj_pos_var, lure, alpha=1.0):
     that the true object is chosen over the lure.
     """
     mu = np.array([0.0, 0.0])
-    sigma = np.sqrt(np.array([[obj_pos_var, 0.0], [0.0, obj_pos_var]]))
-
-    dist = sps.multivariate_normal(mu, sigma)
+    covariance = np.diag([obj_pos_var, obj_pos_var])
+    dist = sps.multivariate_normal(mean=mu, cov=covariance)
 
     p_true = dist.logpdf([0.0, 0.0])
     p_lure = dist.logpdf(lure)
