@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="131.0mm" viewBox="0 0 180 131">
+  <text id="titleA" x="31" y="5.5" font-family="Avenir, sans-serif" font-size="3.881" text-anchor="middle"><tspan x="31">Counterfactually</tspan><tspan x="31" dy="1.2em">relevant</tspan></text>
+  <image id="worldA" x="4" y="15" width="54" height="53.673" href="panels/exp_vgc_example_world2.svg" preserveAspectRatio="none"/>
+  <circle id="circleA" cx="23.585" cy="47.057" r="5.4" fill="none" stroke="#14c4e0" stroke-width="0.7"/>
+  <image id="barsA" x="9.143" y="72.673" width="43.714" height="43.867" href="panels/exp_vgc_jit_vgc_examplepred2.svg" preserveAspectRatio="none"/>
+  <text id="letterA" x="1" y="5" font-family="Avenir, sans-serif" font-size="4.939"><tspan font-weight="bold">A</tspan></text>
+  <text id="titleB" x="88" y="5.5" font-family="Avenir, sans-serif" font-size="3.881" text-anchor="middle"><tspan x="88">Counterfactually</tspan><tspan x="88" dy="1.2em">irrelevant</tspan></text>
+  <image id="worldB" x="61" y="15" width="54" height="53.673" href="panels/exp_vgc_example_world1.svg" preserveAspectRatio="none"/>
+  <circle id="circleB" cx="75.616" cy="32.195" r="5.4" fill="none" stroke="#ed1eb9" stroke-width="0.7"/>
+  <image id="barsB" x="66.143" y="72.673" width="43.714" height="43.867" href="panels/exp_vgc_jit_vgc_examplepred1.svg" preserveAspectRatio="none"/>
+  <text id="letterB" x="58" y="5" font-family="Avenir, sans-serif" font-size="4.939"><tspan font-weight="bold">B</tspan></text>
+  <image id="scatterJIT" x="118.52" y="2" width="60.48" height="60.48" href="panels/exp_vgc_jit.svg" preserveAspectRatio="none"/>
+  <image id="scatterVGC" x="118.762" y="65.48" width="60.239" height="64.543" href="panels/exp_vgc_vgc.svg" preserveAspectRatio="none"/>
+  <text id="letterC" x="115.52" y="5" font-family="Avenir, sans-serif" font-size="4.939"><tspan font-weight="bold">C</tspan></text>
+</svg>

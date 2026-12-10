@@ -1,0 +1,59 @@
+scene,object_type,level,recall,ci95_half_width,n_trials,world,probe_obj
+Entry scenes,Hit,condition mean,0.7478991596638656,0.07834724634168685,119,,
+Entry scenes,Hit,object (plotted with jitter),0.9285714285714286,,,24,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.7777777777777778,,,25,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.75,,,42,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.8095238095238095,,,45,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.8666666666666667,,,52,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.6666666666666666,,,64,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.7333333333333333,,,69,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.5,,,72,teleport_consistent
+Entry scenes,Hit,object (plotted with jitter),0.5714285714285714,,,91,teleport_consistent
+Entry scenes,Not hit,condition mean,0.5056603773584906,0.060310965497148594,265,,
+Entry scenes,Not hit,object (plotted with jitter),0.7142857142857143,,,24,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.75,,,24,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.5789473684210527,,,25,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.6923076923076923,,,25,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.3125,,,42,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.6923076923076923,,,42,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.26666666666666666,,,45,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.45454545454545453,,,45,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.3333333333333333,,,52,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.6470588235294118,,,52,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.5,,,64,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.6842105263157895,,,64,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.5,,,69,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.47058823529411764,,,69,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.3157894736842105,,,72,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.46153846153846156,,,72,noteleport_consistent
+Entry scenes,Not hit,object (plotted with jitter),0.4117647058823529,,,91,nocol
+Entry scenes,Not hit,object (plotted with jitter),0.36363636363636365,,,91,noteleport_consistent
+Exit scenes,Hit,condition mean,0.6986301369863014,0.07468710720314188,146,,
+Exit scenes,Hit,object (plotted with jitter),0.6875,,,24,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.6875,,,25,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.7777777777777778,,,42,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.8125,,,45,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.5238095238095238,,,52,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.5625,,,64,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.75,,,69,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.7142857142857143,,,72,noteleport_consistent
+Exit scenes,Hit,object (plotted with jitter),0.8461538461538461,,,91,noteleport_consistent
+Exit scenes,Not hit,condition mean,0.5191489361702127,0.06401760426166773,235,,
+Exit scenes,Not hit,object (plotted with jitter),0.29411764705882354,,,24,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.6666666666666666,,,24,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.5789473684210527,,,25,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.4444444444444444,,,25,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.5,,,42,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.5,,,42,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.5714285714285714,,,45,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.6666666666666666,,,45,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.5,,,52,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.46153846153846156,,,52,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.6428571428571429,,,64,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.5,,,64,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.6666666666666666,,,69,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.6666666666666666,,,69,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.36363636363636365,,,72,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.42857142857142855,,,72,teleport_consistent
+Exit scenes,Not hit,object (plotted with jitter),0.5882352941176471,,,91,nocol
+Exit scenes,Not hit,object (plotted with jitter),0.35,,,91,teleport_consistent

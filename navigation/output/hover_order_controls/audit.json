@@ -1,0 +1,22 @@
+{
+  "exp4a": {
+    "verified_event_coordinates": 38185,
+    "excluded_low_model_coverage_pairs": 2493,
+    "rows": 16301,
+    "scales": {
+      "jit": 4.5605229702138,
+      "start": 4.181869619839297,
+      "cursor": 2.881896438077813
+    }
+  },
+  "exp4b": {
+    "verified_event_coordinates": 27552,
+    "excluded_low_model_coverage_pairs": 788,
+    "rows": 8698,
+    "scales": {
+      "jit": 4.298517630365635,
+      "start": 5.491689777489399,
+      "cursor": 2.9111013083766912
+    }
+  }
+}

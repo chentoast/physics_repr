@@ -1,0 +1,6 @@
+parameter,value
+position noise (sigma^2),1.0
+collision direction noise (kappa),0.6
+collision elasticity noise (s^2),0.5
+JIT decay (gamma),0.0
+VGC softmax temperature (alpha),15.1

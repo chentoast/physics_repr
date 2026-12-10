@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="118mm" height="175mm" viewBox="0 0 118 175">
+  <defs>
+    <clipPath id="dt-crop-colorbar">
+      <rect x="98.368" y="60.864" width="15.068" height="61.701"/>
+    </clipPath>
+    <clipPath id="dt-crop-header2B">
+      <rect x="4" y="101.723" width="91.368" height="6.713"/>
+    </clipPath>
+    <clipPath id="dt-crop-heat2A">
+      <rect x="4" y="12" width="91.368" height="76.723"/>
+    </clipPath>
+    <clipPath id="dt-crop-heat2B">
+      <rect x="4.342" y="109.936" width="90.671" height="61.492"/>
+    </clipPath>
+  </defs>
+  <text id="title2A" x="49.684" y="9" font-family="Avenir, sans-serif" font-size="4.939" text-anchor="middle">Exp 2A</text>
+  <image id="heat2A" x="1.084" y="8.803" width="97.2" height="159.84" href="panels/physics_heatmaps_selected.svg" data-crop="0.03 0.02 0.03 0.5" clip-path="url(#dt-crop-heat2A)" preserveAspectRatio="none"/>
+  <text id="title2B" x="49.684" y="98.723" font-family="Avenir, sans-serif" font-size="4.939" text-anchor="middle">Exp 2B</text>
+  <image id="header2B" x="1.084" y="98.526" width="97.2" height="159.84" href="panels/physics_heatmaps_selected.svg" data-crop="0.03 0.02 0.03 0.938" clip-path="url(#dt-crop-header2B)" preserveAspectRatio="none"/>
+  <image id="heat2B" x="2.453" y="106.52" width="94.449" height="68.325" href="panels/exp_vgc_heatmaps.svg" data-crop="0.02 0.05 0.02 0.05" clip-path="url(#dt-crop-heat2B)" preserveAspectRatio="none"/>
+  <image id="colorbar" x="31.399" y="60.234" width="83.712" height="62.96" href="panels/colorbar.svg" data-crop="0.8 0.01 0.02 0.01" clip-path="url(#dt-crop-colorbar)" preserveAspectRatio="none"/>
+</svg>

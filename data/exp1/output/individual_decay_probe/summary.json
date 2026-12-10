@@ -1,0 +1,71 @@
+{
+  "participants": 220,
+  "trials": 3520,
+  "trials_per_person": {
+    "count": 220.0,
+    "mean": 16.0,
+    "std": 0.0,
+    "min": 16.0,
+    "25%": 16.0,
+    "50%": 16.0,
+    "75%": 16.0,
+    "max": 16.0
+  },
+  "worlds": 16,
+  "stimuli": 48,
+  "pooled_best_gamma": 0.0,
+  "undefined_participants": 1,
+  "boundary_fraction": 0.6621004566210046,
+  "median_near_optimal_width_delta_r_01": 0.2,
+  "mc_half_spearman": 0.9337759511127567,
+  "split_half_spearman_by_repeat": {
+    "count": 40.0,
+    "mean": 0.032556437489202575,
+    "std": 0.059702003367653377,
+    "min": -0.12099363177482483,
+    "25%": -0.002940172124908119,
+    "50%": 0.03171424656864127,
+    "75%": 0.07623628013165738,
+    "max": 0.139782900225304
+  },
+  "heldout_mean_individual_r": 0.25512874879524167,
+  "heldout_mean_zero_r": 0.287557288101281,
+  "recovery": [
+    {
+      "true_gamma": 0.0,
+      "median": 0.05,
+      "mean": 0.17013193812556873,
+      "std": 0.2663103081154302
+    },
+    {
+      "true_gamma": 0.25,
+      "median": 0.225,
+      "mean": 0.4414389799635702,
+      "std": 0.5740957587468956
+    },
+    {
+      "true_gamma": 0.5,
+      "median": 0.47500000000000003,
+      "mean": 0.6912045454545455,
+      "std": 0.714737796229328
+    },
+    {
+      "true_gamma": 1.0,
+      "median": 1.05,
+      "mean": 1.0765909090909092,
+      "std": 0.7992644570771067
+    },
+    {
+      "true_gamma": 2.0,
+      "median": 1.9625000000000001,
+      "mean": 1.3575909090909093,
+      "std": 0.7709902380329016
+    }
+  ],
+  "original_range_split_half_mean_spearman": 0.025046495160468408,
+  "original_range_heldout_r": 0.2792999043883399,
+  "boundary_counts": {
+    "0.0": 109,
+    "2.0": 36
+  }
+}

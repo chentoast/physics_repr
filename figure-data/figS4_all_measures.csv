@@ -1,0 +1,873 @@
+panel,panel_title,x_axis,y_axis,series_label,kind,x,y,dv,grid,probeobs
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4125219699276163,5.6875,initial_awareness,0,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3728786907649585,3.96875,initial_awareness,0,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3686227905531371,6.0125,initial_awareness,0,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.1429321642950261,2.83125,initial_awareness,0,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.8612560288306258,6.7375,initial_awareness,0,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4569506066026115,5.15625,initial_awareness,0,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0406183347507521,2.3875,initial_awareness,0,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5248477926579959,5.55,initial_awareness,1,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4060094184640693,5.3875,initial_awareness,1,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2262488163233702,3.0375,initial_awareness,1,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4152584762087111,6.1875,initial_awareness,1,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.1587017861015434,3.03125,initial_awareness,1,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.1912888546310195,2.875,initial_awareness,1,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.089901876674683,2.5375,initial_awareness,1,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5015556788457599,5.829113924050633,initial_awareness,2,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3151529661695801,4.5,initial_awareness,2,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5357934182529845,5.1075949367088604,initial_awareness,2,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4769934251762059,4.468354430379747,initial_awareness,2,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.8606282660038785,6.449367088607595,initial_awareness,2,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0513203838775662,3.259493670886076,initial_awareness,2,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2206450280767527,4.075949367088608,initial_awareness,2,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.325646514733114,3.537974683544304,initial_awareness,3,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2107204076047627,2.9746835443037973,initial_awareness,3,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3058279560765337,3.3417721518987342,initial_awareness,3,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.6488662918725029,6.158227848101266,initial_awareness,3,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5774524594415457,6.575949367088608,initial_awareness,3,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4942244489591533,5.544303797468355,initial_awareness,3,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2139533829970284,4.525316455696203,initial_awareness,3,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5007733328306494,4.270440251572327,initial_awareness,4,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.394057704351095,5.9748427672955975,initial_awareness,4,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4778869032635388,6.182389937106918,initial_awareness,4,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3749117389482842,4.880503144654088,initial_awareness,4,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.6038390029428984,6.012578616352202,initial_awareness,4,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.6081667721058159,5.90566037735849,initial_awareness,4,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.291838753423384,3.3270440251572326,initial_awareness,4,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4584033143512236,5.8924050632911396,initial_awareness,5,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2787930023704307,3.6265822784810124,initial_awareness,5,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3580872500001996,3.8860759493670884,initial_awareness,5,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.529795852421728,6.2025316455696204,initial_awareness,5,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4044580488059474,4.7594936708860756,initial_awareness,5,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.8655776437669944,6.7594936708860756,initial_awareness,5,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.1390601028436245,2.7025316455696204,initial_awareness,5,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4641647955611437,3.7547169811320753,initial_awareness,6,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4427442868005368,4.364779874213837,initial_awareness,6,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,3.830188679245283,initial_awareness,6,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3647777857435552,4.044025157232705,initial_awareness,6,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3796465754733467,5.849056603773585,initial_awareness,6,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2309229496051427,4.528301886792453,initial_awareness,6,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.447447631848587,3.6855345911949686,initial_awareness,6,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4026597431439389,3.515527950310559,initial_awareness,7,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,2.4037267080745344,initial_awareness,7,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.6063634814880655,6.080745341614906,initial_awareness,7,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.1837418759700587,2.4285714285714284,initial_awareness,7,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0222837521958984,4.031055900621118,initial_awareness,7,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,2.3354037267080745,initial_awareness,7,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.8289953825366186,5.770186335403727,initial_awareness,7,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,2.3125,initial_awareness,8,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3045675043917968,5.2,initial_awareness,8,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2926749026544705,3.0625,initial_awareness,8,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3353751992770176,3.85625,initial_awareness,8,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,2.7625,initial_awareness,8,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,3.41875,initial_awareness,8,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.8029208227760437,5.80625,initial_awareness,8,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.357057191930037,3.1582278481012658,initial_awareness,9,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3394171255730786,2.430379746835443,initial_awareness,9,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4643321393371296,6.436708860759493,initial_awareness,9,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.8467339145721089,6.594936708860759,initial_awareness,9,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3637552501597594,3.740506329113924,initial_awareness,9,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3451317732938376,3.3860759493670884,initial_awareness,9,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3597958346193065,6.3544303797468356,initial_awareness,9,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5527308379164311,5.522012578616352,initial_awareness,10,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4850060181022489,6.245283018867925,initial_awareness,10,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2727238502684238,2.9182389937106916,initial_awareness,10,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2894787148277293,2.6666666666666665,initial_awareness,10,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3437643745836956,3.742138364779874,initial_awareness,10,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.3512888951727955,4.886792452830188,initial_awareness,10,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.2722837521958984,3.981132075471698,initial_awareness,10,6
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4264273464846317,5.897435897435898,initial_awareness,11,0
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.4164839660669724,4.294871794871795,initial_awareness,11,1
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0068512565876952,2.628205128205128,initial_awareness,11,2
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.5861641475859395,6.506410256410256,initial_awareness,11,3
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.6951153680386272,6.717948717948718,initial_awareness,11,4
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.0,2.3525641025641026,initial_awareness,11,5
+0,Awareness (Ho1),JIT,Awareness,,errorbar,0.43,3.858974358974359,initial_awareness,11,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3217836547536196,4.65,upfront_awareness,0,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1901580553502465,3.66875,upfront_awareness,0,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2848404040349624,5.7,upfront_awareness,0,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0251135272729199,2.7875,upfront_awareness,0,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.8303480184615801,6.01875,upfront_awareness,0,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4129424180715274,4.9125,upfront_awareness,0,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0092289701008766,2.41875,upfront_awareness,0,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3725150087459553,4.944444444444445,upfront_awareness,1,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.6058943021053903,5.802469135802469,upfront_awareness,1,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0033333333333333,3.006172839506173,upfront_awareness,1,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.5392139207384632,5.827160493827161,upfront_awareness,1,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0033333333333333,2.617283950617284,upfront_awareness,1,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.9012345679012346,upfront_awareness,1,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.5,upfront_awareness,1,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4695015211647297,4.910256410256411,upfront_awareness,2,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2358397177815887,3.8333333333333335,upfront_awareness,2,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4239842984389019,5.42948717948718,upfront_awareness,2,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3764416589938388,4.5,upfront_awareness,2,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.8856615570051514,5.92948717948718,upfront_awareness,2,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0199201685490065,3.480769230769231,upfront_awareness,2,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1486078578574891,4.243589743589744,upfront_awareness,2,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2241728188953691,3.549019607843137,upfront_awareness,3,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1365499356941402,2.764705882352941,upfront_awareness,3,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1682275052948583,3.0326797385620914,upfront_awareness,3,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.6281885325735989,5.888888888888889,upfront_awareness,3,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.5999106444207433,6.176470588235294,upfront_awareness,3,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4417076204146184,5.431372549019608,upfront_awareness,3,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1170855041303112,4.078431372549019,upfront_awareness,3,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4085526487371021,3.532051282051282,upfront_awareness,4,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2233865329281973,5.903846153846154,upfront_awareness,4,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3493793750946663,5.7243589743589745,upfront_awareness,4,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2855238193480524,4.576923076923077,upfront_awareness,4,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.6166466572581382,5.032051282051282,upfront_awareness,4,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.5355068093164891,5.051282051282051,upfront_awareness,4,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.367963635394218,3.2564102564102564,upfront_awareness,4,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3557668016738801,5.203821656050955,upfront_awareness,5,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0919592022981796,3.050955414012739,upfront_awareness,5,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1648679476723752,3.229299363057325,upfront_awareness,5,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4772715307423268,5.929936305732484,upfront_awareness,5,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3443215655814113,4.687898089171974,upfront_awareness,5,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.8564276268581602,6.063694267515924,upfront_awareness,5,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0553778323744558,2.611464968152866,upfront_awareness,5,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4630537140118193,3.2875,upfront_awareness,6,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2327478141401652,4.175,upfront_awareness,6,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,3.375,upfront_awareness,6,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4062175182317269,5.2125,upfront_awareness,6,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2761514533692747,6.05625,upfront_awareness,6,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2476417622153895,4.3375,upfront_awareness,6,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4866666666666667,3.85625,upfront_awareness,6,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2779647340250578,3.2222222222222223,upfront_awareness,7,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.9012345679012346,upfront_awareness,7,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.575702105768826,6.179012345679013,upfront_awareness,7,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0750554853198903,2.753086419753086,upfront_awareness,7,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.01,4.222222222222222,upfront_awareness,7,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.8271604938271606,upfront_awareness,7,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.8358805874051299,5.753086419753086,upfront_awareness,7,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.452830188679245,upfront_awareness,8,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2333333333333333,5.981132075471698,upfront_awareness,8,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1763139620489816,3.018867924528302,upfront_awareness,8,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2636281115576909,3.4716981132075473,upfront_awareness,8,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.7044025157232703,upfront_awareness,8,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,3.79874213836478,upfront_awareness,8,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.8446664520479,6.477987421383648,upfront_awareness,8,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2035295032618962,2.917197452229299,upfront_awareness,9,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2134626643300713,2.6496815286624202,upfront_awareness,9,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.4275138074774972,6.031847133757962,upfront_awareness,9,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.8828575490276023,6.496815286624204,upfront_awareness,9,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2885036677777398,3.910828025477707,upfront_awareness,9,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2588825121673319,3.0764331210191083,upfront_awareness,9,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2413803879652762,6.375796178343949,upfront_awareness,9,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.6233268146145644,6.080745341614906,upfront_awareness,10,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2845791458904871,6.0,upfront_awareness,10,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1865928713152682,2.7267080745341614,upfront_awareness,10,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.1701264104648664,3.1614906832298137,upfront_awareness,10,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2041860924411119,3.4968944099378882,upfront_awareness,10,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.3468356735453239,4.552795031055901,upfront_awareness,10,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.28,3.7267080745341614,upfront_awareness,10,6
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.2235627124908669,5.475,upfront_awareness,11,0
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.203182759467407,3.2375,upfront_awareness,11,1
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.5875,upfront_awareness,11,2
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.5809139325430145,6.28125,upfront_awareness,11,3
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.6365696575885184,6.4125,upfront_awareness,11,4
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.0,2.5875,upfront_awareness,11,5
+1,Awareness (Ho2),JIT,Awareness,,errorbar,0.5,3.625,upfront_awareness,11,6
+2,Recall (Ho3),JIT,Recall,,errorbar,0.6990495184798553,0.673202614379085,critical_memory,12,0
+2,Recall (Ho3),JIT,Recall,,errorbar,0.5,0.5098039215686274,critical_memory,12,1
+2,Recall (Ho3),JIT,Recall,,errorbar,0.6929158969416883,0.5686274509803921,critical_memory,12,2
+2,Recall (Ho3),JIT,Recall,,errorbar,1.0,0.9215686274509803,critical_memory,12,3
+2,Recall (Ho3),JIT,Recall,,errorbar,0.8277279139144085,0.7843137254901961,critical_memory,12,4
+2,Recall (Ho3),JIT,Recall,,errorbar,0.696440548737587,0.7012987012987013,critical_memory,13,0
+2,Recall (Ho3),JIT,Recall,,errorbar,0.6935980347646322,0.5974025974025974,critical_memory,13,1
+2,Recall (Ho3),JIT,Recall,,errorbar,0.5,0.512987012987013,critical_memory,13,2
+2,Recall (Ho3),JIT,Recall,,errorbar,0.8398359521380555,0.7597402597402597,critical_memory,13,3
+2,Recall (Ho3),JIT,Recall,,errorbar,0.995,0.9155844155844156,critical_memory,13,4
+2,Recall (Ho3),JIT,Recall,,errorbar,0.7446952455407667,0.6451612903225806,critical_memory,14,0
+2,Recall (Ho3),JIT,Recall,,errorbar,0.6026382925225663,0.49032258064516127,critical_memory,14,1
+2,Recall (Ho3),JIT,Recall,,errorbar,0.6013728574117593,0.5419354838709678,critical_memory,14,2
+2,Recall (Ho3),JIT,Recall,,errorbar,0.8347840834035511,0.7935483870967742,critical_memory,14,3
+2,Recall (Ho3),JIT,Recall,,errorbar,0.985,0.9419354838709677,critical_memory,14,4
+2,Recall (Ho3),JIT,Recall,,errorbar,0.8186916798662742,0.6644736842105263,critical_memory,15,0
+2,Recall (Ho3),JIT,Recall,,errorbar,0.6114938552905056,0.5789473684210527,critical_memory,15,1
+2,Recall (Ho3),JIT,Recall,,errorbar,0.5929392566771026,0.4473684210526316,critical_memory,15,2
+2,Recall (Ho3),JIT,Recall,,errorbar,0.832280180261292,0.8486842105263158,critical_memory,15,3
+2,Recall (Ho3),JIT,Recall,,errorbar,0.9866666666666667,0.868421052631579,critical_memory,15,4
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.3745379238247054,5.098039215686274,critical_confidence,12,0
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.0,4.078431372549019,critical_confidence,12,1
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.0968533832740828,4.098039215686274,critical_confidence,12,2
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.8663920208890833,6.8431372549019605,critical_confidence,12,3
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.3060319656657911,5.189542483660131,critical_confidence,12,4
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.3663165353232968,5.058441558441558,critical_confidence,13,0
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.09397906874697,4.2727272727272725,critical_confidence,13,1
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.0,4.337662337662338,critical_confidence,13,2
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.2868909064544768,5.5519480519480515,critical_confidence,13,3
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.8393127081684376,6.415584415584416,critical_confidence,13,4
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.3356349400189584,4.716129032258064,critical_confidence,14,0
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.1894593562756039,4.664516129032258,critical_confidence,14,1
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.1659316971800057,3.8516129032258064,critical_confidence,14,2
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.4971503324484723,5.696774193548387,critical_confidence,14,3
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.8264233655815596,6.606451612903226,critical_confidence,14,4
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.3188594848107965,4.901315789473684,critical_confidence,15,0
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.2485736755371484,4.006578947368421,critical_confidence,15,1
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.1869717863523259,5.2894736842105265,critical_confidence,15,2
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.5237259035092253,6.1381578947368425,critical_confidence,15,3
+3,Confidence (Ho3),JIT,Confidence,,errorbar,0.7811558249239688,6.453947368421052,critical_confidence,15,4
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.3004532835688246,3.423076923076923,critical_awareness,12,0
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.0,2.673076923076923,critical_awareness,12,1
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.3161780937514007,3.2756410256410255,critical_awareness,12,2
+4,Awareness (Ho3),JIT,Awareness,,errorbar,1.0,6.634615384615385,critical_awareness,12,3
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.603221311332665,5.865384615384615,critical_awareness,12,4
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.3374271789545311,3.367741935483871,critical_awareness,13,0
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.3563785233440529,3.529032258064516,critical_awareness,13,1
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.0,2.8,critical_awareness,13,2
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.6298696423553934,5.696774193548387,critical_awareness,13,3
+4,Awareness (Ho3),JIT,Awareness,,errorbar,1.0,6.819354838709677,critical_awareness,13,4
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.4725044097433378,3.869281045751634,critical_awareness,14,0
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.1938060438016592,3.4836601307189543,critical_awareness,14,1
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.1179126632992519,2.6470588235294117,critical_awareness,14,2
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.6609575681211167,6.588235294117647,critical_awareness,14,3
+4,Awareness (Ho3),JIT,Awareness,,errorbar,1.0,6.450980392156863,critical_awareness,14,4
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.6396506617771791,3.7171052631578947,critical_awareness,15,0
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.1427068015145611,2.6578947368421053,critical_awareness,15,1
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.2252995259194288,3.25,critical_awareness,15,2
+4,Awareness (Ho3),JIT,Awareness,,errorbar,0.6268097954724843,6.598684210526316,critical_awareness,15,3
+4,Awareness (Ho3),JIT,Awareness,,errorbar,1.0,6.2894736842105265,critical_awareness,15,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4233333333333333,0.7222222222222222,initial_hover,0,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5166666666666667,0.6851851851851852,initial_hover,0,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.55,0.7530864197530864,initial_hover,0,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.1566666666666666,0.30864197530864196,initial_hover,0,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.9466666666666668,0.9320987654320988,initial_hover,0,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.7633333333333333,0.8950617283950617,initial_hover,0,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0133333333333333,0.35185185185185186,initial_hover,0,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.64,0.8121212121212121,initial_hover,1,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.73,0.8484848484848485,initial_hover,1,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0066666666666666,0.2606060606060606,initial_hover,1,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5233333333333333,0.7515151515151515,initial_hover,1,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0033333333333333,0.3090909090909091,initial_hover,1,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0033333333333333,0.5575757575757576,initial_hover,1,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0033333333333333,0.24242424242424243,initial_hover,1,6
+10,Hover (Ho4),JIT,Hover,,errorbar,1.0,0.9433962264150944,initial_hover,2,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.64,0.6666666666666666,initial_hover,2,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.95,0.7484276729559748,initial_hover,2,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6366666666666667,0.6415094339622641,initial_hover,2,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.8766666666666667,0.8805031446540881,initial_hover,2,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.04,0.27044025157232704,initial_hover,2,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.3866666666666666,0.7861635220125787,initial_hover,2,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.56,0.6319018404907976,initial_hover,3,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4966666666666666,0.5705521472392638,initial_hover,3,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5233333333333333,0.4539877300613497,initial_hover,3,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.69,0.9263803680981595,initial_hover,3,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6733333333333333,0.7730061349693251,initial_hover,3,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.9033333333333332,0.8711656441717791,initial_hover,3,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.33,0.6809815950920245,initial_hover,3,6
+10,Hover (Ho4),JIT,Hover,,errorbar,1.0,0.9263803680981595,initial_hover,4,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.78,0.8588957055214724,initial_hover,4,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.9266666666666666,0.8282208588957055,initial_hover,4,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.8166666666666667,0.7914110429447853,initial_hover,4,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6833333333333333,0.5950920245398773,initial_hover,4,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.9633333333333334,0.8098159509202454,initial_hover,4,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4566666666666666,0.558282208588957,initial_hover,4,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.58,0.7682926829268293,initial_hover,5,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4133333333333333,0.5182926829268293,initial_hover,5,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5566666666666666,0.7073170731707317,initial_hover,5,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.92,0.8414634146341463,initial_hover,5,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6633333333333333,0.8536585365853658,initial_hover,5,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.9466666666666668,0.8902439024390244,initial_hover,5,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.2233333333333333,0.5182926829268293,initial_hover,5,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.99,0.901840490797546,initial_hover,6,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4933333333333333,0.6809815950920245,initial_hover,6,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.39263803680981596,initial_hover,6,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.71,0.7239263803680982,initial_hover,6,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.44,0.5030674846625767,initial_hover,6,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.24,0.5521472392638037,initial_hover,6,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4966666666666666,0.5950920245398773,initial_hover,6,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6066666666666667,0.7124183006535948,initial_hover,7,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.16339869281045752,initial_hover,7,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.8933333333333333,0.6666666666666666,initial_hover,7,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.2166666666666666,0.2549019607843137,initial_hover,7,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.2679738562091503,initial_hover,7,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.13071895424836602,initial_hover,7,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.8466666666666667,0.6666666666666666,initial_hover,7,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.09259259259259259,initial_hover,8,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.2433333333333333,0.5061728395061729,initial_hover,8,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.31,0.4876543209876543,initial_hover,8,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5166666666666667,0.6975308641975309,initial_hover,8,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.17901234567901234,initial_hover,8,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.1419753086419753,initial_hover,8,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.9466666666666668,0.8827160493827161,initial_hover,8,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.67,0.5,initial_hover,9,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.7433333333333333,0.6646341463414634,initial_hover,9,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6166666666666667,0.823170731707317,initial_hover,9,2
+10,Hover (Ho4),JIT,Hover,,errorbar,1.0,0.8780487804878049,initial_hover,9,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5266666666666666,0.7865853658536586,initial_hover,9,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.7633333333333333,0.823170731707317,initial_hover,9,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.7966666666666666,0.9085365853658537,initial_hover,9,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.7866666666666666,0.9221556886227545,initial_hover,10,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.6433333333333333,0.6467065868263473,initial_hover,10,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5233333333333333,0.40718562874251496,initial_hover,10,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5133333333333333,0.2934131736526946,initial_hover,10,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.57,0.49700598802395207,initial_hover,10,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.4533333333333333,0.7245508982035929,initial_hover,10,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.24,0.40718562874251496,initial_hover,10,6
+10,Hover (Ho4),JIT,Hover,,errorbar,0.5566666666666666,0.588957055214724,initial_hover,11,0
+10,Hover (Ho4),JIT,Hover,,errorbar,0.57,0.5705521472392638,initial_hover,11,1
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.2085889570552147,initial_hover,11,2
+10,Hover (Ho4),JIT,Hover,,errorbar,0.8666666666666667,0.7668711656441718,initial_hover,11,3
+10,Hover (Ho4),JIT,Hover,,errorbar,0.96,0.9325153374233128,initial_hover,11,4
+10,Hover (Ho4),JIT,Hover,,errorbar,0.0,0.147239263803681,initial_hover,11,5
+10,Hover (Ho4),JIT,Hover,,errorbar,0.43,0.6257668711656442,initial_hover,11,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4205032243986825,6.553238420784167,initial_loghover_duration,0,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3525645454232294,6.094075950913223,initial_loghover_duration,0,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4118511807060593,6.795056357622047,initial_loghover_duration,0,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0581428241594088,5.772729903907408,initial_loghover_duration,0,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8164688818659741,7.1511910498816995,initial_loghover_duration,0,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7256230008170724,7.002751406260811,initial_loghover_duration,0,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0363238161864561,5.920251597337097,initial_loghover_duration,0,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3786477643651016,6.56372338479203,initial_loghover_duration,1,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7745631989370558,6.999656248456429,initial_loghover_duration,1,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0107138252022075,5.666966875861017,initial_loghover_duration,1,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.480424033434745,6.660957427208662,initial_loghover_duration,1,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.01,6.100688917011539,initial_loghover_duration,1,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,5.9666683949811885,initial_loghover_duration,1,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0060848066869489,6.040290668665854,initial_loghover_duration,1,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.6946950869731205,6.600197589182051,initial_loghover_duration,2,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5446311972822042,5.689173227194067,initial_loghover_duration,2,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7531041129222242,6.542398133990323,initial_loghover_duration,2,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5642605474321587,6.345108960975728,initial_loghover_duration,2,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8389446603853641,6.580336406764999,initial_loghover_duration,2,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0556710989268,5.988056877053333,initial_loghover_duration,2,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5901343497843281,6.604279665348062,initial_loghover_duration,2,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4237672742448548,6.609318869988991,initial_loghover_duration,3,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3125059599820882,6.535961123296939,initial_loghover_duration,3,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3261503805516704,6.382534538122784,initial_loghover_duration,3,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7046579206131006,6.975836226975,initial_loghover_duration,3,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.6119342028614767,6.460225371171739,initial_loghover_duration,3,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.6990159402765513,6.816328290689656,initial_loghover_duration,3,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.1284866236055562,6.018926978874401,initial_loghover_duration,3,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.6806026456196099,6.463065731573718,initial_loghover_duration,4,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5866241410050216,6.868684869167133,initial_loghover_duration,4,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5424248030845179,6.751562117259155,initial_loghover_duration,4,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5625166861912971,5.934762545661702,initial_loghover_duration,4,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5987868338403914,6.025621836785185,initial_loghover_duration,4,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8024773340166734,6.639713104273684,initial_loghover_duration,4,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5098471018039067,6.544903631588044,initial_loghover_duration,4,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.537096744254873,6.700709776448121,initial_loghover_duration,5,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.2365921967546801,6.141794494302083,initial_loghover_duration,5,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3813790541342676,6.449984090460483,initial_loghover_duration,5,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7386006242646601,7.392469537044203,initial_loghover_duration,5,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5827005451092528,7.0781111417237765,initial_loghover_duration,5,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.874299268492076,7.263820718498629,initial_loghover_duration,5,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.1222461208980317,6.388032079726743,initial_loghover_duration,5,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7124951050837184,6.532418250373856,initial_loghover_duration,6,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.1056556753784265,5.615824792076692,initial_loghover_duration,6,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,6.432096193529412,initial_loghover_duration,6,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7546557651435125,6.719795954101681,initial_loghover_duration,6,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4863608836864573,6.362165632152873,initial_loghover_duration,6,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.2547632601825408,6.4061915085021734,initial_loghover_duration,6,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5694181400202823,5.798308292092857,initial_loghover_duration,6,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4300933800289651,6.184433598476577,initial_loghover_duration,7,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,5.39962935684138,initial_loghover_duration,7,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5308456108136691,6.3228201583678905,initial_loghover_duration,7,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.2899108077330912,6.14651307797,initial_loghover_duration,7,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0233333333333333,5.7648060510478265,initial_loghover_duration,7,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,5.848528096243478,initial_loghover_duration,7,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.982593646808643,6.606607776708572,initial_loghover_duration,7,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,4.9848238058,initial_loghover_duration,8,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.24,6.321967277628916,initial_loghover_duration,8,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.1904841874747971,5.979082923547253,initial_loghover_duration,8,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3804169906133517,6.157735755086207,initial_loghover_duration,8,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,5.679881597467742,initial_loghover_duration,8,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,5.532458202177778,initial_loghover_duration,8,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8898516613994806,6.461966033388514,initial_loghover_duration,8,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4512859938751647,5.845036340871717,initial_loghover_duration,9,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4835590170451195,6.836384991872727,initial_loghover_duration,9,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.6238397276778125,6.886479351037681,initial_loghover_duration,9,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8906035015010548,7.492300706295206,initial_loghover_duration,9,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.492471260105077,6.884190065989313,initial_loghover_duration,9,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.507430102744135,6.574187612040146,initial_loghover_duration,9,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.5384941677512572,6.888567281721855,initial_loghover_duration,9,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.7980206289095124,6.813635420028481,initial_loghover_duration,10,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3213609737083659,6.1986355169201754,initial_loghover_duration,10,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.2805677825493752,6.429777358166667,initial_loghover_duration,10,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.2669255097191627,5.851507233914285,initial_loghover_duration,10,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3580826346665131,6.193690580115909,initial_loghover_duration,10,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3222285475185238,6.324000486263281,initial_loghover_duration,10,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.276084806686949,6.015905174727027,initial_loghover_duration,10,6
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.2149525697491486,6.299697094774336,initial_loghover_duration,11,0
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.3388762029760767,6.417275859989795,initial_loghover_duration,11,1
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0082544200608469,5.910533743305128,initial_loghover_duration,11,2
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8159639141692444,7.082947500974418,initial_loghover_duration,11,3
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.8213400113552912,7.465694456113636,initial_loghover_duration,11,4
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.0,5.979488993213334,initial_loghover_duration,11,5
+11,Hover Duration (Ho4),JIT,Hover,,errorbar,0.4166666666666667,6.465906039642453,initial_loghover_duration,11,6
+12,Hover (Ho5),JIT,Hover,,errorbar,0.5033333333333333,0.618595825426945,critical_hover,12,0
+12,Hover (Ho5),JIT,Hover,,errorbar,0.0,0.17836812144212524,critical_hover,12,1
+12,Hover (Ho5),JIT,Hover,,errorbar,0.4466666666666666,0.3946869070208729,critical_hover,12,2
+12,Hover (Ho5),JIT,Hover,,errorbar,1.0,0.8975332068311196,critical_hover,12,3
+12,Hover (Ho5),JIT,Hover,,errorbar,0.5033333333333333,0.6204933586337761,critical_hover,12,4
+12,Hover (Ho5),JIT,Hover,,errorbar,0.4966666666666666,0.6515151515151515,critical_hover,13,0
+12,Hover (Ho5),JIT,Hover,,errorbar,0.44,0.4393939393939394,critical_hover,13,1
+12,Hover (Ho5),JIT,Hover,,errorbar,0.0,0.17613636363636365,critical_hover,13,2
+12,Hover (Ho5),JIT,Hover,,errorbar,0.49,0.5151515151515151,critical_hover,13,3
+12,Hover (Ho5),JIT,Hover,,errorbar,1.0,0.8920454545454546,critical_hover,13,4
+12,Hover (Ho5),JIT,Hover,,errorbar,0.7633333333333333,0.7805343511450382,critical_hover,14,0
+12,Hover (Ho5),JIT,Hover,,errorbar,0.5566666666666666,0.6851145038167938,critical_hover,14,1
+12,Hover (Ho5),JIT,Hover,,errorbar,0.0633333333333333,0.28435114503816794,critical_hover,14,2
+12,Hover (Ho5),JIT,Hover,,errorbar,1.0,0.8835877862595419,critical_hover,14,3
+12,Hover (Ho5),JIT,Hover,,errorbar,1.0,0.8473282442748091,critical_hover,14,4
+12,Hover (Ho5),JIT,Hover,,errorbar,0.9866666666666668,0.7476280834914611,critical_hover,15,0
+12,Hover (Ho5),JIT,Hover,,errorbar,0.55,0.5597722960151803,critical_hover,15,1
+12,Hover (Ho5),JIT,Hover,,errorbar,0.48,0.6660341555977229,critical_hover,15,2
+12,Hover (Ho5),JIT,Hover,,errorbar,0.9933333333333332,0.8462998102466793,critical_hover,15,3
+12,Hover (Ho5),JIT,Hover,,errorbar,0.9966666666666668,0.8766603415559773,critical_hover,15,4
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.6136995456801534,6.398987367421621,critical_loghover_duration,12,0
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.0,5.277241871811712,critical_loghover_duration,12,1
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.1049316000658325,5.304383105321951,critical_loghover_duration,12,2
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.882359518424492,6.833011169176375,critical_loghover_duration,12,3
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.3141897704099785,6.536478794697947,critical_loghover_duration,12,4
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.5905654941339903,6.2482109408152775,critical_loghover_duration,13,0
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.1135990538197756,5.412338014519118,critical_loghover_duration,13,1
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.0,5.375204991034,critical_loghover_duration,13,2
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.2975022301892511,6.203217265394863,critical_loghover_duration,13,3
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.852745183289105,6.8724969228079,critical_loghover_duration,13,4
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.6355933185334084,6.31200901403238,critical_loghover_duration,14,0
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.2473813400785567,6.490480611362984,critical_loghover_duration,14,1
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.3196188963797067,5.349143772756111,critical_loghover_duration,14,2
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.7725062083855133,7.166238380743816,critical_loghover_duration,14,3
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.7458640545541987,6.819098233969433,critical_loghover_duration,14,4
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.5866284897644983,6.452857393104611,critical_loghover_duration,15,0
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.5406985659560294,6.502472256540196,critical_loghover_duration,15,1
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.272325681434288,6.565667740913927,critical_loghover_duration,15,2
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.7542640059236654,6.8928482451050845,critical_loghover_duration,15,3
+13,Hover Duration (Ho5),JIT,Hover,,errorbar,0.7403486869463567,6.819987799359705,critical_loghover_duration,15,4
+5,,VGC,Awareness,,errorbar,0.2905933429811875,5.6875,initial_awareness,0,0
+5,,VGC,Awareness,,errorbar,0.0461649782923297,3.96875,initial_awareness,0,1
+5,,VGC,Awareness,,errorbar,0.4198263386396531,6.0125,initial_awareness,0,2
+5,,VGC,Awareness,,errorbar,0.0382054992764107,2.83125,initial_awareness,0,3
+5,,VGC,Awareness,,errorbar,0.8037626628075294,6.7375,initial_awareness,0,4
+5,,VGC,Awareness,,errorbar,0.0551374819102747,5.15625,initial_awareness,0,5
+5,,VGC,Awareness,,errorbar,0.03328509406657,2.3875,initial_awareness,0,6
+5,,VGC,Awareness,,errorbar,0.2759502923976632,5.55,initial_awareness,1,0
+5,,VGC,Awareness,,errorbar,0.130482456140352,5.3875,initial_awareness,1,1
+5,,VGC,Awareness,,errorbar,0.0559210526315791,3.0375,initial_awareness,1,2
+5,,VGC,Awareness,,errorbar,0.5877192982456195,6.1875,initial_awareness,1,3
+5,,VGC,Awareness,,errorbar,0.0413011695906434,3.03125,initial_awareness,1,4
+5,,VGC,Awareness,,errorbar,0.0391081871345031,2.875,initial_awareness,1,5
+5,,VGC,Awareness,,errorbar,0.0356359649122809,2.5375,initial_awareness,1,6
+5,,VGC,Awareness,,errorbar,0.5080102727161544,5.829113924050633,initial_awareness,2,0
+5,,VGC,Awareness,,errorbar,0.0391341567812153,4.5,initial_awareness,2,1
+5,,VGC,Awareness,,errorbar,0.3709184297419589,5.1075949367088604,initial_awareness,2,2
+5,,VGC,Awareness,,errorbar,0.0414577473401,4.468354430379747,initial_awareness,2,3
+5,,VGC,Awareness,,errorbar,0.8213281154457578,6.449367088607595,initial_awareness,2,4
+5,,VGC,Awareness,,errorbar,0.0404793934205696,3.259493670886076,initial_awareness,2,5
+5,,VGC,Awareness,,errorbar,0.039011862541274,4.075949367088608,initial_awareness,2,6
+5,,VGC,Awareness,,errorbar,0.2080322634851285,3.537974683544304,initial_awareness,3,0
+5,,VGC,Awareness,,errorbar,0.0347840699042178,2.9746835443037973,initial_awareness,3,1
+5,,VGC,Awareness,,errorbar,0.0467148378423794,3.3417721518987342,initial_awareness,3,2
+5,,VGC,Awareness,,errorbar,0.5360443622920531,6.158227848101266,initial_awareness,3,3
+5,,VGC,Awareness,,errorbar,0.6343471685431065,6.575949367088608,initial_awareness,3,4
+5,,VGC,Awareness,,errorbar,0.2139136279616872,5.544303797468355,initial_awareness,3,5
+5,,VGC,Awareness,,errorbar,0.3300285666274574,4.525316455696203,initial_awareness,3,6
+5,,VGC,Awareness,,errorbar,0.5044668755075986,4.270440251572327,initial_awareness,4,0
+5,,VGC,Awareness,,errorbar,0.0742545538925628,5.9748427672955975,initial_awareness,4,1
+5,,VGC,Awareness,,errorbar,0.4239470936303505,6.182389937106918,initial_awareness,4,2
+5,,VGC,Awareness,,errorbar,0.1660285415941523,4.880503144654088,initial_awareness,4,3
+5,,VGC,Awareness,,errorbar,0.3369300382875046,6.012578616352202,initial_awareness,4,4
+5,,VGC,Awareness,,errorbar,0.3257918552036194,5.90566037735849,initial_awareness,4,5
+5,,VGC,Awareness,,errorbar,0.049541710175194,3.3270440251572326,initial_awareness,4,6
+5,,VGC,Awareness,,errorbar,0.2553459119496867,5.8924050632911396,initial_awareness,5,0
+5,,VGC,Awareness,,errorbar,0.0555031446540881,3.6265822784810124,initial_awareness,5,1
+5,,VGC,Awareness,,errorbar,0.0372641509433963,3.8860759493670884,initial_awareness,5,2
+5,,VGC,Awareness,,errorbar,0.4254716981132105,6.2025316455696204,initial_awareness,5,3
+5,,VGC,Awareness,,errorbar,0.0515723270440252,4.7594936708860756,initial_awareness,5,4
+5,,VGC,Awareness,,errorbar,0.7902515723270483,6.7594936708860756,initial_awareness,5,5
+5,,VGC,Awareness,,errorbar,0.0358490566037736,2.7025316455696204,initial_awareness,5,6
+5,,VGC,Awareness,,errorbar,0.4214168639592089,3.7547169811320753,initial_awareness,6,0
+5,,VGC,Awareness,,errorbar,0.2642505918776198,4.364779874213837,initial_awareness,6,1
+5,,VGC,Awareness,,errorbar,0.0484429065743947,3.830188679245283,initial_awareness,6,2
+5,,VGC,Awareness,,errorbar,0.0431615370606449,4.044025157232705,initial_awareness,6,3
+5,,VGC,Awareness,,errorbar,0.0513567656164636,5.849056603773585,initial_awareness,6,4
+5,,VGC,Awareness,,errorbar,0.0792205427062468,4.528301886792453,initial_awareness,6,5
+5,,VGC,Awareness,,errorbar,0.4035694773265376,3.6855345911949686,initial_awareness,6,6
+5,,VGC,Awareness,,errorbar,0.168353067814855,3.515527950310559,initial_awareness,7,0
+5,,VGC,Awareness,,errorbar,0.03724434876211,2.4037267080745344,initial_awareness,7,1
+5,,VGC,Awareness,,errorbar,0.3685683530678158,6.080745341614906,initial_awareness,7,2
+5,,VGC,Awareness,,errorbar,0.03724434876211,2.4285714285714284,initial_awareness,7,3
+5,,VGC,Awareness,,errorbar,0.0396124865446719,4.031055900621118,initial_awareness,7,4
+5,,VGC,Awareness,,errorbar,0.0376749192680303,2.3354037267080745,initial_awareness,7,5
+5,,VGC,Awareness,,errorbar,0.6355220667384355,5.770186335403727,initial_awareness,7,6
+5,,VGC,Awareness,,errorbar,0.0391779062299296,2.3125,initial_awareness,8,0
+5,,VGC,Awareness,,errorbar,0.0631556411903235,5.2,initial_awareness,8,1
+5,,VGC,Awareness,,errorbar,0.1624919717405274,3.0625,initial_awareness,8,2
+5,,VGC,Awareness,,errorbar,0.1267394562192255,3.85625,initial_awareness,8,3
+5,,VGC,Awareness,,errorbar,0.0381074716334834,2.7625,initial_awareness,8,4
+5,,VGC,Awareness,,errorbar,0.0490259045172342,3.41875,initial_awareness,8,5
+5,,VGC,Awareness,,errorbar,0.579105116677381,5.80625,initial_awareness,8,6
+5,,VGC,Awareness,,errorbar,0.0474627273970728,3.1582278481012658,initial_awareness,9,0
+5,,VGC,Awareness,,errorbar,0.0331008070031459,2.430379746835443,initial_awareness,9,1
+5,,VGC,Awareness,,errorbar,0.3501572972233616,6.436708860759493,initial_awareness,9,2
+5,,VGC,Awareness,,errorbar,0.45205854192313,6.594936708860759,initial_awareness,9,3
+5,,VGC,Awareness,,errorbar,0.3264943236219397,3.740506329113924,initial_awareness,9,4
+5,,VGC,Awareness,,errorbar,0.2743810696211191,3.3860759493670884,initial_awareness,9,5
+5,,VGC,Awareness,,errorbar,0.123102174805088,6.3544303797468356,initial_awareness,9,6
+5,,VGC,Awareness,,errorbar,0.3769751693002257,5.522012578616352,initial_awareness,10,0
+5,,VGC,Awareness,,errorbar,0.4440006945650283,6.245283018867925,initial_awareness,10,1
+5,,VGC,Awareness,,errorbar,0.2793887827747869,2.9182389937106916,initial_awareness,10,2
+5,,VGC,Awareness,,errorbar,0.0397638478902588,2.6666666666666665,initial_awareness,10,3
+5,,VGC,Awareness,,errorbar,0.0395902066330961,3.742138364779874,initial_awareness,10,4
+5,,VGC,Awareness,,errorbar,0.1224170862997044,4.886792452830188,initial_awareness,10,5
+5,,VGC,Awareness,,errorbar,0.1524570237888522,3.981132075471698,initial_awareness,10,6
+5,,VGC,Awareness,,errorbar,0.3269172013443311,5.897435897435898,initial_awareness,11,0
+5,,VGC,Awareness,,errorbar,0.225939505041246,4.294871794871795,initial_awareness,11,1
+5,,VGC,Awareness,,errorbar,0.0288725939505039,2.628205128205128,initial_awareness,11,2
+5,,VGC,Awareness,,errorbar,0.4902230369691409,6.506410256410256,initial_awareness,11,3
+5,,VGC,Awareness,,errorbar,0.5870760769935833,6.717948717948718,initial_awareness,11,4
+5,,VGC,Awareness,,errorbar,0.0360525511762906,2.3525641025641026,initial_awareness,11,5
+5,,VGC,Awareness,,errorbar,0.2448823709135345,3.858974358974359,initial_awareness,11,6
+6,,VGC,Awareness,,errorbar,0.2905933429811875,4.65,upfront_awareness,0,0
+6,,VGC,Awareness,,errorbar,0.0461649782923297,3.66875,upfront_awareness,0,1
+6,,VGC,Awareness,,errorbar,0.4198263386396531,5.7,upfront_awareness,0,2
+6,,VGC,Awareness,,errorbar,0.0382054992764107,2.7875,upfront_awareness,0,3
+6,,VGC,Awareness,,errorbar,0.8037626628075294,6.01875,upfront_awareness,0,4
+6,,VGC,Awareness,,errorbar,0.0551374819102747,4.9125,upfront_awareness,0,5
+6,,VGC,Awareness,,errorbar,0.03328509406657,2.41875,upfront_awareness,0,6
+6,,VGC,Awareness,,errorbar,0.2759502923976632,4.944444444444445,upfront_awareness,1,0
+6,,VGC,Awareness,,errorbar,0.130482456140352,5.802469135802469,upfront_awareness,1,1
+6,,VGC,Awareness,,errorbar,0.0559210526315791,3.006172839506173,upfront_awareness,1,2
+6,,VGC,Awareness,,errorbar,0.5877192982456195,5.827160493827161,upfront_awareness,1,3
+6,,VGC,Awareness,,errorbar,0.0413011695906434,2.617283950617284,upfront_awareness,1,4
+6,,VGC,Awareness,,errorbar,0.0391081871345031,2.9012345679012346,upfront_awareness,1,5
+6,,VGC,Awareness,,errorbar,0.0356359649122809,2.5,upfront_awareness,1,6
+6,,VGC,Awareness,,errorbar,0.5080102727161544,4.910256410256411,upfront_awareness,2,0
+6,,VGC,Awareness,,errorbar,0.0391341567812153,3.8333333333333335,upfront_awareness,2,1
+6,,VGC,Awareness,,errorbar,0.3709184297419589,5.42948717948718,upfront_awareness,2,2
+6,,VGC,Awareness,,errorbar,0.0414577473401,4.5,upfront_awareness,2,3
+6,,VGC,Awareness,,errorbar,0.8213281154457578,5.92948717948718,upfront_awareness,2,4
+6,,VGC,Awareness,,errorbar,0.0404793934205696,3.480769230769231,upfront_awareness,2,5
+6,,VGC,Awareness,,errorbar,0.039011862541274,4.243589743589744,upfront_awareness,2,6
+6,,VGC,Awareness,,errorbar,0.2080322634851285,3.549019607843137,upfront_awareness,3,0
+6,,VGC,Awareness,,errorbar,0.0347840699042178,2.764705882352941,upfront_awareness,3,1
+6,,VGC,Awareness,,errorbar,0.0467148378423794,3.0326797385620914,upfront_awareness,3,2
+6,,VGC,Awareness,,errorbar,0.5360443622920531,5.888888888888889,upfront_awareness,3,3
+6,,VGC,Awareness,,errorbar,0.6343471685431065,6.176470588235294,upfront_awareness,3,4
+6,,VGC,Awareness,,errorbar,0.2139136279616872,5.431372549019608,upfront_awareness,3,5
+6,,VGC,Awareness,,errorbar,0.3300285666274574,4.078431372549019,upfront_awareness,3,6
+6,,VGC,Awareness,,errorbar,0.5044668755075986,3.532051282051282,upfront_awareness,4,0
+6,,VGC,Awareness,,errorbar,0.0742545538925628,5.903846153846154,upfront_awareness,4,1
+6,,VGC,Awareness,,errorbar,0.4239470936303505,5.7243589743589745,upfront_awareness,4,2
+6,,VGC,Awareness,,errorbar,0.1660285415941523,4.576923076923077,upfront_awareness,4,3
+6,,VGC,Awareness,,errorbar,0.3369300382875046,5.032051282051282,upfront_awareness,4,4
+6,,VGC,Awareness,,errorbar,0.3257918552036194,5.051282051282051,upfront_awareness,4,5
+6,,VGC,Awareness,,errorbar,0.049541710175194,3.2564102564102564,upfront_awareness,4,6
+6,,VGC,Awareness,,errorbar,0.2553459119496867,5.203821656050955,upfront_awareness,5,0
+6,,VGC,Awareness,,errorbar,0.0555031446540881,3.050955414012739,upfront_awareness,5,1
+6,,VGC,Awareness,,errorbar,0.0372641509433963,3.229299363057325,upfront_awareness,5,2
+6,,VGC,Awareness,,errorbar,0.4254716981132105,5.929936305732484,upfront_awareness,5,3
+6,,VGC,Awareness,,errorbar,0.0515723270440252,4.687898089171974,upfront_awareness,5,4
+6,,VGC,Awareness,,errorbar,0.7902515723270483,6.063694267515924,upfront_awareness,5,5
+6,,VGC,Awareness,,errorbar,0.0358490566037736,2.611464968152866,upfront_awareness,5,6
+6,,VGC,Awareness,,errorbar,0.4214168639592089,3.2875,upfront_awareness,6,0
+6,,VGC,Awareness,,errorbar,0.2642505918776198,4.175,upfront_awareness,6,1
+6,,VGC,Awareness,,errorbar,0.0484429065743947,3.375,upfront_awareness,6,2
+6,,VGC,Awareness,,errorbar,0.0431615370606449,5.2125,upfront_awareness,6,3
+6,,VGC,Awareness,,errorbar,0.0513567656164636,6.05625,upfront_awareness,6,4
+6,,VGC,Awareness,,errorbar,0.0792205427062468,4.3375,upfront_awareness,6,5
+6,,VGC,Awareness,,errorbar,0.4035694773265376,3.85625,upfront_awareness,6,6
+6,,VGC,Awareness,,errorbar,0.168353067814855,3.2222222222222223,upfront_awareness,7,0
+6,,VGC,Awareness,,errorbar,0.03724434876211,2.9012345679012346,upfront_awareness,7,1
+6,,VGC,Awareness,,errorbar,0.3685683530678158,6.179012345679013,upfront_awareness,7,2
+6,,VGC,Awareness,,errorbar,0.03724434876211,2.753086419753086,upfront_awareness,7,3
+6,,VGC,Awareness,,errorbar,0.0396124865446719,4.222222222222222,upfront_awareness,7,4
+6,,VGC,Awareness,,errorbar,0.0376749192680303,2.8271604938271606,upfront_awareness,7,5
+6,,VGC,Awareness,,errorbar,0.6355220667384355,5.753086419753086,upfront_awareness,7,6
+6,,VGC,Awareness,,errorbar,0.0391779062299296,2.452830188679245,upfront_awareness,8,0
+6,,VGC,Awareness,,errorbar,0.0631556411903235,5.981132075471698,upfront_awareness,8,1
+6,,VGC,Awareness,,errorbar,0.1624919717405274,3.018867924528302,upfront_awareness,8,2
+6,,VGC,Awareness,,errorbar,0.1267394562192255,3.4716981132075473,upfront_awareness,8,3
+6,,VGC,Awareness,,errorbar,0.0381074716334834,2.7044025157232703,upfront_awareness,8,4
+6,,VGC,Awareness,,errorbar,0.0490259045172342,3.79874213836478,upfront_awareness,8,5
+6,,VGC,Awareness,,errorbar,0.579105116677381,6.477987421383648,upfront_awareness,8,6
+6,,VGC,Awareness,,errorbar,0.0474627273970728,2.917197452229299,upfront_awareness,9,0
+6,,VGC,Awareness,,errorbar,0.0331008070031459,2.6496815286624202,upfront_awareness,9,1
+6,,VGC,Awareness,,errorbar,0.3501572972233616,6.031847133757962,upfront_awareness,9,2
+6,,VGC,Awareness,,errorbar,0.45205854192313,6.496815286624204,upfront_awareness,9,3
+6,,VGC,Awareness,,errorbar,0.3264943236219397,3.910828025477707,upfront_awareness,9,4
+6,,VGC,Awareness,,errorbar,0.2743810696211191,3.0764331210191083,upfront_awareness,9,5
+6,,VGC,Awareness,,errorbar,0.123102174805088,6.375796178343949,upfront_awareness,9,6
+6,,VGC,Awareness,,errorbar,0.3769751693002257,6.080745341614906,upfront_awareness,10,0
+6,,VGC,Awareness,,errorbar,0.4440006945650283,6.0,upfront_awareness,10,1
+6,,VGC,Awareness,,errorbar,0.2793887827747869,2.7267080745341614,upfront_awareness,10,2
+6,,VGC,Awareness,,errorbar,0.0397638478902588,3.1614906832298137,upfront_awareness,10,3
+6,,VGC,Awareness,,errorbar,0.0395902066330961,3.4968944099378882,upfront_awareness,10,4
+6,,VGC,Awareness,,errorbar,0.1224170862997044,4.552795031055901,upfront_awareness,10,5
+6,,VGC,Awareness,,errorbar,0.1524570237888522,3.7267080745341614,upfront_awareness,10,6
+6,,VGC,Awareness,,errorbar,0.3269172013443311,5.475,upfront_awareness,11,0
+6,,VGC,Awareness,,errorbar,0.225939505041246,3.2375,upfront_awareness,11,1
+6,,VGC,Awareness,,errorbar,0.0288725939505039,2.5875,upfront_awareness,11,2
+6,,VGC,Awareness,,errorbar,0.4902230369691409,6.28125,upfront_awareness,11,3
+6,,VGC,Awareness,,errorbar,0.5870760769935833,6.4125,upfront_awareness,11,4
+6,,VGC,Awareness,,errorbar,0.0360525511762906,2.5875,upfront_awareness,11,5
+6,,VGC,Awareness,,errorbar,0.2448823709135345,3.625,upfront_awareness,11,6
+7,,VGC,Recall,,errorbar,0.6885297845373894,0.673202614379085,critical_memory,12,0
+7,,VGC,Recall,,errorbar,0.6284326151246299,0.5098039215686274,critical_memory,12,1
+7,,VGC,Recall,,errorbar,0.6495564005069709,0.5686274509803921,critical_memory,12,2
+7,,VGC,Recall,,errorbar,0.7945711871567397,0.9215686274509803,critical_memory,12,3
+7,,VGC,Recall,,errorbar,0.7158850866075209,0.7843137254901961,critical_memory,12,4
+7,,VGC,Recall,,errorbar,0.6996917657419643,0.7012987012987013,critical_memory,13,0
+7,,VGC,Recall,,errorbar,0.6425583443416993,0.5974025974025974,critical_memory,13,1
+7,,VGC,Recall,,errorbar,0.6343020695728752,0.512987012987013,critical_memory,13,2
+7,,VGC,Recall,,errorbar,0.7236900044033474,0.7597402597402597,critical_memory,13,3
+7,,VGC,Recall,,errorbar,0.7996477322765325,0.9155844155844156,critical_memory,13,4
+7,,VGC,Recall,,errorbar,0.7093394077448736,0.6451612903225806,critical_memory,14,0
+7,,VGC,Recall,,errorbar,0.6471526195899774,0.49032258064516127,critical_memory,14,1
+7,,VGC,Recall,,errorbar,0.636104783599089,0.5419354838709678,critical_memory,14,2
+7,,VGC,Recall,,errorbar,0.6986332574031883,0.7935483870967742,critical_memory,14,3
+7,,VGC,Recall,,errorbar,0.7756264236902037,0.9419354838709677,critical_memory,14,4
+7,,VGC,Recall,,errorbar,0.7093789876648224,0.6644736842105263,critical_memory,15,0
+7,,VGC,Recall,,errorbar,0.6337728626116539,0.5789473684210527,critical_memory,15,1
+7,,VGC,Recall,,errorbar,0.6379200340280724,0.4473684210526316,critical_memory,15,2
+7,,VGC,Recall,,errorbar,0.7076775840068046,0.8486842105263158,critical_memory,15,3
+7,,VGC,Recall,,errorbar,0.7884942577626528,0.868421052631579,critical_memory,15,4
+8,,VGC,Confidence,,errorbar,0.2869757174392911,5.098039215686274,critical_confidence,12,0
+8,,VGC,Confidence,,errorbar,0.1374960580258578,4.078431372549019,critical_confidence,12,1
+8,,VGC,Confidence,,errorbar,0.1214128035320072,4.098039215686274,critical_confidence,12,2
+8,,VGC,Confidence,,errorbar,0.6846420687480204,6.8431372549019605,critical_confidence,12,3
+8,,VGC,Confidence,,errorbar,0.3938820561337093,5.189542483660131,critical_confidence,12,4
+8,,VGC,Confidence,,errorbar,0.2793467165702583,5.058441558441558,critical_confidence,13,0
+8,,VGC,Confidence,,errorbar,0.1272541680843808,4.2727272727272725,critical_confidence,13,1
+8,,VGC,Confidence,,errorbar,0.1007145287512746,4.337662337662338,critical_confidence,13,2
+8,,VGC,Confidence,,errorbar,0.425995236474986,5.5519480519480515,critical_confidence,13,3
+8,,VGC,Confidence,,errorbar,0.722354542361341,6.415584415584416,critical_confidence,13,4
+8,,VGC,Confidence,,errorbar,0.3333333333333278,4.716129032258064,critical_confidence,14,0
+8,,VGC,Confidence,,errorbar,0.1253701875616964,4.664516129032258,critical_confidence,14,1
+8,,VGC,Confidence,,errorbar,0.1220796314577148,3.8516129032258064,critical_confidence,14,2
+8,,VGC,Confidence,,errorbar,0.3181967752550125,5.696774193548387,critical_confidence,14,3
+8,,VGC,Confidence,,errorbar,0.7002303389272696,6.606451612903226,critical_confidence,14,4
+8,,VGC,Confidence,,errorbar,0.3705288902476251,4.901315789473684,critical_confidence,15,0
+8,,VGC,Confidence,,errorbar,0.1161724243350645,4.006578947368421,critical_confidence,15,1
+8,,VGC,Confidence,,errorbar,0.1262610822378464,5.2894736842105265,critical_confidence,15,2
+8,,VGC,Confidence,,errorbar,0.3372057474778304,6.1381578947368425,critical_confidence,15,3
+8,,VGC,Confidence,,errorbar,0.7178232956282359,6.453947368421052,critical_confidence,15,4
+9,,VGC,Awareness,,errorbar,0.381022979985173,3.423076923076923,critical_awareness,12,0
+9,,VGC,Awareness,,errorbar,0.2666172473437098,2.673076923076923,critical_awareness,12,1
+9,,VGC,Awareness,,errorbar,0.2925623918952295,3.2756410256410255,critical_awareness,12,2
+9,,VGC,Awareness,,errorbar,0.5779589819619471,6.634615384615385,critical_awareness,12,3
+9,,VGC,Awareness,,errorbar,0.4477390659747953,5.865384615384615,critical_awareness,12,4
+9,,VGC,Awareness,,errorbar,0.3778001510193798,3.367741935483871,critical_awareness,13,0
+9,,VGC,Awareness,,errorbar,0.2876919204631254,3.529032258064516,critical_awareness,13,1
+9,,VGC,Awareness,,errorbar,0.2625220236597023,2.8,critical_awareness,13,2
+9,,VGC,Awareness,,errorbar,0.4548200352378543,5.696774193548387,critical_awareness,13,3
+9,,VGC,Awareness,,errorbar,0.5912408759124073,6.819354838709677,critical_awareness,13,4
+9,,VGC,Awareness,,errorbar,0.4183831101956712,3.869281045751634,critical_awareness,14,0
+9,,VGC,Awareness,,errorbar,0.2870751802265693,3.4836601307189543,critical_awareness,14,1
+9,,VGC,Awareness,,errorbar,0.2675077239958801,2.6470588235294117,critical_awareness,14,2
+9,,VGC,Awareness,,errorbar,0.395211122554064,6.588235294117647,critical_awareness,14,3
+9,,VGC,Awareness,,errorbar,0.5535530381050421,6.450980392156863,critical_awareness,14,4
+9,,VGC,Awareness,,errorbar,0.4333413403795332,3.7171052631578947,critical_awareness,15,0
+9,,VGC,Awareness,,errorbar,0.2824885899591641,2.6578947368421053,critical_awareness,15,1
+9,,VGC,Awareness,,errorbar,0.2721595003603172,3.25,critical_awareness,15,2
+9,,VGC,Awareness,,errorbar,0.4004323804948349,6.598684210526316,critical_awareness,15,3
+9,,VGC,Awareness,,errorbar,0.5702618304107614,6.2894736842105265,critical_awareness,15,4
+15,,VGC,Hover,,errorbar,0.2762163795708632,0.7222222222222222,initial_hover,0,0
+15,,VGC,Hover,,errorbar,0.1728618918102108,0.6851851851851852,initial_hover,0,1
+15,,VGC,Hover,,errorbar,0.3807796917497686,0.7530864197530864,initial_hover,0,2
+15,,VGC,Hover,,errorbar,0.1450589301903869,0.30864197530864196,initial_hover,0,3
+15,,VGC,Hover,,errorbar,0.6083408884859436,0.9320987654320988,initial_hover,0,4
+15,,VGC,Hover,,errorbar,0.1489876095497098,0.8950617283950617,initial_hover,0,5
+15,,VGC,Hover,,errorbar,0.1444545179812605,0.35185185185185186,initial_hover,0,6
+15,,VGC,Hover,,errorbar,0.323730098559506,0.8121212121212121,initial_hover,1,0
+15,,VGC,Hover,,errorbar,0.2285822592873326,0.8484848484848485,initial_hover,1,1
+15,,VGC,Hover,,errorbar,0.1432903714935518,0.2606060606060606,initial_hover,1,2
+15,,VGC,Hover,,errorbar,0.4249431387414588,0.7515151515151515,initial_hover,1,3
+15,,VGC,Hover,,errorbar,0.1421531463229682,0.3090909090909091,initial_hover,1,4
+15,,VGC,Hover,,errorbar,0.1459438968915806,0.5575757575757576,initial_hover,1,5
+15,,VGC,Hover,,errorbar,0.1402577710386619,0.24242424242424243,initial_hover,1,6
+15,,VGC,Hover,,errorbar,0.4940212577502217,0.9433962264150944,initial_hover,2,0
+15,,VGC,Hover,,errorbar,0.1494685562444625,0.6666666666666666,initial_hover,2,1
+15,,VGC,Hover,,errorbar,0.3175376439326844,0.7484276729559748,initial_hover,2,2
+15,,VGC,Hover,,errorbar,0.1490256864481825,0.6415094339622641,initial_hover,2,3
+15,,VGC,Hover,,errorbar,0.6313108945969934,0.8805031446540881,initial_hover,2,4
+15,,VGC,Hover,,errorbar,0.1439326837909638,0.27044025157232704,initial_hover,2,5
+15,,VGC,Hover,,errorbar,0.1408325952170046,0.7861635220125787,initial_hover,2,6
+15,,VGC,Hover,,errorbar,0.2371772805507712,0.6319018404907976,initial_hover,3,0
+15,,VGC,Hover,,errorbar,0.1407917383820977,0.5705521472392638,initial_hover,3,1
+15,,VGC,Hover,,errorbar,0.1590361445783109,0.4539877300613497,initial_hover,3,2
+15,,VGC,Hover,,errorbar,0.4974182444061893,0.9263803680981595,initial_hover,3,3
+15,,VGC,Hover,,errorbar,0.4998278829604062,0.7730061349693251,initial_hover,3,4
+15,,VGC,Hover,,errorbar,0.2540447504302891,0.8711656441717791,initial_hover,3,5
+15,,VGC,Hover,,errorbar,0.3407917383820951,0.6809815950920245,initial_hover,3,6
+15,,VGC,Hover,,errorbar,0.5209703947368401,0.9263803680981595,initial_hover,4,0
+15,,VGC,Hover,,errorbar,0.1640624999999986,0.8588957055214724,initial_hover,4,1
+15,,VGC,Hover,,errorbar,0.4257812499999981,0.8282208588957055,initial_hover,4,2
+15,,VGC,Hover,,errorbar,0.2493832236842089,0.7914110429447853,initial_hover,4,3
+15,,VGC,Hover,,errorbar,0.2855674342105251,0.5950920245398773,initial_hover,4,4
+15,,VGC,Hover,,errorbar,0.325863486842104,0.8098159509202454,initial_hover,4,5
+15,,VGC,Hover,,errorbar,0.1498766447368404,0.558282208588957,initial_hover,4,6
+15,,VGC,Hover,,errorbar,0.283923534942019,0.7682926829268293,initial_hover,5,0
+15,,VGC,Hover,,errorbar,0.1638984644312105,0.5182926829268293,initial_hover,5,1
+15,,VGC,Hover,,errorbar,0.1504230648699447,0.7073170731707317,initial_hover,5,2
+15,,VGC,Hover,,errorbar,0.383892196803502,0.8414634146341463,initial_hover,5,3
+15,,VGC,Hover,,errorbar,0.1425885302413017,0.8536585365853658,initial_hover,5,4
+15,,VGC,Hover,,errorbar,0.6389846443121109,0.8902439024390244,initial_hover,5,5
+15,,VGC,Hover,,errorbar,0.1407082419304273,0.5182926829268293,initial_hover,5,6
+15,,VGC,Hover,,errorbar,0.4258064516128934,0.901840490797546,initial_hover,6,0
+15,,VGC,Hover,,errorbar,0.3052631578947298,0.6809815950920245,initial_hover,6,1
+15,,VGC,Hover,,errorbar,0.1575551782682476,0.39263803680981596,initial_hover,6,2
+15,,VGC,Hover,,errorbar,0.1473684210526281,0.7239263803680982,initial_hover,6,3
+15,,VGC,Hover,,errorbar,0.1517826825127299,0.5030674846625767,initial_hover,6,4
+15,,VGC,Hover,,errorbar,0.1962648556876015,0.5521472392638037,initial_hover,6,5
+15,,VGC,Hover,,errorbar,0.4166383701188358,0.5950920245398773,initial_hover,6,6
+15,,VGC,Hover,,errorbar,0.2493112947658369,0.7124183006535948,initial_hover,7,0
+15,,VGC,Hover,,errorbar,0.1542699724517886,0.16339869281045752,initial_hover,7,1
+15,,VGC,Hover,,errorbar,0.3034894398530701,0.6666666666666666,initial_hover,7,2
+15,,VGC,Hover,,errorbar,0.1441689623507787,0.2549019607843137,initial_hover,7,3
+15,,VGC,Hover,,errorbar,0.1528925619834692,0.2679738562091503,initial_hover,7,4
+15,,VGC,Hover,,errorbar,0.1510560146923764,0.13071895424836602,initial_hover,7,5
+15,,VGC,Hover,,errorbar,0.4696969696969585,0.6666666666666666,initial_hover,7,6
+15,,VGC,Hover,,errorbar,0.154571159283692,0.09259259259259259,initial_hover,8,0
+15,,VGC,Hover,,errorbar,0.1616399622997145,0.5061728395061729,initial_hover,8,1
+15,,VGC,Hover,,errorbar,0.221489161168705,0.4876543209876543,initial_hover,8,2
+15,,VGC,Hover,,errorbar,0.234684260131947,0.6975308641975309,initial_hover,8,3
+15,,VGC,Hover,,errorbar,0.1484448633364725,0.17901234567901234,initial_hover,8,4
+15,,VGC,Hover,,errorbar,0.132893496701223,0.1419753086419753,initial_hover,8,5
+15,,VGC,Hover,,errorbar,0.4462770970782154,0.8827160493827161,initial_hover,8,6
+15,,VGC,Hover,,errorbar,0.1592973955178677,0.5,initial_hover,9,0
+15,,VGC,Hover,,errorbar,0.1411265899454872,0.6646341463414634,initial_hover,9,1
+15,,VGC,Hover,,errorbar,0.3903694730466364,0.823170731707317,initial_hover,9,2
+15,,VGC,Hover,,errorbar,0.4155057540884296,0.8780487804878049,initial_hover,9,3
+15,,VGC,Hover,,errorbar,0.3528164748637173,0.7865853658536586,initial_hover,9,4
+15,,VGC,Hover,,errorbar,0.2946698970321007,0.823170731707317,initial_hover,9,5
+15,,VGC,Hover,,errorbar,0.2074500302846751,0.9085365853658537,initial_hover,9,6
+15,,VGC,Hover,,errorbar,0.3431064572425754,0.9221556886227545,initial_hover,10,0
+15,,VGC,Hover,,errorbar,0.4219895287958034,0.6467065868263473,initial_hover,10,1
+15,,VGC,Hover,,errorbar,0.3207678883071482,0.40718562874251496,initial_hover,10,2
+15,,VGC,Hover,,errorbar,0.1343804537521788,0.2934131736526946,initial_hover,10,3
+15,,VGC,Hover,,errorbar,0.1469458987783563,0.49700598802395207,initial_hover,10,4
+15,,VGC,Hover,,errorbar,0.2561954624781781,0.7245508982035929,initial_hover,10,5
+15,,VGC,Hover,,errorbar,0.1689354275741668,0.40718562874251496,initial_hover,10,6
+15,,VGC,Hover,,errorbar,0.3525854248563588,0.588957055214724,initial_hover,11,0
+15,,VGC,Hover,,errorbar,0.2621711521015979,0.5705521472392638,initial_hover,11,1
+15,,VGC,Hover,,errorbar,0.1254913819171433,0.2085889570552147,initial_hover,11,2
+15,,VGC,Hover,,errorbar,0.4169942546114226,0.7668711656441718,initial_hover,11,3
+15,,VGC,Hover,,errorbar,0.4880556395524555,0.9325153374233128,initial_hover,11,4
+15,,VGC,Hover,,errorbar,0.1424251587541552,0.147239263803681,initial_hover,11,5
+15,,VGC,Hover,,errorbar,0.238282431206527,0.6257668711656442,initial_hover,11,6
+16,,VGC,Hover,,errorbar,0.2690715552927258,6.553238420784167,initial_loghover_duration,0,0
+16,,VGC,Hover,,errorbar,0.0,6.094075950913223,initial_loghover_duration,0,1
+16,,VGC,Hover,,errorbar,0.4277547802089487,6.795056357622047,initial_loghover_duration,0,2
+16,,VGC,Hover,,errorbar,0.0001971220185294,5.772729903907408,initial_loghover_duration,0,3
+16,,VGC,Hover,,errorbar,0.8336290163611263,7.1511910498816995,initial_loghover_duration,0,4
+16,,VGC,Hover,,errorbar,0.0025625862408831,7.002751406260811,initial_loghover_duration,0,5
+16,,VGC,Hover,,errorbar,0.0,5.920251597337097,initial_loghover_duration,0,6
+16,,VGC,Hover,,errorbar,0.2575620767494356,6.56372338479203,initial_loghover_duration,1,0
+16,,VGC,Hover,,errorbar,0.0313769751693002,6.999656248456429,initial_loghover_duration,1,1
+16,,VGC,Hover,,errorbar,0.0002257336343115,5.666966875861017,initial_loghover_duration,1,2
+16,,VGC,Hover,,errorbar,0.4636568848758464,6.660957427208662,initial_loghover_duration,1,3
+16,,VGC,Hover,,errorbar,0.0,6.100688917011539,initial_loghover_duration,1,4
+16,,VGC,Hover,,errorbar,0.0,5.9666683949811885,initial_loghover_duration,1,5
+16,,VGC,Hover,,errorbar,0.001354401805869,6.040290668665854,initial_loghover_duration,1,6
+16,,VGC,Hover,,errorbar,0.4804979253112038,6.600197589182051,initial_loghover_duration,2,0
+16,,VGC,Hover,,errorbar,0.0003319502074688,5.689173227194067,initial_loghover_duration,2,1
+16,,VGC,Hover,,errorbar,0.2839834024896268,6.542398133990323,initial_loghover_duration,2,2
+16,,VGC,Hover,,errorbar,0.0009958506224066,6.345108960975728,initial_loghover_duration,2,3
+16,,VGC,Hover,,errorbar,0.8678838174273854,6.580336406764999,initial_loghover_duration,2,4
+16,,VGC,Hover,,errorbar,0.0,5.988056877053333,initial_loghover_duration,2,5
+16,,VGC,Hover,,errorbar,0.0,6.604279665348062,initial_loghover_duration,2,6
+16,,VGC,Hover,,errorbar,0.182018997128341,6.609318869988991,initial_loghover_duration,3,0
+16,,VGC,Hover,,errorbar,0.0,6.535961123296939,initial_loghover_duration,3,1
+16,,VGC,Hover,,errorbar,0.0024298652529268,6.382534538122784,initial_loghover_duration,3,2
+16,,VGC,Hover,,errorbar,0.5970841616964877,6.975836226975,initial_loghover_duration,3,3
+16,,VGC,Hover,,errorbar,0.6684338413960684,6.460225371171739,initial_loghover_duration,3,4
+16,,VGC,Hover,,errorbar,0.1146454605699138,6.816328290689656,initial_loghover_duration,3,5
+16,,VGC,Hover,,errorbar,0.3333333333333332,6.018926978874401,initial_loghover_duration,3,6
+16,,VGC,Hover,,errorbar,0.4983145244027538,6.463065731573718,initial_loghover_duration,4,0
+16,,VGC,Hover,,errorbar,0.0230104059797742,6.868684869167133,initial_loghover_duration,4,1
+16,,VGC,Hover,,errorbar,0.4857100981972727,6.751562117259155,initial_loghover_duration,4,2
+16,,VGC,Hover,,errorbar,0.1449509013630365,5.934762545661702,initial_loghover_duration,4,3
+16,,VGC,Hover,,errorbar,0.1821779275978306,6.025621836785185,initial_loghover_duration,4,4
+16,,VGC,Hover,,errorbar,0.248864136010552,6.639713104273684,initial_loghover_duration,4,5
+16,,VGC,Hover,,errorbar,0.0042503297669646,6.544903631588044,initial_loghover_duration,4,6
+16,,VGC,Hover,,errorbar,0.2520080321285141,6.700709776448121,initial_loghover_duration,5,0
+16,,VGC,Hover,,errorbar,0.0054216867469879,6.141794494302083,initial_loghover_duration,5,1
+16,,VGC,Hover,,errorbar,0.0002008032128514,6.449984090460483,initial_loghover_duration,5,2
+16,,VGC,Hover,,errorbar,0.468273092369478,7.392469537044203,initial_loghover_duration,5,3
+16,,VGC,Hover,,errorbar,0.0036144578313253,7.0781111417237765,initial_loghover_duration,5,4
+16,,VGC,Hover,,errorbar,0.8329317269076308,7.263820718498629,initial_loghover_duration,5,5
+16,,VGC,Hover,,errorbar,0.001004016064257,6.388032079726743,initial_loghover_duration,5,6
+16,,VGC,Hover,,errorbar,0.3837339923612676,6.532418250373856,initial_loghover_duration,6,0
+16,,VGC,Hover,,errorbar,0.2156818692428669,5.615824792076692,initial_loghover_duration,6,1
+16,,VGC,Hover,,errorbar,0.0042687036620984,6.432096193529412,initial_loghover_duration,6,2
+16,,VGC,Hover,,errorbar,0.0011233430689732,6.719795954101681,initial_loghover_duration,6,3
+16,,VGC,Hover,,errorbar,0.0008986744551786,6.362165632152873,initial_loghover_duration,6,4
+16,,VGC,Hover,,errorbar,0.0024713547517411,6.4061915085021734,initial_loghover_duration,6,5
+16,,VGC,Hover,,errorbar,0.0981801842282632,5.798308292092857,initial_loghover_duration,6,6
+16,,VGC,Hover,,errorbar,0.1413043478260868,6.184433598476577,initial_loghover_duration,7,0
+16,,VGC,Hover,,errorbar,0.0005875440658049,5.39962935684138,initial_loghover_duration,7,1
+16,,VGC,Hover,,errorbar,0.3099294947121033,6.3228201583678905,initial_loghover_duration,7,2
+16,,VGC,Hover,,errorbar,0.0,6.14651307797,initial_loghover_duration,7,3
+16,,VGC,Hover,,errorbar,0.0,5.7648060510478265,initial_loghover_duration,7,4
+16,,VGC,Hover,,errorbar,0.0,5.848528096243478,initial_loghover_duration,7,5
+16,,VGC,Hover,,errorbar,0.4670975323149234,6.606607776708572,initial_loghover_duration,7,6
+16,,VGC,Hover,,errorbar,0.0002894356005788,4.9848238058,initial_loghover_duration,8,0
+16,,VGC,Hover,,errorbar,0.0002894356005788,6.321967277628916,initial_loghover_duration,8,1
+16,,VGC,Hover,,errorbar,0.083068017366136,5.979082923547253,initial_loghover_duration,8,2
+16,,VGC,Hover,,errorbar,0.0917510853835022,6.157735755086207,initial_loghover_duration,8,3
+16,,VGC,Hover,,errorbar,0.0,5.679881597467742,initial_loghover_duration,8,4
+16,,VGC,Hover,,errorbar,0.0,5.532458202177778,initial_loghover_duration,8,5
+16,,VGC,Hover,,errorbar,0.4434153400868306,6.461966033388514,initial_loghover_duration,8,6
+16,,VGC,Hover,,errorbar,0.0009132420091324,5.845036340871717,initial_loghover_duration,9,0
+16,,VGC,Hover,,errorbar,0.0001826484018264,6.836384991872727,initial_loghover_duration,9,1
+16,,VGC,Hover,,errorbar,0.3097716894977169,6.886479351037681,initial_loghover_duration,9,2
+16,,VGC,Hover,,errorbar,0.4343378995433792,7.492300706295206,initial_loghover_duration,9,3
+16,,VGC,Hover,,errorbar,0.3448401826484019,6.884190065989313,initial_loghover_duration,9,4
+16,,VGC,Hover,,errorbar,0.2650228310502283,6.574187612040146,initial_loghover_duration,9,5
+16,,VGC,Hover,,errorbar,0.1183561643835616,6.888567281721855,initial_loghover_duration,9,6
+16,,VGC,Hover,,errorbar,0.2050513698630135,6.813635420028481,initial_loghover_duration,10,0
+16,,VGC,Hover,,errorbar,0.4109589041095889,6.1986355169201754,initial_loghover_duration,10,1
+16,,VGC,Hover,,errorbar,0.2502140410958903,6.429777358166667,initial_loghover_duration,10,2
+16,,VGC,Hover,,errorbar,0.0,5.851507233914285,initial_loghover_duration,10,3
+16,,VGC,Hover,,errorbar,0.0,6.193690580115909,initial_loghover_duration,10,4
+16,,VGC,Hover,,errorbar,0.0115582191780821,6.324000486263281,initial_loghover_duration,10,5
+16,,VGC,Hover,,errorbar,0.0126284246575342,6.015905174727027,initial_loghover_duration,10,6
+16,,VGC,Hover,,errorbar,0.309094434748885,6.299697094774336,initial_loghover_duration,11,0
+16,,VGC,Hover,,errorbar,0.2078727942602287,6.417275859989795,initial_loghover_duration,11,1
+16,,VGC,Hover,,errorbar,0.0009695559433779,5.910533743305128,initial_loghover_duration,11,2
+16,,VGC,Hover,,errorbar,0.44463835563312,7.082947500974418,initial_loghover_duration,11,3
+16,,VGC,Hover,,errorbar,0.620127981384526,7.465694456113636,initial_loghover_duration,11,4
+16,,VGC,Hover,,errorbar,0.0,5.979488993213334,initial_loghover_duration,11,5
+16,,VGC,Hover,,errorbar,0.0364553034710102,6.465906039642453,initial_loghover_duration,11,6
+17,,VGC,Hover,,errorbar,0.4046292327475301,0.618595825426945,critical_hover,12,0
+17,,VGC,Hover,,errorbar,0.3071153021860225,0.17836812144212524,critical_hover,12,1
+17,,VGC,Hover,,errorbar,0.3351907415345004,0.3946869070208729,critical_hover,12,2
+17,,VGC,Hover,,errorbar,0.520360051435913,0.8975332068311196,critical_hover,12,3
+17,,VGC,Hover,,errorbar,0.433561937419626,0.6204933586337761,critical_hover,12,4
+17,,VGC,Hover,,errorbar,0.4002386634844833,0.6515151515151515,critical_hover,13,0
+17,,VGC,Hover,,errorbar,0.3243436754176582,0.4393939393939394,critical_hover,13,1
+17,,VGC,Hover,,errorbar,0.310978520286393,0.17613636363636365,critical_hover,13,2
+17,,VGC,Hover,,errorbar,0.4357995226730268,0.5151515151515151,critical_hover,13,3
+17,,VGC,Hover,,errorbar,0.5577565632458173,0.8920454545454546,critical_hover,13,4
+17,,VGC,Hover,,errorbar,0.4347826086956485,0.7805343511450382,critical_hover,14,0
+17,,VGC,Hover,,errorbar,0.3065967016491726,0.6851145038167938,critical_hover,14,1
+17,,VGC,Hover,,errorbar,0.3163418290854545,0.28435114503816794,critical_hover,14,2
+17,,VGC,Hover,,errorbar,0.4055472263868032,0.8835877862595419,critical_hover,14,3
+17,,VGC,Hover,,errorbar,0.5204897551224344,0.8473282442748091,critical_hover,14,4
+17,,VGC,Hover,,errorbar,0.4508775928880758,0.7476280834914611,critical_hover,15,0
+17,,VGC,Hover,,errorbar,0.3074994301344868,0.5597722960151803,critical_hover,15,1
+17,,VGC,Hover,,errorbar,0.3125142466377922,0.6660341555977229,critical_hover,15,2
+17,,VGC,Hover,,errorbar,0.4009573740597197,0.8462998102466793,critical_hover,15,3
+17,,VGC,Hover,,errorbar,0.5324823341691329,0.8766603415559773,critical_hover,15,4
+18,,VGC,Hover,,errorbar,0.4046292327475301,6.398987367421621,critical_loghover_duration,12,0
+18,,VGC,Hover,,errorbar,0.3071153021860225,5.277241871811712,critical_loghover_duration,12,1
+18,,VGC,Hover,,errorbar,0.3351907415345004,5.304383105321951,critical_loghover_duration,12,2
+18,,VGC,Hover,,errorbar,0.520360051435913,6.833011169176375,critical_loghover_duration,12,3
+18,,VGC,Hover,,errorbar,0.433561937419626,6.536478794697947,critical_loghover_duration,12,4
+18,,VGC,Hover,,errorbar,0.4002386634844833,6.2482109408152775,critical_loghover_duration,13,0
+18,,VGC,Hover,,errorbar,0.3243436754176582,5.412338014519118,critical_loghover_duration,13,1
+18,,VGC,Hover,,errorbar,0.310978520286393,5.375204991034,critical_loghover_duration,13,2
+18,,VGC,Hover,,errorbar,0.4357995226730268,6.203217265394863,critical_loghover_duration,13,3
+18,,VGC,Hover,,errorbar,0.5577565632458173,6.8724969228079,critical_loghover_duration,13,4
+18,,VGC,Hover,,errorbar,0.4347826086956485,6.31200901403238,critical_loghover_duration,14,0
+18,,VGC,Hover,,errorbar,0.3065967016491726,6.490480611362984,critical_loghover_duration,14,1
+18,,VGC,Hover,,errorbar,0.3163418290854545,5.349143772756111,critical_loghover_duration,14,2
+18,,VGC,Hover,,errorbar,0.4055472263868032,7.166238380743816,critical_loghover_duration,14,3
+18,,VGC,Hover,,errorbar,0.5204897551224344,6.819098233969433,critical_loghover_duration,14,4
+18,,VGC,Hover,,errorbar,0.4508775928880758,6.452857393104611,critical_loghover_duration,15,0
+18,,VGC,Hover,,errorbar,0.3074994301344868,6.502472256540196,critical_loghover_duration,15,1
+18,,VGC,Hover,,errorbar,0.3125142466377922,6.565667740913927,critical_loghover_duration,15,2
+18,,VGC,Hover,,errorbar,0.4009573740597197,6.8928482451050845,critical_loghover_duration,15,3
+18,,VGC,Hover,,errorbar,0.5324823341691329,6.819987799359705,critical_loghover_duration,15,4

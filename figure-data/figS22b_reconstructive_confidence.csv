@@ -1,0 +1,145 @@
+panel,panel_title,x_axis,y_axis,series_label,kind,x,y,world,object
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.2918432941543052,-0.34442500117575425,hh_hl_unlink_plinko_0105,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.0523603452776056,0.739123918947702,hh_hl_unlink_plinko_0105,topbump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.5598118504875442,-0.7315293591226728,hh_hl_unlink_plinko_0105,topbump_4
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.20039150797158362,-0.10953628221906883,hh_hl_unlink_plinko_0202,bottombump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.7859695255681481,0.455838625148085,hh_hl_unlink_plinko_0202,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.7557492045355599,-0.5284681018241612,hh_hl_unlink_plinko_0202,topbump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.21435284846809918,-0.0619152028912064,hh_hl_unlink_plinko_0240,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.4020469156015088,-0.43736537758670363,hh_hl_unlink_plinko_0240,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.1017820299812757,0.7695696149127215,hh_hl_unlink_plinko_0240,topbump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.6789554209040443,-0.3142061091540973,hh_hl_unlink_plinko_0246,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.8593996347527956,-0.8528780234396774,hh_hl_unlink_plinko_0246,topbump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.3918238566378634,0.905979474363023,hh_hl_unlink_plinko_0246,topbump_3
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.1796240441845134,-0.6323528981491106,hh_hl_unlink_plinko_0252,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.026113349505629393,-0.2360037997782621,hh_hl_unlink_plinko_0252,bottombump_3
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.0960218093519098,0.5325243532983941,hh_hl_unlink_plinko_0252,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.8227669485987859,0.04026409572559157,hh_hl_unlink_plinko_0269,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.34315197102956535,0.36084602453695735,hh_hl_unlink_plinko_0269,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.5011707212744398,-0.6942990837966887,hh_hl_unlink_plinko_0269,topbump_4
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.650153771858153,-0.15396732898306506,hh_hl_unlink_plinko_0315,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.101799270892513,0.4053891221440302,hh_hl_unlink_plinko_0315,topbump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.0151136015843643,-0.6360002764109934,hh_hl_unlink_plinko_0315,topbump_3
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.6797575419095772,-0.10030205955285887,hh_hl_unlink_plinko_0393,bottombump_3
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.9458866324943669,0.3334539337597597,hh_hl_unlink_plinko_0393,topbump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.4927844672902221,-0.7372143873239756,hh_hl_unlink_plinko_0393,topbump_3
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.56378950944447,-0.5914063552228859,lh_hl_unlink_plinko_0036,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.698308633264438,0.31915461384806526,lh_hl_unlink_plinko_0036,bottombump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.34786469823415817,0.44170165747446954,lh_hl_unlink_plinko_0036,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.1018086385443615,0.2624012230383093,lh_hl_unlink_plinko_0049,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.0468333529989977,0.7650298807584617,lh_hl_unlink_plinko_0049,topbump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.4796525056247159,-0.6767710822277669,lh_hl_unlink_plinko_0049,topbump_3
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.0464761775488092,0.47593939938366453,lh_hl_unlink_plinko_0110,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.9571950413769417,-0.6342528752422649,lh_hl_unlink_plinko_0110,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.28034000747359517,0.7677408165795966,lh_hl_unlink_plinko_0110,topbump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.11631674755157641,0.19013522818016537,lh_hl_unlink_plinko_0111,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.0760074699007087,0.5872500137868872,lh_hl_unlink_plinko_0111,topbump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.6132915388484685,-0.8348525886144528,lh_hl_unlink_plinko_0111,topbump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.975437228929396,0.12563188648101453,lh_ll_unlink_plinko_0060,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.169848809747581,-0.562253472188881,lh_ll_unlink_plinko_0060,bottombump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.6029681004726457,0.9355573379859154,lh_ll_unlink_plinko_0060,topbump_4
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.070071438804834,0.1316432261761179,lh_ll_unlink_plinko_0091,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.1783516631429107,-0.6973299368569307,lh_ll_unlink_plinko_0091,topbump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.6429651314407322,0.28966634959148574,lh_ll_unlink_plinko_0091,topbump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.0899240682856484,0.12097590674828217,lh_ll_unlink_plinko_0155,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-1.7086830315978179,-0.7169876522569821,lh_ll_unlink_plinko_0155,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.9641479509489416,0.6328273684798776,lh_ll_unlink_plinko_0155,topbump_2
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,-0.973774044363569,-0.5833031029487121,lh_ll_unlink_plinko_0217,bottombump_0
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,1.0822288530666642,0.12492851191924535,lh_ll_unlink_plinko_0217,bottombump_1
+0,,"Reconstructive Baseline  
+(z-scored)","Confidence
+(z-scored)",,scatter,0.8480271680761915,0.654634686195496,lh_ll_unlink_plinko_0217,topbump_4

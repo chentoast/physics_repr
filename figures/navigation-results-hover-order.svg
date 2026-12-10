@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="195mm" viewBox="0 0 183 195">
+  <text id="experiment-0" x="48.4" y="8" font-family="Arial, sans-serif" font-size="3.7" fill="#111111" text-anchor="middle">Exp 1A: Recall</text>
+  <text id="experiment-1" x="103.9" y="8" font-family="Arial, sans-serif" font-size="3.7" fill="#111111" text-anchor="middle">Exp 1B: Hover</text>
+  <text id="experiment-2" x="159.4" y="8" font-family="Arial, sans-serif" font-size="3.7" fill="#111111" text-anchor="middle">Exp 1C: Hover</text>
+  <text id="row-jit" x="12.175" y="31" font-family="Arial, sans-serif" font-size="3.5" fill="#111111" text-anchor="middle" transform="rotate(-90 12.175 31)"><tspan font-weight="bold">JIT</tspan></text>
+  <text id="row-vgc" x="12.175" y="82" font-family="Arial, sans-serif" font-size="3.5" fill="#111111" text-anchor="middle" transform="rotate(-90 12.175 82)"><tspan font-weight="bold">VGC</tspan></text>
+  <g id="group-jit-1a">
+    <image id="jit-1a" x="14.512" y="13" width="54.12" height="46.112" href="navigation-results-hover-order-assets/jit-1a.png" preserveAspectRatio="none"/>
+  </g>
+  <g id="group-jit-1b">
+    <image id="jit-1b" x="71.948" y="13" width="51.92" height="46.112" href="navigation-results-hover-order-assets/jit-1b.png" preserveAspectRatio="none"/>
+  </g>
+  <g id="group-jit-1c">
+    <image id="jit-1c" x="127.184" y="13" width="52.36" height="46.112" href="navigation-results-hover-order-assets/jit-1c.png" preserveAspectRatio="none"/>
+  </g>
+  <g id="group-vgc-1a">
+    <image id="vgc-1a" x="14.512" y="64" width="54.12" height="46.288" href="navigation-results-hover-order-assets/vgc-1a.png" preserveAspectRatio="none"/>
+  </g>
+  <g id="group-vgc-1b">
+    <image id="vgc-1b" x="71.948" y="64" width="51.92" height="46.288" href="navigation-results-hover-order-assets/vgc-1b.png" preserveAspectRatio="none"/>
+  </g>
+  <g id="group-vgc-1c">
+    <image id="vgc-1c" x="127.184" y="64" width="52.36" height="46.288" href="navigation-results-hover-order-assets/vgc-1c.png" preserveAspectRatio="none"/>
+  </g>
+  <g id="group-hover-1b">
+    <image id="hover-1b" x="13" y="123" width="72" height="68.011" href="navigation-results-hover-order-assets/hover-order-1b.png" preserveAspectRatio="none"/>
+    <text id="title-hover-1b" x="54.5" y="119" font-family="Arial, sans-serif" font-size="3.7" fill="#111111" text-anchor="middle">Exp 1B: Hover order</text>
+  </g>
+  <g id="group-hover-1c">
+    <image id="hover-1c" x="103" y="123" width="68.108" height="68.011" href="navigation-results-hover-order-assets/hover-order-1c.png" preserveAspectRatio="none"/>
+    <text id="title-hover-1c" x="138.5" y="119" font-family="Arial, sans-serif" font-size="3.7" fill="#111111" text-anchor="middle">Exp 1C: Hover order</text>
+  </g>
+  <text id="section-a" x="9" y="8" font-family="Arial, sans-serif" font-size="4" fill="#111111"><tspan font-weight="bold">A</tspan></text>
+  <text id="section-b" x="9" y="119" font-family="Arial, sans-serif" font-size="4" fill="#111111"><tspan font-weight="bold">B</tspan></text>
+</svg>

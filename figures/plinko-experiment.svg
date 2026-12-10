@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="169.3mm" viewBox="0 0 180 169.3">
+  <defs>
+    <clipPath id="dt-crop-panelA">
+      <rect x="7" y="2" width="172" height="75.031"/>
+    </clipPath>
+  </defs>
+  <image id="panelA" x="-0.617" y="-5.617" width="179.617" height="166.211" href="panels/plinko-experiment-task.png" data-crop="0.042 0.046 0 0.503" clip-path="url(#dt-crop-panelA)" preserveAspectRatio="none"/>
+  <image id="panelB" x="2" y="83.031" width="84.048" height="84.23" href="panels/plinko_model_correct.svg" preserveAspectRatio="none"/>
+  <image id="panelC" x="86.548" y="83.031" width="91.29" height="84.297" href="panels/plinko_confidence.svg" preserveAspectRatio="none"/>
+  <text id="letterA" x="1" y="7" font-family="Avenir, sans-serif" font-size="5.644"><tspan font-weight="bold">A</tspan></text>
+  <text id="letterB" x="-1" y="88.031" font-family="Avenir, sans-serif" font-size="5.644"><tspan font-weight="bold">B</tspan></text>
+  <text id="letterC" x="86.548" y="88.031" font-family="Avenir, sans-serif" font-size="5.644"><tspan font-weight="bold">C</tspan></text>
+</svg>

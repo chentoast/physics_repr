@@ -1,0 +1,97 @@
+panel,panel_title,x_axis,y_axis,series_label,kind,x,y,yerr,world,cond,object,N
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.0813032451207694,0.739123918947702,0.13310046961990576,hh_hl_unlink_plinko_0105,col_early_translate,topbump_1,57
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.1774726124434758,-0.34442500117575425,0.07055726148630884,hh_hl_unlink_plinko_0105,maybecol_translate,bottombump_0,110
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2627599548482782,-0.7315293591226728,0.12239929401313827,hh_hl_unlink_plinko_0105,nocol_translate,topbump_4,51
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.109592119118175,0.455838625148085,0.11027794772819613,hh_hl_unlink_plinko_0202,col_early_translate,topbump_0,59
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-0.7756609556194675,-0.10953628221906883,0.07933271325884081,hh_hl_unlink_plinko_0202,maybecol_translate,bottombump_2,106
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2650598984630455,-0.5284681018241612,0.11662228520928117,hh_hl_unlink_plinko_0202,nocol_translate,topbump_2,59
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1136671672342147,0.7695696149127215,0.11251436389335646,hh_hl_unlink_plinko_0240,col_early_translate,topbump_1,55
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.3652081120846753,-0.0619152028912064,0.07704177552685,hh_hl_unlink_plinko_0240,maybecol_translate,bottombump_1,109
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-0.7346780084568357,-0.43736537758670363,0.10854759029734445,hh_hl_unlink_plinko_0240,nocol_translate,topbump_0,60
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.7516163132677196,0.905979474363023,0.1474779564254548,hh_hl_unlink_plinko_0246,col_early_translate,topbump_3,51
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-0.5288666976423294,-0.3142061091540973,0.07644448891862798,hh_hl_unlink_plinko_0246,maybecol_translate,bottombump_1,110
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2254880475265255,-0.8528780234396774,0.09520326764987273,hh_hl_unlink_plinko_0246,nocol_translate,topbump_2,56
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.9009228151439458,0.5325243532983941,0.14000239797017125,hh_hl_unlink_plinko_0252,col_early_translate,topbump_0,54
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-0.4158501529852317,-0.2360037997782621,0.07547430562735927,hh_hl_unlink_plinko_0252,maybecol_translate,bottombump_3,112
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2580455965171464,-0.6323528981491106,0.13449763484848662,hh_hl_unlink_plinko_0252,nocol_translate,bottombump_1,53
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.0645988450764632,0.36084602453695735,0.11602310793178253,hh_hl_unlink_plinko_0269,col_early_translate,topbump_0,59
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.5205957955619989,0.04026409572559157,0.08099603150314515,hh_hl_unlink_plinko_0269,maybecol_translate,bottombump_0,110
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2119691515534274,-0.6942990837966887,0.09412197524001012,hh_hl_unlink_plinko_0269,nocol_translate,topbump_4,51
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1180482826605016,0.4053891221440302,0.1545441124776496,hh_hl_unlink_plinko_0315,col_early_translate,topbump_1,49
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-0.025544039529492902,-0.15396732898306506,0.07211863438743694,hh_hl_unlink_plinko_0315,maybecol_translate,bottombump_1,116
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.194620026225599,-0.6360002764109934,0.10583959812048394,hh_hl_unlink_plinko_0315,nocol_translate,topbump_3,53
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.052447298690063,0.3334539337597597,0.12197618718684855,hh_hl_unlink_plinko_0393,col_early_translate,topbump_2,56
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-0.5455635734977958,-0.10030205955285887,0.0791990449372805,hh_hl_unlink_plinko_0393,maybecol_translate,bottombump_3,107
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2650598984630455,-0.7372143873239756,0.11799469623734535,hh_hl_unlink_plinko_0393,nocol_translate,topbump_3,57
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1286922291668802,0.44170165747446954,0.12934771299484346,lh_hl_unlink_plinko_0036,col_early_translate,topbump_0,52
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.5221885786783774,0.31915461384806526,0.07871712944789928,lh_hl_unlink_plinko_0036,col_late_translate,bottombump_2,112
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.212726116514949,-0.5914063552228859,0.11380395190872707,lh_hl_unlink_plinko_0036,nocol_translate,bottombump_0,58
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1009261548999962,0.7650298807584617,0.11995591279342632,lh_hl_unlink_plinko_0049,col_early_translate,topbump_1,60
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.46680537061666993,0.2624012230383093,0.06945817423453701,lh_hl_unlink_plinko_0049,col_late_translate,bottombump_0,113
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2381009360355704,-0.6767710822277669,0.12743290581970645,lh_hl_unlink_plinko_0049,nocol_translate,topbump_3,48
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1260815743141326,0.7677408165795966,0.12241092191551038,lh_hl_unlink_plinko_0110,col_early_translate,topbump_1,52
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.6336352669743233,0.47593939938366453,0.07833094545634645,lh_hl_unlink_plinko_0110,col_late_translate,bottombump_0,112
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2556485116053366,-0.6342528752422649,0.13381212610039897,lh_hl_unlink_plinko_0110,nocol_translate,topbump_0,62
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1138478440332564,0.5872500137868872,0.13510494042588062,lh_hl_unlink_plinko_0111,col_early_translate,topbump_1,55
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.45602430562031737,0.19013522818016537,0.06513225273499995,lh_hl_unlink_plinko_0111,col_late_translate,bottombump_1,106
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2650598984630455,-0.8348525886144528,0.14076190772730143,lh_hl_unlink_plinko_0111,nocol_translate,topbump_2,54
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.0963257892011773,0.9355573379859154,0.0905974014819268,lh_ll_unlink_plinko_0060,col_early_translate,topbump_4,53
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.39853333598920765,0.12563188648101453,0.07445081590183437,lh_ll_unlink_plinko_0060,col_late_translate,bottombump_1,108
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.1611847400201094,-0.562253472188881,0.13092017390467645,lh_ll_unlink_plinko_0060,nocol_translate,bottombump_2,57
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1079549960716155,0.28966634959148574,0.10348893457936958,lh_ll_unlink_plinko_0091,col_early_translate,topbump_2,54
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.7386040172636756,0.1316432261761179,0.07214786168546757,lh_ll_unlink_plinko_0091,col_late_translate,bottombump_1,111
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.2457802135970686,-0.6973299368569307,0.10228185636284014,lh_ll_unlink_plinko_0091,nocol_translate,topbump_0,56
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.1055496413621453,0.6328273684798776,0.1106679857999264,lh_ll_unlink_plinko_0155,col_early_translate,topbump_2,60
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.6592447014644932,0.12097590674828217,0.07956434659264341,lh_ll_unlink_plinko_0155,col_late_translate,bottombump_0,103
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.1664375144071446,-0.7169876522569821,0.10454364863679641,lh_ll_unlink_plinko_0155,nocol_translate,bottombump_1,56
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,1.019953795576099,0.654634686195496,0.12251102153727977,lh_ll_unlink_plinko_0217,col_early_translate,topbump_4,54
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,0.7379376979334715,0.12492851191924535,0.07983892526339371,lh_ll_unlink_plinko_0217,col_late_translate,bottombump_1,115
+0,Exp 2A: Confidence,JIT (z-scored),"Confidence
+(z-scored)",,errorbar,-1.0587287487094466,-0.5833031029487121,0.09461724433696661,lh_ll_unlink_plinko_0217,nocol_translate,bottombump_0,49

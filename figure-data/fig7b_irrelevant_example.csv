@@ -1,0 +1,4 @@
+world,object,series,recall,n_trials,human_error_bar_sem
+lh_ll_unlink_plinko_0001,bump_5,Human,0.9021739130434783,92,0.031142378403192932
+lh_ll_unlink_plinko_0001,bump_5,JIT,0.9140976398735268,,0.031142378403192932
+lh_ll_unlink_plinko_0001,bump_5,VGC,0.38894947538482905,,0.031142378403192932

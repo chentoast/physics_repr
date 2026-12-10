@@ -1,0 +1,20 @@
+{
+  "title": "Code and data for \"Just in Time\" World Modeling Supports Human Planning and Reasoning",
+  "upload_type": "software",
+  "description": "<p>Code, de-identified behavioral data, stimuli and figure source tables for Chen, Cheyette, Allen, Tenenbaum and Smith, “Just in Time” World Modeling Supports Human Planning and Reasoning (Science Advances).</p><p>Code is released under the MIT License. Data, stimuli, figures and figure source tables are released under CC BY 4.0 (see LICENSE-DATA.md). The navigation analyses use data and code from Ho et al. (2022), which are not included and are available at https://doi.org/10.17605/OSF.IO/ZPQ69; see README.md for setup instructions.</p>",
+  "creators": [
+    {"name": "Chen, Tony", "affiliation": "Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology"},
+    {"name": "Cheyette, Sam", "affiliation": "Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology"},
+    {"name": "Allen, Kelsey R.", "affiliation": "Departments of Computer Science and Psychology, University of British Columbia"},
+    {"name": "Tenenbaum, Joshua B.", "affiliation": "Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology"},
+    {"name": "Smith, Kevin A.", "affiliation": "Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology"}
+  ],
+  "license": "MIT",
+  "keywords": ["mental simulation", "world models", "planning", "intuitive physics", "construal", "cognitive science"],
+  "related_identifiers": [
+    {"identifier": "10.17605/OSF.IO/ZPQ69", "relation": "references", "scheme": "doi", "resource_type": "dataset"},
+    {"identifier": "https://github.com/markkho/value-guided-construal", "relation": "requires", "scheme": "url", "resource_type": "software"}
+  ],
+  "access_right": "open",
+  "language": "eng"
+}

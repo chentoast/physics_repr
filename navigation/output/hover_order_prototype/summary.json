@@ -1,0 +1,320 @@
+{
+  "exp4a": {
+    "participants": 167,
+    "trials": 1948,
+    "multi_obstacle_trials": 1850,
+    "scored_trials": 1826,
+    "human_pairs": 18794,
+    "covered_pairs": 16301,
+    "pair_coverage": 0.867351282324146,
+    "mean_score": {
+      "score": 0.41737238175156544,
+      "static_score": -0.03868133406676621,
+      "start_distance_score": 0.33255215119829873
+    },
+    "ci95": {
+      "score": [
+        0.3795956019177482,
+        0.4518689186391545
+      ],
+      "static_score": [
+        -0.06985275854384441,
+        -0.007032016454932865
+      ],
+      "start_distance_score": [
+        0.2943651193772553,
+        0.3670726940256158
+      ]
+    },
+    "rank_obstacles_included": 70,
+    "rank_obstacles_total": 84,
+    "rank": {
+      "pearson": 0.8425519066188013,
+      "spearman": 0.8480172165245897,
+      "within_grid_pearson": 0.8373689866438415
+    },
+    "norm": {
+      "pearson": 0.8422244265609736,
+      "spearman": 0.8391358890091022,
+      "within_grid_pearson": 0.8453600439952661
+    },
+    "per_grid_rank_correlations": [
+      {
+        "grid": "0",
+        "raw_pearson": 0.6372391544281016,
+        "normalized_pearson": 0.6581666860730284
+      },
+      {
+        "grid": "1",
+        "raw_pearson": 0.8156562694585076,
+        "normalized_pearson": 0.8446235462569542
+      },
+      {
+        "grid": "10",
+        "raw_pearson": 0.8863687475665926,
+        "normalized_pearson": 0.8389496400890711
+      },
+      {
+        "grid": "11",
+        "raw_pearson": 0.9579242670198171,
+        "normalized_pearson": 0.932417207941502
+      },
+      {
+        "grid": "2",
+        "raw_pearson": 0.9648740063386254,
+        "normalized_pearson": 0.9731714887812108
+      },
+      {
+        "grid": "3",
+        "raw_pearson": 0.6897574842723253,
+        "normalized_pearson": 0.863185423192398
+      },
+      {
+        "grid": "4",
+        "raw_pearson": 0.95006776984772,
+        "normalized_pearson": 0.9394714638404518
+      },
+      {
+        "grid": "5",
+        "raw_pearson": 0.8832279617764895,
+        "normalized_pearson": 0.8136268286978611
+      },
+      {
+        "grid": "6",
+        "raw_pearson": 0.6784180481331251,
+        "normalized_pearson": 0.7036178554381861
+      },
+      {
+        "grid": "7",
+        "raw_pearson": 0.860137308998524,
+        "normalized_pearson": 0.9095512195004742
+      },
+      {
+        "grid": "8",
+        "raw_pearson": 0.9623591660883718,
+        "normalized_pearson": 0.9710802074702469
+      },
+      {
+        "grid": "9",
+        "raw_pearson": 0.8679732073743662,
+        "normalized_pearson": 0.8830962219891456
+      }
+    ],
+    "first_exposure_score": 0.41737238175156544,
+    "coverage_sensitivity": {
+      "5": {
+        "coverage": 0.8908162179418964,
+        "score": 0.4098671806485582
+      },
+      "20": {
+        "coverage": 0.867351282324146,
+        "score": 0.41737238175156544
+      },
+      "50": {
+        "coverage": 0.8393104182185804,
+        "score": 0.41512962889495686
+      }
+    },
+    "simulation_halves": [
+      {
+        "pair_score": 0.4163869625007402,
+        "raw_rank_r": 0.8337259516563802,
+        "normalized_rank_r": 0.8399914552917198
+      },
+      {
+        "pair_score": 0.41838548323194646,
+        "raw_rank_r": 0.8491940335116123,
+        "normalized_rank_r": 0.8435627637268847
+      }
+    ],
+    "order_by_grid": [
+      {
+        "grid": "0",
+        "score": 0.278716586578166,
+        "static_score": -0.2616977225672878,
+        "start_distance_score": 0.22981366459627328
+      },
+      {
+        "grid": "1",
+        "score": 0.4522566159590303,
+        "static_score": -0.1232876712328767,
+        "start_distance_score": 0.4520547945205479
+      },
+      {
+        "grid": "10",
+        "score": 0.28233623633256816,
+        "static_score": -0.032844932844932846,
+        "start_distance_score": 0.2221001221001221
+      },
+      {
+        "grid": "11",
+        "score": 0.36126651775098767,
+        "static_score": -0.04793028322440087,
+        "start_distance_score": 0.24814814814814817
+      },
+      {
+        "grid": "2",
+        "score": 0.6873793154871928,
+        "static_score": 0.10817200498274043,
+        "start_distance_score": 0.37062082315654993
+      },
+      {
+        "grid": "3",
+        "score": 0.3789016173348243,
+        "static_score": -0.1229864785420341,
+        "start_distance_score": 0.3477660199882422
+      },
+      {
+        "grid": "4",
+        "score": 0.5942476040736984,
+        "static_score": 0.2166365280289331,
+        "start_distance_score": 0.5114526823387583
+      },
+      {
+        "grid": "5",
+        "score": 0.24232391753197552,
+        "static_score": -0.18286912249176399,
+        "start_distance_score": 0.1416891284815813
+      },
+      {
+        "grid": "6",
+        "score": 0.45450953858597176,
+        "static_score": 0.3295116772823779,
+        "start_distance_score": 0.5210393286826407
+      },
+      {
+        "grid": "7",
+        "score": 0.5505810687628869,
+        "static_score": -0.31129476584022037,
+        "start_distance_score": 0.21763085399449034
+      },
+      {
+        "grid": "8",
+        "score": 0.5507518796992481,
+        "static_score": -0.1238095238095238,
+        "start_distance_score": 0.5523809523809523
+      },
+      {
+        "grid": "9",
+        "score": 0.3290517644404794,
+        "static_score": 0.06296296296296296,
+        "start_distance_score": 0.24121105232216344
+      }
+    ]
+  },
+  "exp4b": {
+    "participants": 179,
+    "trials": 2106,
+    "multi_obstacle_trials": 1940,
+    "scored_trials": 1928,
+    "human_pairs": 9486,
+    "covered_pairs": 8698,
+    "pair_coverage": 0.9169302129453932,
+    "mean_score": {
+      "score": 0.4118192965813678,
+      "static_score": -0.2509458959552069,
+      "start_distance_score": 0.39545598756027056
+    },
+    "ci95": {
+      "score": [
+        0.3753287957285772,
+        0.4462915185779711
+      ],
+      "static_score": [
+        -0.2842599997939848,
+        -0.2168993244496038
+      ],
+      "start_distance_score": [
+        0.3574939494259788,
+        0.43158262594016766
+      ]
+    },
+    "rank_obstacles_included": 18,
+    "rank_obstacles_total": 20,
+    "rank": {
+      "pearson": 0.865547953226958,
+      "spearman": 0.8575851393188855,
+      "within_grid_pearson": 0.8892577335994318
+    },
+    "norm": {
+      "pearson": 0.93095607328092,
+      "spearman": 0.8661942239077968,
+      "within_grid_pearson": 0.9332820287355597
+    },
+    "per_grid_rank_correlations": [
+      {
+        "grid": "12",
+        "raw_pearson": 0.8760598892710457,
+        "normalized_pearson": 0.9527450177871166
+      },
+      {
+        "grid": "13",
+        "raw_pearson": 0.760498442110802,
+        "normalized_pearson": 0.8812300984222756
+      },
+      {
+        "grid": "14",
+        "raw_pearson": 0.9509711569725137,
+        "normalized_pearson": 0.9440410084946322
+      },
+      {
+        "grid": "15",
+        "raw_pearson": 0.9334891214487665,
+        "normalized_pearson": 0.9667552072974233
+      }
+    ],
+    "first_exposure_score": 0.4119554385786397,
+    "coverage_sensitivity": {
+      "5": {
+        "coverage": 0.9303183639047017,
+        "score": 0.41373983482773186
+      },
+      "20": {
+        "coverage": 0.9169302129453932,
+        "score": 0.4118192965813678
+      },
+      "50": {
+        "coverage": 0.8654859793379718,
+        "score": 0.4209264191782405
+      }
+    },
+    "simulation_halves": [
+      {
+        "pair_score": 0.41247167541348023,
+        "raw_rank_r": 0.869747768797542,
+        "normalized_rank_r": 0.9324671573058513
+      },
+      {
+        "pair_score": 0.4108748370660284,
+        "raw_rank_r": 0.8585186435569265,
+        "normalized_rank_r": 0.9273146085229196
+      }
+    ],
+    "order_by_grid": [
+      {
+        "grid": "12",
+        "score": 0.4692683537135445,
+        "static_score": -0.3502202643171806,
+        "start_distance_score": 0.49265785609397944
+      },
+      {
+        "grid": "13",
+        "score": 0.44613159797541574,
+        "static_score": -0.3882863340563991,
+        "start_distance_score": 0.5061460592913956
+      },
+      {
+        "grid": "14",
+        "score": 0.3595002110474392,
+        "static_score": -0.14601907296518074,
+        "start_distance_score": 0.2787314260368153
+      },
+      {
+        "grid": "15",
+        "score": 0.36430752459921906,
+        "static_score": -0.13541666666666666,
+        "start_distance_score": 0.3138020833333333
+      }
+    ]
+  }
+}

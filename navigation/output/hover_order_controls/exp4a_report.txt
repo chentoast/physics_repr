@@ -1,0 +1,65 @@
+exp4a 
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: a_first ~ jit_z + start_z + cursor_z + ((1 | participant) + (0 +  
+    jit_z | participant)) + ((1 | grid) + (0 + jit_z | grid)) +  
+    (1 | grid_pair) + (1 | trial)
+   Data: d
+Control: ctrl
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    14788     14865     -7384     14768     16291 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-11.3919  -0.4834   0.1677   0.4672   7.8755 
+
+Random effects:
+ Groups        Name        Variance Std.Dev.
+ trial         (Intercept) 0.498991 0.70639 
+ grid_pair     (Intercept) 0.647936 0.80494 
+ participant   jit_z       0.272359 0.52188 
+ participant.1 (Intercept) 0.003651 0.06043 
+ grid          jit_z       0.122524 0.35003 
+ grid.1        (Intercept) 0.068389 0.26151 
+Number of obs: 16301, groups:  
+trial, 1826; grid_pair, 178; participant, 167; grid, 12
+
+Fixed effects:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -0.11564    0.11338  -1.020    0.308    
+jit_z        0.99332    0.14581   6.813 9.59e-12 ***
+start_z      0.39524    0.08743   4.521 6.16e-06 ***
+cursor_z     1.34768    0.03171  42.503  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+         (Intr) jit_z  strt_z
+jit_z    -0.158              
+start_z  -0.024 -0.387       
+cursor_z -0.034  0.025  0.005
+ Groups        Name        Std.Dev.
+ trial         (Intercept) 0.706393
+ grid_pair     (Intercept) 0.804945
+ participant   jit_z       0.521880
+ participant.1 (Intercept) 0.060427
+ grid          jit_z       0.350034
+ grid.1        (Intercept) 0.261513
+Singular: FALSE 
+$opt
+[1] 0
+
+$lme4
+NULL
+
+Data: d
+Models:
+null: a_first ~ start_z + cursor_z + (1 | participant) + (0 + jit_z | participant) + (1 | grid) + (0 + jit_z | grid) + (1 | grid_pair) + (1 | trial)
+full: a_first ~ jit_z + start_z + cursor_z + ((1 | participant) + (0 + jit_z | participant)) + ((1 | grid) + (0 + jit_z | grid)) + (1 | grid_pair) + (1 | trial)
+     npar   AIC   BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+null    9 14807 14877 -7394.7     14789                         
+full   10 14788 14865 -7384.0     14768 21.423  1  3.683e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

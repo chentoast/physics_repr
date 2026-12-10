@@ -1,0 +1,59 @@
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: 
+a_first ~ jit_z + start_z + cursor_z + grid + (0 + jit_z | participant) +  
+    (1 | grid_pair) + (1 | trial)
+   Data: d
+Control: ctrl
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   8903.2    8973.9   -4441.6    8883.2      8688 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-10.3577  -0.5844   0.2389   0.5413   6.0902 
+
+Random effects:
+ Groups      Name        Variance Std.Dev.
+ trial       (Intercept) 0.8646   0.9298  
+ participant jit_z       0.3317   0.5759  
+ grid_pair   (Intercept) 0.6061   0.7785  
+Number of obs: 8698, groups:  trial, 1928; participant, 179; grid_pair, 31
+
+Fixed effects:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -0.17066    0.36856  -0.463 0.643334    
+jit_z        0.84962    0.23584   3.602 0.000315 ***
+start_z      0.04010    0.23504   0.171 0.864516    
+cursor_z     1.24626    0.04848  25.704  < 2e-16 ***
+grid13      -0.30065    0.47460  -0.633 0.526422    
+grid14       0.12873    0.42974   0.300 0.764524    
+grid15      -0.19873    0.41863  -0.475 0.634982    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+         (Intr) jit_z  strt_z crsr_z grid13 grid14
+jit_z    -0.423                                   
+start_z   0.232 -0.718                            
+cursor_z -0.013  0.028 -0.031                     
+grid13   -0.568 -0.071 -0.065 -0.012              
+grid14   -0.702 -0.001  0.096  0.014  0.507       
+grid15   -0.710 -0.010  0.069  0.006  0.531  0.616
+Singular: FALSE 
+$opt
+[1] 0
+
+$lme4
+list()
+
+Data: d
+Models:
+m0: a_first ~ start_z + cursor_z + grid + (0 + jit_z | participant) + (1 | grid_pair) + (1 | trial)
+m: a_first ~ jit_z + start_z + cursor_z + grid + (0 + jit_z | participant) + (1 | grid_pair) + (1 | trial)
+   npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+m0    9 8912.2 8975.8 -4447.1    8894.2                         
+m    10 8903.2 8973.9 -4441.6    8883.2 10.945  1  0.0009386 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

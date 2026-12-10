@@ -1,0 +1,25 @@
+panel,panel_title,x_axis,y_axis,series_label,kind,x,y,yerr,world,worldtype,object,special
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9751144338820739,0.5625,0.07236046734262122,hh_hl_unlink_plinko_0202,maybe,bottombump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9958625730879953,0.6136363636363636,0.07425392901036845,hh_hl_unlink_plinko_0202,maybe,bump_4,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9952904561317384,0.72,0.06414269805898185,hh_hl_unlink_plinko_0240,maybe,topbump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.6346294117473413,0.5869565217391305,0.07339975224406144,hh_hl_unlink_plinko_0246,maybe,bump_4,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9982813856270125,0.6521739130434783,0.07099970268936748,hh_hl_unlink_plinko_0246,maybe,bump_6,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9978171707737367,0.7659574468085106,0.06242676343682882,hh_hl_unlink_plinko_0269,maybe,topbump_1,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.6756382478513108,0.5111111111111111,0.07535922203472521,hh_hl_unlink_plinko_0269,maybe,topbump_3,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.8008958582956363,0.4897959183673469,0.07215375318230077,hh_hl_unlink_plinko_0393,maybe,bottombump_2,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9999957472071939,0.7209302325581395,0.06921151712956695,hh_hl_unlink_plinko_0393,maybe,bottombump_3,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.43550796233449407,0.7608695652173914,0.044714856043882735,lh_hh_plinko_0000,NA,topbump_3,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.7890015040032954,0.8478260869565217,0.03765327842541038,lh_hh_plinko_0001,NA,topbump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.39787886014752216,0.8913043478260869,0.03262859720767456,lh_hh_plinko_0002,definite,bottombump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.6610214920386928,0.8804347826086957,0.034011855751554555,lh_hh_plinko_0003,NA,topbump_1,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.6132957632056923,0.8586956521739131,0.036515453466785246,lh_hh_trNM_plinko_0000,definite,bottombump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9002226821985457,0.9130434782608695,0.0295376617602938,lh_hh_trNM_plinko_0001,NA,topbump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.5315600153143423,0.8804347826086957,0.03401185575155456,lh_hh_trNM_plinko_0002,definite,bottombump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.5178114249366719,0.9021739130434783,0.031142378403192932,lh_ll_unlink_plinko_0000,maybe,topbump_0,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.6304301709341238,0.782608695652174,0.04323870939989973,lh_ll_unlink_plinko_0002,NA,topbump_2,no
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.38894947538482905,0.9021739130434783,0.031142378403192932,lh_ll_unlink_plinko_0001,NA,bump_5,irrelevant
+0,Exp 2B: Recall,VGC,Recall,,errorbar,0.9990289129157321,0.5952380952380952,0.0766572519305696,hh_hl_unlink_plinko_0240,maybe,bottombump_1,relevant
+0,Exp 2B: Recall,VGC,Recall,,plot,0.25,0.8973914708508833,,,,,
+0,Exp 2B: Recall,VGC,Recall,,plot,1.0,0.6626944860624442,,,,,
+0,Exp 2B: Recall,VGC,Recall,,plot,0.25,0.25,,,,,
+0,Exp 2B: Recall,VGC,Recall,,plot,1.0,1.0,,,,,

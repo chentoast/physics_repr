@@ -1,0 +1,9 @@
+object_type,background,recall,ci95_lower,ci95_upper,n_trials
+Early collision,background,0.54,0.47,0.61,200
+Early collision,foreground,0.7,0.635,0.7651249999999999,200
+Late collision,background,0.505,0.435,0.575,200
+Late collision,foreground,0.54,0.47,0.605,200
+Maybe collision,background,0.44,0.375,0.505,200
+Maybe collision,foreground,0.555,0.49,0.625,200
+No collision,background,0.435,0.37,0.505,200
+No collision,foreground,0.385,0.32,0.455,200

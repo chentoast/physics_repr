@@ -1,0 +1,70 @@
+exp4b 
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: a_first ~ jit_z + start_z + cursor_z + ((1 | participant) + (0 +  
+    jit_z | participant)) + ((1 | grid) + (0 + jit_z | grid)) +  
+    (1 | grid_pair) + (1 | trial)
+   Data: d
+Control: ctrl
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   8904.4    8975.2   -4442.2    8884.4      8688 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-10.4094  -0.5852   0.2388   0.5414   6.0889 
+
+Random effects:
+ Groups        Name        Variance  Std.Dev. 
+ trial         (Intercept) 8.653e-01 9.302e-01
+ participant   jit_z       3.318e-01 5.760e-01
+ participant.1 (Intercept) 1.167e-14 1.080e-07
+ grid_pair     (Intercept) 6.323e-01 7.952e-01
+ grid          jit_z       0.000e+00 0.000e+00
+ grid.1        (Intercept) 0.000e+00 0.000e+00
+Number of obs: 8698, groups:  
+trial, 1928; participant, 179; grid_pair, 31; grid, 4
+
+Fixed effects:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -0.23701    0.22632  -1.047 0.294993    
+jit_z        0.83454    0.23887   3.494 0.000476 ***
+start_z      0.01253    0.23586   0.053 0.957641    
+cursor_z     1.24692    0.04497  27.728  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+         (Intr) jit_z  strt_z
+jit_z    -0.733              
+start_z   0.478 -0.745       
+cursor_z -0.008  0.013 -0.037
+optimizer (bobyqa) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+ Groups        Name        Std.Dev.  
+ trial         (Intercept) 9.3019e-01
+ participant   jit_z       5.7601e-01
+ participant.1 (Intercept) 1.0804e-07
+ grid_pair     (Intercept) 7.9519e-01
+ grid          jit_z       0.0000e+00
+ grid.1        (Intercept) 0.0000e+00
+Singular: TRUE 
+$opt
+[1] 0
+
+$lme4
+$lme4$messages
+[1] "boundary (singular) fit: see help('isSingular')"
+
+
+Data: d
+Models:
+null: a_first ~ start_z + cursor_z + (1 | participant) + (0 + jit_z | participant) + (1 | grid) + (0 + jit_z | grid) + (1 | grid_pair) + (1 | trial)
+full: a_first ~ jit_z + start_z + cursor_z + ((1 | participant) + (0 + jit_z | participant)) + ((1 | grid) + (0 + jit_z | grid)) + (1 | grid_pair) + (1 | trial)
+     npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)   
+null    9 8912.7 8976.4 -4447.4    8894.7                        
+full   10 8904.4 8975.2 -4442.2    8884.4 10.296  1   0.001333 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

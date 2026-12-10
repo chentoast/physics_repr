@@ -1,0 +1,22 @@
+suppressPackageStartupMessages(library(lme4))
+suppressPackageStartupMessages(library(survival))
+out <- 'navigation/output/hover_order_controls'
+ctrl <- glmerControl(optimizer='bobyqa',optCtrl=list(maxfun=100000))
+d <- read.csv(file.path(out,'exp4b_pairs.csv'))
+for(v in c('participant','grid','grid_pair','trial')) d[[v]] <- factor(d[[v]])
+m <- glmer(a_first ~ jit_z + start_z + cursor_z + grid + (0+jit_z|participant)+(1|grid_pair)+(1|trial),data=d,family=binomial,control=ctrl)
+m0 <- update(m,.~.-jit_z)
+saveRDS(list(full=m,null=m0),file.path(out,'exp4b_fixed_grid.rds'))
+rep <- capture.output({print(summary(m));cat('Singular:',isSingular(m),'\n');print(m@optinfo$conv);print(anova(m0,m,test='Chisq'))})
+writeLines(rep,file.path(out,'exp4b_fixed_grid_report.txt'));cat(paste(rep,collapse='\n'),'\n')
+for(ex in c('exp4a','exp4b')) {
+ d <- read.csv(file.path(out,paste0(ex,'_choices.csv')))
+ stopifnot(all(tapply(d$chosen,d$choice,sum)==1))
+ d$grid <- factor(d$grid)
+ m <- coxph(Surv(rep(1,nrow(d)),chosen) ~ 0+grid:jit_z+grid:start_z+grid:cursor_z+strata(choice)+cluster(participant),data=d,ties='breslow')
+ saveRDS(m,file.path(out,paste0(ex,'_choice_model.rds')))
+ ix <- grep('jit_z',names(coef(m)));w <- rep(0,length(coef(m)));w[ix]<-1/length(ix)
+ estimate <- sum(w*coef(m));se <- sqrt(as.numeric(t(w)%*%vcov(m)%*%w));p <- 2*pnorm(-abs(estimate/se))
+ rep <- capture.output({cat(ex,': grid-specific conditional next-choice model; participant-cluster robust SE\n');cat(length(unique(d$choice)),'choices;',nrow(d),'candidate rows\n');print(summary(m));cat('\nEqual-grid mean JIT effect:',estimate,'SE:',se,'95% CI:',estimate+c(-1,1)*1.96*se,'p:',p,'\n')})
+ writeLines(rep,file.path(out,paste0(ex,'_choice_report.txt')));cat(tail(rep,2),sep='\n')
+}

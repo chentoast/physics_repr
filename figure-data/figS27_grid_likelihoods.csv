@@ -1,0 +1,41 @@
+panel,panel_title,x_axis,y_axis,series_label,kind,x_tick_label,x,y,grid
+0,Recall (Exp 1A),Grid,-Log Likelihood,JIT,bar,,12.0,435.713285424143,12.0
+0,Recall (Exp 1A),Grid,-Log Likelihood,JIT,bar,,13.0,440.438175400297,13.0
+0,Recall (Exp 1A),Grid,-Log Likelihood,JIT,bar,,14.0,439.2217072421555,14.0
+0,Recall (Exp 1A),Grid,-Log Likelihood,JIT,bar,,15.0,447.52069309407125,15.0
+0,Recall (Exp 1A),Grid,-Log Likelihood,VGC,bar,,12.35,447.0388501520147,12.35
+0,Recall (Exp 1A),Grid,-Log Likelihood,VGC,bar,,13.35,447.6417677628929,13.35
+0,Recall (Exp 1A),Grid,-Log Likelihood,VGC,bar,,14.35,460.48251709103806,14.35
+0,Recall (Exp 1A),Grid,-Log Likelihood,VGC,bar,,15.35,453.35663760851213,15.35
+1,Hover (Exp 1B),Grid,,JIT,bar,,0.0,676.2883370400552,0.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,1.0,739.5167657977522,1.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,2.0,636.4094400638062,2.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,3.0,706.6680618406175,3.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,4.0,588.736996734142,4.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,5.0,690.9972983482626,5.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,6.0,769.5040905824758,6.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,7.0,614.3448893844834,7.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,8.0,635.5849320275361,8.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,9.0,633.1753947375977,9.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,10.0,765.8101737715739,10.0
+1,Hover (Exp 1B),Grid,,JIT,bar,,11.0,636.2880033690922,11.0
+1,Hover (Exp 1B),Grid,,VGC,bar,,0.35,1035.2254283443212,0.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,1.35,965.7469111747589,1.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,2.35,1010.219845628816,2.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,3.35,1037.3164145908147,3.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,4.35,1123.9698000515336,4.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,5.35,1136.7164291042689,5.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,6.35,1041.7663367316575,6.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,7.35,723.3737307986885,7.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,8.35,794.5252224569248,8.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,9.35,1179.0711295962153,9.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,10.35,978.7796725401838,10.35
+1,Hover (Exp 1B),Grid,,VGC,bar,,11.35,837.2816840446843,11.35
+2,Hover (Exp 1C),Grid,,JIT,bar,,12.0,1513.9407836119094,12.0
+2,Hover (Exp 1C),Grid,,JIT,bar,,13.0,1527.8815909702607,13.0
+2,Hover (Exp 1C),Grid,,JIT,bar,,14.0,1376.9936199777142,14.0
+2,Hover (Exp 1C),Grid,,JIT,bar,,15.0,1473.561613903263,15.0
+2,Hover (Exp 1C),Grid,,VGC,bar,,12.35,1762.2282404723505,12.35
+2,Hover (Exp 1C),Grid,,VGC,bar,,13.35,1750.922123818494,13.35
+2,Hover (Exp 1C),Grid,,VGC,bar,,14.35,2003.5215459548367,14.35
+2,Hover (Exp 1C),Grid,,VGC,bar,,15.35,2090.5858014192986,15.35
